@@ -1,5 +1,8 @@
 {
   "Home": {
     "title": "Bine ați venit"
+  },
+  "Footer": {
+    "rights": "Copyright © 2004-{year} Universitatea de Stat \"Alecu Russo\" din Bălți. Toate drepturile rezervate."
   }
 }
