@@ -1,11 +1,9 @@
 node_modules
 .next
 .git
-.gitignore
-.env
-.env.*
-!.env.example
+.github
 Dockerfile
-compose.yml
-docker-compose.yml
-npm-debug.log*
+docker-compose*.yml
+.env*
+npm-debug.log
+README.md
