@@ -1,5 +1,8 @@
 {
   "Home": {
     "title": "Welcome"
+  },
+  "Footer": {
+    "rights": "Copyright © 2004-{year} Alecu Russo Balti State University. All rights reserved."
   }
 }
