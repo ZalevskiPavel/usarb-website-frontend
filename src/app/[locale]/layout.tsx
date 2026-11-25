@@ -36,13 +36,9 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) notFound();
 
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>
-        <Header />
-        {children}
-        <Copyright />
     <html lang={locale} className={`${geistSans.variable} ${geistMono.variable}`}>
       <body className="flex min-h-screen flex-col">
+        <Header />
         <main className="flex-1">{children}</main>
         <Container className="px-0 md:px-6">
           <Partners />
