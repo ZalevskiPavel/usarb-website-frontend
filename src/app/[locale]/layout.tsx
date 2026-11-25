@@ -4,6 +4,8 @@ import "./../globals.css";
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
+import Copyright from "@/components/layout/Copyright";
+import Header from "@/components/header/Header";
 import Footer from "@/components/layout/Footer";
 import Partners from "@/components/Partners";
 import { Container } from "@/components/Container";
@@ -34,6 +36,11 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) notFound();
 
   return (
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body>
+        <Header />
+        {children}
+        <Copyright />
     <html lang={locale} className={`${geistSans.variable} ${geistMono.variable}`}>
       <body className="flex min-h-screen flex-col">
         <main className="flex-1">{children}</main>
