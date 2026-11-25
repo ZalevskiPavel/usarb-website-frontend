@@ -4,7 +4,9 @@ import "./../globals.css";
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
-import Copyright from "@/components/layout/Copyright";
+import Footer from "@/components/layout/Footer";
+import Partners from "@/components/Partners";
+import { Container } from "@/components/Container";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -32,10 +34,15 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) notFound();
 
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>
-        {children}
-        <Copyright />
+    <html lang={locale} className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body className="flex min-h-screen flex-col">
+        <main className="flex-1">{children}</main>
+        <Container className="px-0 md:px-6">
+          <Partners />
+        </Container>
+        <Partners />
+        <Partners />
+        <Footer />
       </body>
     </html>
   );
