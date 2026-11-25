@@ -5,7 +5,7 @@ export default function Copyright() {
 
   return (
     <div className="container">
-      <p>
+      <p className="text-center text-sm text-muted-foreground">
         {t("rights", { year: new Date().getFullYear() })}
       </p>
     </div>

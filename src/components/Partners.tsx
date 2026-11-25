@@ -18,8 +18,9 @@ const PartnerItem = ({ name, logo, href }: PartnerItemProps) => {
       <img
         src={logo}
         alt={name}
-        loading="lazy"
-        className="relative h-full w-auto max-w-[180px] object-contain transition-transform duration-300 ease-out hover:z-10 hover:scale-110 sm:max-w-[240px]"
+        draggable={false}
+        decoding="async"
+        className="relative h-full w-auto max-w-[180px] transform-gpu object-contain transition-transform duration-300 ease-out hover:z-10 hover:scale-110 sm:max-w-[240px]"
       />
     </span>
   );

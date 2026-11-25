@@ -4,11 +4,11 @@ import "./../globals.css";
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
-import Copyright from "@/components/layout/Copyright";
 import Header from "@/components/header/Header";
 import Footer from "@/components/layout/Footer";
 import Partners from "@/components/Partners";
 import { Container } from "@/components/Container";
+import Galery from "@/components/Galery";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -42,10 +42,13 @@ export default async function LocaleLayout({
         <main className="flex-1">{children}</main>
         <Container className="px-0 md:px-6">
           <Partners />
+          <Galery />
         </Container>
         <Partners />
         <Partners />
-        <Footer />
+        <Container className="px-0 md:px-6">
+          <Footer />
+        </Container>
       </body>
     </html>
   );

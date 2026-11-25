@@ -3,12 +3,12 @@ import { getTranslations } from "next-intl/server";
 import Link from "next/link";
 import { Separator } from "@/components/ui/separator";
 import { Container } from "@/components/Container";
+import Copyright from "./Copyright";
 
 const sections = ["about", "students", "documents", "contacts"] as const;
 
 export default async function Footer() {
   const t = await getTranslations("Footer");
-  const year = new Date().getFullYear();
 
   return (
     <footer className="w-full border-t bg-muted/40">
@@ -42,11 +42,7 @@ export default async function Footer() {
         </div>
 
         <Separator className="my-6" />
-
-        <p className="text-center text-sm text-muted-foreground">
-          Copyright © 2004-{year} Alecu Russo Balti State University. All rights
-          reserved.
-        </p>
+        <Copyright />
       </Container>
     </footer>
   );
