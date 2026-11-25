@@ -3,6 +3,30 @@
     "title": "Welcome"
   },
   "Footer": {
+    "about": {
+      "title": "About",
+      "link1": "...",
+      "link2": "...",
+      "link3": "..."
+    },
+    "students": {
+      "title": "Students",
+      "link1": "...",
+      "link2": "...",
+      "link3": "..."
+    },
+    "documents": {
+      "title": "Documents",
+      "link1": "...",
+      "link2": "...",
+      "link3": "..."
+    },
+    "contacts": {
+      "title": "Contacts",
+      "link1": "...",
+      "link2": "...",
+      "link3": "..."
+    },
     "rights": "Copyright © 2004-{year} Alecu Russo Balti State University. All rights reserved."
   }
 }
