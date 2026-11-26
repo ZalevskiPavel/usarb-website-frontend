@@ -7,9 +7,15 @@ export type Partner = {
   href?: string;
 };
 
-export const partners: Partner[] = Array.from({ length: 24 }, (_, i) => ({
-  id: i + 1,
-  name: `Partner ${i + 1}`,
-  logo: `https://placehold.co/240x120.png`,
-  href: `https://www.draexlmaier.com/md`
-}));
+export const partners: Partner[] = Array.from({ length: 24 }, (_, i) => {
+  const isSquare = i % 2 === 1;
+  const size = isSquare ? "120x120" : "240x120";
+
+  return {
+    id: i + 1,
+    name: `Partner ${i + 1}`,
+    logo: `https://placehold.co/${size}.png`,
+    href: `https://www.draexlmaier.com/md`,
+  };
+});
+
