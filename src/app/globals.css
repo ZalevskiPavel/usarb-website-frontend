@@ -4,8 +4,13 @@
 
 @custom-variant dark (&:is(.dark *));
 
+@theme inline {
+  
+}
+
 html {
   height: 100%;
+  font-family: var(--font-google-sans), system-ui, sans-serif;
 }
 
 html,
@@ -40,6 +45,10 @@ a {
 }
 
 @theme inline {
+  /*fonts*/
+  --font-sans: var(--font-google-sans), system-ui, sans-serif;
+  --font-display: var(--font-montserrat), system-ui, sans-serif;
+
   --font-heading: var(--font-sans);
   --font-sans: var(--font-sans);
   --color-sidebar-ring: var(--sidebar-ring);
@@ -133,6 +142,14 @@ a {
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
+
+
+  /*custom colors*/
+  --primary-green: #1E7E48;
+  --primary-green-hover:#0f4125;
+  --bg-nav-light-gray: #F8FAF9;
+  --text-primary-color: #161C19;
+  --nav-border: #E2E8E4
 }
 
 .dark {
