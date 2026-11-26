@@ -1,71 +1,46 @@
-import { Marquee } from "./ui/marquee";
+import LogoLoop from "./LogoLoop";
 import { partners } from "@/config/partners";
 
 const half = Math.ceil(partners.length / 2);
-const firstRow = partners.slice(0, half);
-const secondRow = partners.slice(half);
 
-interface PartnerItemProps {
-  id: number;
-  name: string;
-  logo: string;
-  href?: string;
-}
+const toLogos = (list: typeof partners) =>
+  list.map((p) => ({
+    src: p.logo,
+    alt: p.name,
+    title: p.name,
+    href: p.href,
+  }));
 
-const PartnerItem = ({ name, logo, href }: PartnerItemProps) => {
-  const content = (
-    <span className="flex h-12 items-center justify-center px-1.5 sm:h-16 sm:px-2">
-      <img
-        src={logo}
-        alt={name}
-        draggable={false}
-        loading="eager"
-        className="h-full w-auto max-w-[180px] object-contain transition-transform duration-300 ease-out [backface-visibility:hidden] hover:scale-110 sm:max-w-[240px]"
-      />
-    </span>
-  );
-
-  if (href) {
-    return (
-      <a
-        href={href}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={name}
-        title={name}
-        className="shrink-0 cursor-pointer"
-      >
-        {content}
-      </a>
-    );
-  }
-
-  return (
-    <div title={name} className="shrink-0">
-      {content}
-    </div>
-  );
-};
+const firstRow = toLogos(partners.slice(0, half));
+const secondRow = toLogos(partners.slice(half));
 
 export default function Partners() {
-  const marqueeClass = "p-1 [--duration:25s] [--gap:0.5rem] sm:[--gap:1rem]";
-
   return (
-    <div className="relative flex w-full flex-col items-center justify-center gap-0 overflow-hidden py-4 sm:gap-1">
-      <Marquee pauseOnHover className={marqueeClass}>
-        {firstRow.map((partner) => (
-          <PartnerItem key={partner.id ?? partner.name} {...partner} />
-        ))}
-      </Marquee>
-
-      <Marquee reverse pauseOnHover className={marqueeClass}>
-        {secondRow.map((partner) => (
-          <PartnerItem key={partner.id ?? partner.name} {...partner} />
-        ))}
-      </Marquee>
-
-      <div className="pointer-events-none absolute inset-y-0 left-0 w-1/12 bg-gradient-to-r from-background sm:w-1/5" />
-      <div className="pointer-events-none absolute inset-y-0 right-0 w-1/12 bg-gradient-to-l from-background sm:w-1/5" />
+    <div className="flex w-full flex-col gap-2 overflow-hidden py-4">
+      <LogoLoop
+        logos={firstRow}
+        direction="left"
+        speed={80}
+        logoHeight={56}
+        gap={32}
+        hoverSpeed={0}
+        scaleOnHover
+        fadeOut
+        fadeOutColor="#ffffff"
+        ariaLabel="Partners"
+      />
+      <LogoLoop
+        logos={secondRow}
+        direction="right"
+        speed={80}
+        logoHeight={56}
+        gap={32}
+        hoverSpeed={0}
+        scaleOnHover
+        fadeOut
+        fadeOutColor="#ffffff"
+        ariaLabel="Partners"
+      />
     </div>
   );
 }

@@ -6,9 +6,9 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/Footer";
-import Partners from "@/components/Partners";
 import { Container } from "@/components/Container";
 import Galery from "@/components/Galery";
+import Partners from "@/components/Partners";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -41,12 +41,8 @@ export default async function LocaleLayout({
         <Header />
         <main className="flex-1">{children}</main>
         <Container className="px-0 md:px-6">
-          <Partners />
           <Galery />
-        </Container>
-        <Partners />
-        <Partners />
-        <Container className="px-0 md:px-6">
+          <Partners />
           <Footer />
         </Container>
       </body>
