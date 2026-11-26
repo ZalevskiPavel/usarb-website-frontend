@@ -146,10 +146,20 @@ export const navigationData: NavItem[] = [
         ],
     },
     {
-        id: 'contacte',
+        id: 'contacte1',
         label: 'Contacte',
         href: '/contacte',
     },
     
-
+    {
+        id: 'contacte2',
+        label: 'Contacte',
+        href: '/contacte',
+    },
+    {
+        id: 'contacte3',
+        label: 'Contacte',
+        href: '/contacte',
+    },
+    
 ];
