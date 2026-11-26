@@ -4,7 +4,7 @@ import "./../globals.css";
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
-import Header from "@/components/header/Header";
+import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/Footer";
 import Partners from "@/components/Partners";
 import { Container } from "@/components/Container";
