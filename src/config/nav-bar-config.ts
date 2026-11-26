@@ -29,7 +29,48 @@ export const navigationData: NavItem[] = [
                         label: 'Programe de Licență',
                         href: '/facultati/litere/licenta',
                         children: [
-                            { id: 'ro-en', label: 'Limba și literatura română - engleză', href: '/facultati/litere/licenta/ro-en', },
+                            {
+                                id: 'drept',
+                                label: 'Facultatea de Drept',
+                                href: '/facultati/drept',
+                            },
+                            {
+                                id: 'drept',
+                                label: 'Facultatea de Drept',
+                                href: '/facultati/drept',
+                            }, {
+                                id: 'drept',
+                                label: 'Facultatea de Drept',
+                                href: '/facultati/drept',
+                            },
+                            {
+                                id: 'drept',
+                                label: 'Facultatea de Drept',
+                                href: '/facultati/drept',
+                            }, {
+                                id: 'drept',
+                                label: 'Facultatea de Drept',
+                                href: '/facultati/drept',
+                            },
+                            {
+                                id: 'ro-en', label: 'Limba și literatura română - engleză', href: '/facultati/litere/licenta/ro-en',
+                                children: [
+                                    {
+                                        id: 'licenta-litere',
+                                        label: 'Programe de Licență',
+                                        href: '/facultati/litere/licenta',
+                                        children: [
+                                            { id: 'ro-en', label: 'Limba și literatura română - engleză', href: '/facultati/litere/licenta/ro-en', },
+                                            { id: 'traducere', label: 'Traducere și interpretare', href: '/facultati/litere/licenta/traducere' },
+                                        ],
+                                    },
+                                    {
+                                        id: 'master-litere',
+                                        label: 'Programe de Master',
+                                        href: '/facultati/litere/master',
+                                    },
+                                ],
+                            },
                             { id: 'traducere', label: 'Traducere și interpretare', href: '/facultati/litere/licenta/traducere' },
                         ],
                     },
@@ -109,4 +150,6 @@ export const navigationData: NavItem[] = [
         label: 'Contacte',
         href: '/contacte',
     },
+    
+
 ];
