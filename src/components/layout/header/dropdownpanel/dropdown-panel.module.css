@@ -7,14 +7,14 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
-
-  background-color: rgba(15, 15, 15, 0.98);
+  z-index:999;
+  background-color: var(--nav-bg-color, #000);
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 2px solid var(--nav-border, #ffffff);
   border-top: none;
   border-radius: 0 0 8px 8px;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.65);
-
+  box-shadow: 0 14px 12px -6px rgba(0, 0, 0, 0.65);
+  
   transform-origin: top center;
   animation: panelOpen 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
@@ -31,24 +31,26 @@
   justify-content: space-between;
   padding: 12px 32px 0;
   min-height: 36px;
+  flex-direction: column;
 }
 
-
 .backBtn {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  background:  var(--primary-light-green, #000);
+  border: 2px solid var(--primary-green, #000);
   color: #ffffff;
   padding: 6px 12px;
   border-radius: 6px;
   cursor: pointer;
   font-size: 0.85rem;
   font-weight: 500;
+  color: var(--primary-green, #000);
   transition: background-color 0.15s ease, border-color 0.15s ease;
+  align-self: end;
 }
 
 .backBtn:hover {
-  background: rgba(255, 255, 255, 0.16);
-  border-color: rgba(255, 255, 255, 0.4);
+  background: var(--primary-green, #000);
+  color: var(--button-text-color, #000);
 }
 
 .levelHint {
@@ -60,7 +62,7 @@
   flex: 1 1 auto;
   height: 100%;
   min-height: 0;
-  padding: 20px 32px 32px;
+  padding: 0px 32px 32px;
   display: grid;
   grid-template-columns: repeat(var(--visible-columns), minmax(0, 1fr));
   align-items: stretch;
@@ -73,10 +75,11 @@
   min-height: 0;
   height: 100%;
   padding-right: 16px;
-  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  border-right: 1px solid var(--primary-green, #000000);
   display: flex;
   flex-direction: column;
   animation: fadeSlideIn 0.2s ease forwards;
+  
 }
 
 .column:last-child {
@@ -88,7 +91,7 @@
   flex: 0 0 auto;
   margin-bottom: 16px;
   padding-bottom: 12px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 2px solid var(--primary-green, #000000);
 }
 
 .parentTitleLink,
@@ -96,31 +99,36 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 1.1rem;
+  font-size: 1.6rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--nav-links, #000000);
   text-decoration: none;
+  position: relative;
 }
 
-.parentTitleLink:hover .arrow {
-  transform: translateX(4px);
+.parentTitleLink:hover{
+  color: var(--primary-green, #000000);
 }
 
 .arrow {
   transition: transform 0.2s ease;
 }
 
+.parentTitleLink:hover .arrow {
+  transform: translateX(12px);
+}
+
 .parentDescription {
   margin: 8px 0 0;
   font-size: 0.85rem;
   line-height: 1.45;
-  color: rgba(255, 255, 255, 0.65);
+  color: var(--nav-links, #000000);
 }
 
 /* Список пунктов с фиксированной высотой и кастомным скроллом */
 .columnList {
   margin: 0;
-  padding: 0 6px 0 0;
+  padding: 2px 0;
   list-style: none;
   display: flex;
   flex-direction: column;
@@ -128,15 +136,18 @@
   max-height: none;
   overflow-y: auto;
   scrollbar-width: thin;
-  
-  scrollbar-color: rgba(255, 255, 255, 0.28) rgba(255, 255, 255, 0.05);
+  background-color: var(--primary-light-green, #000);
+  border-radius: 15px;
+  scrollbar-color: var(--primary-green, #000) var(--primary-light-green, #000);
 }
 
 .columnList::-webkit-scrollbar {
   width: 6px;
+  
 }
 
 .columnList::-webkit-scrollbar-track {
+  margin-block: 6px;
   background: rgba(255, 255, 255, 0.05);
   border-radius: 999px;
 }
@@ -147,7 +158,13 @@
 }
 
 .columnList::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 255, 255, 0.45);
+  background: var(--primary-green, #000000);
+  filter: brightness(0.9);
+}
+
+.columnList::-webkit-scrollbar-thumb:active {
+  background: var(--primary-green, #000000);
+  filter: brightness(0.78); 
 }
 
 .columnItem {
@@ -160,7 +177,7 @@
   justify-content: space-between;
   padding: 10px 12px;
   border-radius: 6px;
-  color: rgba(255, 255, 255, 0.75);
+  color: var(--nav-links, #000000);
   text-decoration: none;
   font-size: 0.95rem;
   font-weight: 500;
@@ -170,15 +187,15 @@
 }
 
 .columnLink:hover {
-  background-color: rgba(255, 255, 255, 0.08);
+  background-color: var(--primary-green, #000000);
   color: #ffffff;
 }
 
 .columnLinkActive {
-  background-color: rgba(255, 255, 255, 0.14);
+  background-color: var(--primary-green, #000000);
   color: #ffffff;
   font-weight: 600;
-  text-decoration: underline;
+  
   text-underline-offset: 4px;
 }
 

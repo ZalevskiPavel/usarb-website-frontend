@@ -4,6 +4,7 @@ import Image from "next/image";
 import { NavItem } from '../../../../config/nav-bar-config';
 import styles from './top-bar.module.css';
 import { VideoText } from "@/components/ui/video-text"
+import { ChevronDown } from 'lucide-react';
 
 interface TopBarProps {
   topNavRef: React.RefObject<HTMLElement | null>;
@@ -30,13 +31,13 @@ export function TopBar({
     >
       <Link href="/" className={styles.logo} onClick={onCloseMenu}>
         <Image
-          src={'https://placehold.co/125x70.png'}
+          src={'/images/logo_usarb.png'}
           alt="asdas"
-          width={125}
-          height={70}
+          width={100}
+          height={60}
         />
         <div className={styles.logoText}>
-          <VideoText src="https://usarb.md/wp-content/uploads/2025/09/1%20(1).mp4">USARB</VideoText>
+          {!isOpen && <VideoText src="https://usarb.md/wp-content/uploads/2025/09/1%20(1).mp4">USARB</VideoText>}
         </div>
       </Link>
 
@@ -54,7 +55,9 @@ export function TopBar({
                   onClick={(e) => onSelectItem(item, 0, e)}
                 >
                   {item.label}
-                  {hasChildren && <span className={styles.chevronDown}>▾</span>}
+                  {hasChildren && <span className={styles.chevronDown}>
+                    <ChevronDown size={18} strokeWidth={2} aria-hidden="true" />
+                  </span>}
                 </Link>
               </li>
             );
