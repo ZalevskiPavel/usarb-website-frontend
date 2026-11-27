@@ -146,10 +146,15 @@ a {
 
   /*custom colors*/
   --primary-green: #1E7E48;
+  --primary-light-green: #1e7e481c;
+  
   --primary-green-hover:#0f4125;
   --bg-nav-light-gray: #F8FAF9;
   --text-primary-color: #161C19;
-  --nav-border: #E2E8E4
+  --nav-border: #E2E8E4;
+  --nav-bg-color: rgba(255,255,255,0.97);
+  --nav-links: #55605B;
+  --button-text-color: #ffffff;
 }
 
 .dark {

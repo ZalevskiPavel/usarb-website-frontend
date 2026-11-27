@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { NavItem } from '../../../../config/nav-bar-config';
 import styles from './dropdown-panel.module.css';
+import { Undo2, ChevronRight } from 'lucide-react';
 
 interface VisibleColumn {
   parentNode: NavItem;
@@ -34,12 +35,10 @@ export function DropdownPanel({
   return (
     <div className={`${styles.dropdownPanel} ${isClosing ? styles.dropdownPanelClosing : ''}`}>
       <div className={styles.panelToolbar}>
-        {canGoBack ? (
+        {canGoBack && (
           <button type="button" className={styles.backBtn} onClick={onBackLevel}>
-            ← Назад к уровню {columnOffset + 1}
+            <Undo2 width={50} />
           </button>
-        ) : (
-          <span className={styles.levelHint}>Уровень {columnOffset + 2}</span>
         )}
       </div>
 
@@ -57,7 +56,13 @@ export function DropdownPanel({
                     className={styles.parentTitleLink}
                     onClick={onCloseMenu}
                   >
-                    {parentNode.label} <span className={styles.arrow}>→</span>
+                    {parentNode.label} 
+                      <ChevronRight 
+                      size={26} 
+                      strokeWidth={3} 
+                      aria-hidden="true" 
+                      className={styles.arrow}
+                      />
                   </Link>
                 ) : (
                   <span className={styles.parentTitle}>{parentNode.label}</span>

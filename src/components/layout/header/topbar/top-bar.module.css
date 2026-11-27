@@ -2,7 +2,7 @@
 .topBar {
   max-width: 1400px;
   margin: 0 auto;
-  padding: 0 32px;
+  padding: 0 32px 0 0;
   height: 84px;
   display: flex;
   align-items: center;
@@ -16,26 +16,25 @@
 }
 
 .topBarOpen .topNav {
-transform: translateX(calc(-1 * (50vw - var(--shift-pct, 100%))));
+  transform: translateX(calc(-1 * (50vw - var(--shift-pct, 100%))));
 }
 
 .logo {
-  
   letter-spacing: 0.08em;
   text-decoration: none;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap:20px;
+  gap: 20px;
 }
 
-.logoText{
-  position:relative;
-  top:5px;
-  left:-50px;
-  height:84px;
+.logoText {
+  position: relative;
+  top: 5px;
+  left: -50px;
+  height: 84px;
   width: 300px;
-  overflow:hidden;
+  overflow: hidden;
 }
 
 .topNav {
@@ -63,7 +62,7 @@ transform: translateX(calc(-1 * (50vw - var(--shift-pct, 100%))));
   align-items: center;
   gap: 6px;
   height: 100%;
-  color: var(--primary-green, #000000);
+  color: var(--nav-links, #000000);
   text-decoration: none;
   font-size: 1.05rem;
   font-weight: 600;
@@ -73,12 +72,15 @@ transform: translateX(calc(-1 * (50vw - var(--shift-pct, 100%))));
 
 .topLink:hover,
 .topLinkActive {
-  color: var(--primary-green-hover, #000000);
+  color: var(--primary-green, #000000);
   border-bottom-color: var(--primary-green, #000000);
+}
+.topLinkActive .chevronDown{
+  transform: rotate(180deg);
 }
 
 .chevronDown {
   font-size: 0.75rem;
   opacity: 0.7;
+  transition: transform 0.2s ease;
 }
-

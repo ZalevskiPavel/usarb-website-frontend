@@ -4,7 +4,7 @@
   --panel-side-margin: 24px;
   position: relative;
   width: 100%;
-  background-color: rgba(255,255,255,0.97);
+  background-color: var(--nav-bg-color, #FFFFFF);
   color: var(--text-primary-color, #000000);
   z-index: 1000;
   border-bottom: 2px solid var(--nav-border, #ffffff);
