@@ -7,7 +7,7 @@ import { useNavShift } from '../../../hooks/header/use-nav-shift-hook';
 import { TopBar } from './topbar/TopBar';
 import { DropdownPanel } from './dropdownpanel/DropdownPanel';
 import styles from './Header-styles.module.css';
-import { Container } from '../../Container';
+import Container from '../../Container';
 
 const MAX_VISIBLE_COLUMNS = 3;
 
