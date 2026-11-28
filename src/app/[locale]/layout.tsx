@@ -1,14 +1,11 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Google_Sans, Montserrat } from "next/font/google";
 import "./../globals.css";
-import { hasLocale } from "next-intl";
+import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/Footer";
-import { Container } from "@/components/Container";
-import Galery from "@/components/Galery";
-import Partners from "@/components/Partners";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -54,13 +51,11 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} className={`${googleSans.variable} ${montserrat.variable}`}>
       <body className="flex min-h-screen flex-col">
-        <Header />
-        <main className="flex-1">{children}</main>
-        <Container className="px-0 md:px-6">
-          <Galery />
-          <Partners />
+        <NextIntlClientProvider>
+          <Header />
+          <main className="flex-1">{children}</main>
           <Footer />
-        </Container>
+        </NextIntlClientProvider>
       </body>
     </html>
   );

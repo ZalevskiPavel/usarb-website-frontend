@@ -28,5 +28,19 @@
       "link3": "..."
     },
     "rights": "Copyright © 2004-{year} Alecu Russo Balti State University. All rights reserved."
+  },
+  "Contacts": {
+    "title": "Contacts",
+    "subtitle": "Contact us directly or find us on the map.",
+    "address": "Address",
+    "mapTitle": "Map showing the university location",
+    "items": {
+      "rectorate": {
+        "name": "Rectorate"
+      },
+      "admissions": {
+        "name": "Admissions office"
+      }
+    }
   }
 }

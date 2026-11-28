@@ -2,7 +2,7 @@ import { Fragment } from "react";
 import { getTranslations } from "next-intl/server";
 import Link from "next/link";
 import { Separator } from "@/components/ui/separator";
-import { Container } from "@/components/Container";
+import Container from "@/components/Container";
 import Copyright from "./Copyright";
 
 const sections = ["about", "students", "documents", "contacts"] as const;
