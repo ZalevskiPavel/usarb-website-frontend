@@ -3,31 +3,16 @@
     "title": "Welcome"
   },
   "Footer": {
-    "about": {
-      "title": "About",
-      "link1": "...",
-      "link2": "...",
-      "link3": "..."
+    "home": "Home",
+    "description": "Alecu Russo Balti State University.",
+    "antiCorruption": {
+      "title": "Anti-corruption",
+      "description": "Report corruption or find out more on the official website.",
+      "link": "Visit the website"
     },
-    "students": {
-      "title": "Students",
-      "link1": "...",
-      "link2": "...",
-      "link3": "..."
-    },
-    "documents": {
-      "title": "Documents",
-      "link1": "...",
-      "link2": "...",
-      "link3": "..."
-    },
-    "contacts": {
-      "title": "Contacts",
-      "link1": "...",
-      "link2": "...",
-      "link3": "..."
-    },
-    "rights": "Copyright © 2004-{year} Alecu Russo Balti State University. All rights reserved."
+    "copyright": "Copyright © 2004-{year} Alecu Russo Balti State University. All rights reserved.",
+    "terms": "Terms and Conditions",
+    "privacy": "Privacy Policy"
   },
   "Contacts": {
     "title": "Contacts",
