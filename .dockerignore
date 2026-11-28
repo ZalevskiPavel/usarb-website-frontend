@@ -2,8 +2,8 @@ node_modules
 .next
 .git
 .github
+k8s
 Dockerfile
-docker-compose*.yml
+docker-compose.yml
+*.md
 .env*
-npm-debug.log
-README.md
