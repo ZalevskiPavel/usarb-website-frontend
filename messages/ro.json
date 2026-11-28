@@ -3,31 +3,16 @@
     "title": "Bine ați venit"
   },
   "Footer": {
-    "about": {
-      "title": "About",
-      "link1": "...",
-      "link2": "...",
-      "link3": "..."
+    "home": "Acasă",
+    "description": "Universitatea de Stat „Alecu Russo” din Bălți.",
+    "antiCorruption": {
+      "title": "Anticorupție",
+      "description": "Raportați cazuri de corupție sau aflați mai multe pe site-ul oficial.",
+      "link": "Accesați site-ul"
     },
-    "students": {
-      "title": "Students",
-      "link1": "...",
-      "link2": "...",
-      "link3": "..."
-    },
-    "documents": {
-      "title": "Documents",
-      "link1": "...",
-      "link2": "...",
-      "link3": "..."
-    },
-    "contacts": {
-      "title": "Contacts",
-      "link1": "...",
-      "link2": "...",
-      "link3": "..."
-    },
-    "rights": "Copyright © 2004-{year} Universitatea de Stat \"Alecu Russo\" din Bălți. Toate drepturile rezervate."
+    "copyright": "Copyright © 2004-{year} Universitatea de Stat „Alecu Russo” din Bălți. Toate drepturile rezervate.",
+    "terms": "Termeni și condiții",
+    "privacy": "Politica de confidențialitate"
   },
   "Contacts": {
     "title": "Contacte",
