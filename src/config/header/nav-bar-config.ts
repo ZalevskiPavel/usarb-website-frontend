@@ -10,12 +10,12 @@ export const navigationData: NavItem[] = [
     {
         id: 'despre',
         label: 'Despre',
-        href: '/despre',
+        href: '/about',
     },
     {
         id: 'facultati',
         label: 'Facultăți',
-        href: '/facultati',
+        href: '/faculties',
         description: 'Descoperă programele noastre de studii și cercetare.',
         children: [
             {
@@ -148,18 +148,18 @@ export const navigationData: NavItem[] = [
     {
         id: 'contacte1',
         label: 'Contacte',
-        href: '/contacte',
+        href: '/contacts',
     },
     
     {
         id: 'contacte2',
         label: 'Contacte',
-        href: '/contacte',
+        href: '/contacts',
     },
     {
         id: 'contacte3',
         label: 'Contacte',
-        href: '/contacte',
+        href: '/contacts',
     },
     
     
