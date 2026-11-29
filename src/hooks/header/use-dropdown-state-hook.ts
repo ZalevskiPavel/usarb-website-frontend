@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect, useCallback, useMemo } from 'react';
-import { NavItem } from '../../config/nav-bar-config';
+import { NavItem } from '../../config/header/nav-bar-config';
 
 const LEAVE_DELAY_MS = 180;
 const CLEAR_ANIM_MS = 200;
@@ -16,16 +16,26 @@ type LeavingColumn = Omit<RenderColumn, 'isLeaving'>;
 
 export function useDropdownState(
   maxVisibleColumns: number,
-  headerRef: React.RefObject<HTMLElement | null>
+  headerRef: React.RefObject<HTMLElement | null>,
+  isMobile: boolean,
+  mobileRoot: NavItem
 ) {
   const [activePath, setActivePath] = useState<NavItem[]>([]);
-  const [columnOffset, setColumnOffset] = useState<number>(0);
+  const columnOffset = Math.max(0, activePath.length - maxVisibleColumns);
   const [isClosing, setIsClosing] = useState<boolean>(false);
   const [leavingColumns, setLeavingColumns] = useState<LeavingColumn[]>([]);
 
   const leaveTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const closeAnimTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const leavingTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const [prevIsMobile, setPrevIsMobile] = useState(isMobile);
+  if (prevIsMobile !== isMobile) {
+    setPrevIsMobile(isMobile);
+    setActivePath([]);
+    setLeavingColumns([]);
+    setIsClosing(false);
+  }
 
   const clearLeaveTimer = useCallback(() => {
     if (leaveTimerRef.current) {
@@ -54,7 +64,7 @@ export function useDropdownState(
     clearLeavingTimer();
     setIsClosing(false);
     setActivePath([]);
-    setColumnOffset(0);
+
     setLeavingColumns([]);
   }, [clearLeaveTimer, clearCloseTimer, clearLeavingTimer]);
 
@@ -65,7 +75,7 @@ export function useDropdownState(
     setIsClosing(true);
     closeAnimTimerRef.current = setTimeout(() => {
       setActivePath([]);
-      setColumnOffset(0);
+
       setLeavingColumns([]);
       setIsClosing(false);
     }, CLEAR_ANIM_MS);
@@ -130,7 +140,7 @@ export function useDropdownState(
       }
 
       setActivePath(nextPath);
-      setColumnOffset(Math.max(0, nextPath.length - maxVisibleColumns));
+
     },
     [activePath, maxVisibleColumns, clearLeavingTimer]
   );
@@ -148,7 +158,7 @@ export function useDropdownState(
 
       if (isSameItem) {
         if (depth === 0) {
-          startClosingMenu(); 
+          startClosingMenu();
         } else {
           commitPath(activePath.slice(0, depth));
         }
@@ -161,12 +171,24 @@ export function useDropdownState(
   );
 
   const handleBackLevel = useCallback(() => {
-  if (columnOffset > 0) {
-    commitPath(activePath.slice(0, -1));
-  } else {
-    startClosingMenu();
-  }
-}, [columnOffset, activePath, commitPath, startClosingMenu]);
+    if (columnOffset > 0) {
+      commitPath(activePath.slice(0, -1));
+    } else {
+      startClosingMenu();
+    }
+  }, [columnOffset, activePath, commitPath, startClosingMenu]);
+
+  const toggleMobileMenu = useCallback(() => {
+    if (activePath.length > 0 && !isClosing) {
+      startClosingMenu();
+      return;
+    }
+    clearCloseTimer();
+    clearLeavingTimer();
+    setIsClosing(false);
+    setLeavingColumns([]);
+    setActivePath([mobileRoot]);
+  }, [activePath.length, isClosing, startClosingMenu, clearCloseTimer, clearLeavingTimer, mobileRoot]);
 
   const renderedColumns: RenderColumn[] = useMemo(() => {
     const active: RenderColumn[] = activePath.map((parentNode, levelIndex) => ({
@@ -198,5 +220,6 @@ export function useDropdownState(
     handleMouseLeave,
     handleSelect,
     handleBackLevel,
+    toggleMobileMenu,
   };
 }

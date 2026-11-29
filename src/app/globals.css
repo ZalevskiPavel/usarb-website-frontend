@@ -145,6 +145,15 @@ a {
   --nav-bg-color: rgba(255,255,255,0.97);
   --nav-links: #55605B;
   --button-text-color: #ffffff;
+
+  /*Burger meniu*/
+  --burger-size: 44px;
+  --burger-line-width: 24px;
+  --burger-line-height: 2px;
+  --burger-gap: 6px;
+  --burger-color: var(--nav-links, #000);
+  --burger-hover-color: var(--primary-green, #000);
+  --burger-duration: 300ms;
 }
 
 .dark {

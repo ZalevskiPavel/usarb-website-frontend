@@ -24,6 +24,30 @@
   pointer-events: none;
 }
 
+.dropdownPanelMobile {
+  left: 0;
+  right: 0;
+  height: calc(100dvh - 100%); 
+  border-left: none;
+  border-right: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0 2vw ;
+}
+
+.dropdownPanelMobile .panelToolbar {
+  padding: 8px 16px 0;
+}
+
+.dropdownPanelMobile .columnsWrapper {
+  padding: 0 16px 16px;
+}
+
+.dropdownPanelMobile .columnLink {
+  padding: 14px 12px;
+  font-size: 1rem;
+}
+
 .panelToolbar {
   flex: 0 0 auto;
   display: flex;
@@ -110,29 +134,7 @@
   pointer-events: none;
 }
 
-@keyframes columnAppear {
-  from {
-    opacity: 0;
-    transform: translateX(16px);
-  }
 
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-@keyframes columnLeave {
-  from {
-    opacity: 1;
-    transform: translateX(0);
-  }
-
-  to {
-    opacity: 0;
-    transform: translateX(12px);
-  }
-}
 
 .columnHeader {
   flex: 0 0 auto;
@@ -162,7 +164,7 @@
 }
 
 .parentTitleLink:hover .arrow {
-  transform: translateX(12px);
+  transform: translateX(8px);
 }
 
 .parentDescription {
@@ -282,14 +284,26 @@
   }
 }
 
-@keyframes fadeSlideIn {
+@keyframes columnAppear {
   from {
     opacity: 0;
-    transform: translateX(-8px);
+    transform: translateX(16px);
   }
 
   to {
     opacity: 1;
     transform: translateX(0);
+  }
+}
+
+@keyframes columnLeave {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateX(12px);
   }
 }

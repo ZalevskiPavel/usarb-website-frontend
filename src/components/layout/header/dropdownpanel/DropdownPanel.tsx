@@ -1,9 +1,10 @@
 import React from 'react';
 import Link from 'next/link';
-import { NavItem } from '../../../../config/nav-bar-config';
+import { NavItem } from '../../../../config/header/nav-bar-config';
 import styles from './dropdown-panel.module.css';
 import { Undo2, ChevronRight } from 'lucide-react';
 import { RenderColumn } from '../../../../hooks/header/use-dropdown-state-hook';
+import Container from '@/components/Container';
 
 interface DropdownPanelProps {
   activePath: NavItem[];
@@ -14,6 +15,7 @@ interface DropdownPanelProps {
   onBackLevel: () => void;
   onCloseMenu: () => void;
   onSelectItem: (item: NavItem, depth: number, e: React.MouseEvent) => void;
+  isMobile: boolean,
 }
 
 export function DropdownPanel({
@@ -25,11 +27,15 @@ export function DropdownPanel({
   onBackLevel,
   onCloseMenu,
   onSelectItem,
+  isMobile,
 }: DropdownPanelProps) {
   if (activePath.length === 0) return null;
 
   return (
-    <div className={`${styles.dropdownPanel} ${isClosing ? styles.dropdownPanelClosing : ''}`}>
+    <div className={`${styles.dropdownPanel}
+    ${isMobile ? styles.dropdownPanelMobile : ''}
+    ${isClosing ? styles.dropdownPanelClosing : ''}
+    `}>
       <div className={styles.panelToolbar}>
         {canGoBack && (
           <button type="button" className={styles.backBtn} onClick={onBackLevel}>
@@ -92,9 +98,8 @@ export function DropdownPanel({
                         <li key={`${child.id}-${idx}`} className={styles.columnItem}>
                           <Link
                             href={child.href || '#'}
-                            className={`${styles.columnLink} ${
-                              isSelected ? styles.columnLinkActive : ''
-                            }`}
+                            className={`${styles.columnLink} ${isSelected ? styles.columnLinkActive : ''
+                              }`}
                             onClick={(e) => onSelectItem(child, nextLevelDepth, e)}
                           >
                             <span>{child.label}</span>
@@ -111,5 +116,6 @@ export function DropdownPanel({
         </div>
       </div>
     </div>
+
   );
 }

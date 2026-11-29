@@ -1,0 +1,43 @@
+.burger {
+  
+
+  width: var(--burger-size);
+  height: var(--burger-size);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--burger-gap);
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--burger-color);
+  transition: color 0.2s ease;
+}
+
+.burger:hover {
+  color: var(--burger-hover-color);
+}
+
+.line {
+  display: block;
+  width: var(--burger-line-width);
+  height: var(--burger-line-height);
+  border-radius: 999px;
+  background: currentColor;
+  transition:
+    transform var(--burger-duration) cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 200ms ease;
+}
+
+.burgerOpen .line:nth-child(1) {
+  transform: translateY(calc(var(--burger-gap) + var(--burger-line-height))) rotate(45deg);
+}
+.burgerOpen .line:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+.burgerOpen .line:nth-child(3) {
+  transform: translateY(calc(-1 * (var(--burger-gap) + var(--burger-line-height)))) rotate(-45deg);
+}
