@@ -21,7 +21,7 @@ export default function Header() {
     isClosing,
     isOpen,
     canGoBack,
-    visibleColumns,
+    renderedColumns,
     closeMenu,
     handleMouseEnter,
     handleMouseLeave,
@@ -52,7 +52,7 @@ export default function Header() {
 
         <DropdownPanel
           activePath={activePath}
-          visibleColumns={visibleColumns}
+          renderedColumns={renderedColumns}
           columnOffset={columnOffset}
           canGoBack={canGoBack}
           isClosing={isClosing}
