@@ -5,7 +5,7 @@ import { NavItem } from '../../../../config/header/nav-bar-config';
 import styles from './top-bar.module.css';
 import { VideoText } from "@/components/ui/video-text"
 import { ChevronDown } from 'lucide-react';
-import { BurgerButton } from '../burgerbutton/BurgerButton';
+import { BurgerButton } from '../headerburgerbutton/BurgerButton';
 
 interface TopBarProps {
   topNavRef: React.RefObject<HTMLElement | null>;
