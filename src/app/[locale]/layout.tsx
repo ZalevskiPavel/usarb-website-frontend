@@ -53,7 +53,8 @@ export default async function LocaleLayout({
       <body className="flex min-h-screen flex-col">
         <NextIntlClientProvider>
           <Header />
-          <main className="flex-1">{children}</main>
+          <main 
+          className={`${googleSans.variable} flex-1`}>{children}</main>
           <Footer />
         </NextIntlClientProvider>
       </body>
