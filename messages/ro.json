@@ -30,5 +30,51 @@
   },
   "Partners": {
     "title": "Partenerii noștri"
+  },
+  "Galery": {
+    "title": "Galerie"
+  },
+  "Breadcrumbs": {
+    "home": "Acasă",
+    "faculty": "Facultăți",
+    "literature": "Literatură",
+    "news": "Noutăți",
+    "about": "Despre"
+  },
+  "About": {
+    "title": "Despre noi",
+    "subtitle": "Câteva cuvinte despre cine suntem și ce facem.",
+    "vision": {
+      "title": "Viziunea noastră",
+      "text": "...",
+      "alt": "..."
+    },
+    "creators": {
+      "title": "Echipa noastră",
+      "text": "...",
+      "alt": "..."
+    },
+    "mission": {
+      "title": "Misiunea noastră",
+      "text": "...",
+      "alt": "..."
+    }
+  },
+  "Stats": {
+    "students": {
+      "value": "10K+",
+      "label": "Studenți",
+      "text": "..."
+    },
+    "years": {
+      "value": "80+",
+      "label": "Ani de istorie",
+      "text": "..."
+    },
+    "programs": {
+      "value": "50+",
+      "label": "Programe de studii",
+      "text": "..."
+    }
   }
 }

@@ -7,13 +7,44 @@ import { address, contacts } from "@/config/contacts";
 import Container from "../../Container";
 
 const socials = [
-  { name: "Instagram", href: "https://instagram.com/", icon: FaInstagram },
-  { name: "Facebook", href: "https://facebook.com/", icon: FaFacebook },
-  { name: "YouTube", href: "https://youtube.com/", icon: FaYoutube },
-  { name: "Telegram", href: "https://t.me/", icon: FaTelegram },
+  { name: "Instagram", href: "https://instagram.com/", icon: FaInstagram, gradient: "grad-instagram" },
+  { name: "Facebook", href: "https://facebook.com/", icon: FaFacebook, gradient: "grad-facebook" },
+  { name: "YouTube", href: "https://youtube.com/", icon: FaYoutube, gradient: "grad-youtube" },
+  { name: "Telegram", href: "https://t.me/", icon: FaTelegram, gradient: "grad-telegram" },
 ];
 
 const antiCorruptionUrl = "https://example.md";
+
+function SocialGradients() {
+  return (
+    <svg width="0" height="0" className="absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="grad-instagram" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0%" stopColor="#FEDA75" />
+          <stop offset="25%" stopColor="#FA7E1E" />
+          <stop offset="50%" stopColor="#D62976" />
+          <stop offset="75%" stopColor="#962FBF" />
+          <stop offset="100%" stopColor="#4F5BD5" />
+        </linearGradient>
+
+        <linearGradient id="grad-facebook" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#18ACFE" />
+          <stop offset="100%" stopColor="#0163E0" />
+        </linearGradient>
+
+        <linearGradient id="grad-youtube" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#FF4E45" />
+          <stop offset="100%" stopColor="#CD201F" />
+        </linearGradient>
+
+        <linearGradient id="grad-telegram" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#2AABEE" />
+          <stop offset="100%" stopColor="#229ED9" />
+        </linearGradient>
+      </defs>
+    </svg>
+  );
+}
 
 export default function Footer() {
   const t = useTranslations("Footer");
@@ -26,8 +57,9 @@ export default function Footer() {
   ];
 
   return (
-
     <footer className="border-t">
+      <SocialGradients />
+
       <Container>
         <div className="container mx-auto px-4 py-12 lg:py-16">
           <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr] lg:gap-8">
@@ -45,16 +77,19 @@ export default function Footer() {
                 {t("description")}
               </p>
               <ul className="mt-6 flex gap-2">
-                {socials.map(({ name, href, icon: Icon }) => (
+                {socials.map(({ name, href, icon: Icon, gradient }) => (
                   <li key={name}>
                     <a
                       href={href}
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={name}
-                      className="flex size-11 items-center justify-center text-muted-foreground transition-colors hover:text-foreground"
+                      className="flex size-11 items-center justify-center transition-transform hover:scale-110"
                     >
-                      <Icon className="size-5" />
+                      <Icon
+                        className="size-6"
+                        style={{ fill: `url(#${gradient})` }}
+                      />
                     </a>
                   </li>
                 ))}
@@ -133,7 +168,7 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-      </ Container >
+      </Container>
     </footer>
   );
 }
