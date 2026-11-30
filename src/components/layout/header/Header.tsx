@@ -17,6 +17,7 @@ export default function Header() {
 
   const width = useElementWidth(headerRef);
   const isMobile = width !== null && width < HEADER_CONFIG.mobileBreakpoint;
+  const isMiniMobile = width !== null && width < HEADER_CONFIG.miniMobileBreakpoint;
   const maxVisibleColumns = resolveColumns(width);
 
   const {
@@ -62,6 +63,7 @@ export default function Header() {
           isOpen={isOpen}
           isClosing={isClosing}
           isMobile={isMobile}
+          isMiniMobile={isMiniMobile}
           onToggleMobile={toggleMobileMenu}
           onCloseMenu={closeMenu}
           onSelectItem={handleSelect}
