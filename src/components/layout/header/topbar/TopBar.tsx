@@ -39,8 +39,10 @@ export function TopBar({
         {!isMobile && <Image
           src={'/images/logo_usarb.png'}
           alt="asdas"
-          width={100}
-          height={60}
+          width={160}
+          height={48}
+          style={{ width: "auto", height: "48px" }}
+          loading='eager'
         />}
         {(isMobile || !isOpen) && <div className={styles.logoText}>
           {<VideoText src="https://usarb.md/wp-content/uploads/2025/09/1%20(1).mp4">USARB</VideoText>}
