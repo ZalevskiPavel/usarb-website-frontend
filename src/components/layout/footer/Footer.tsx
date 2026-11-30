@@ -4,7 +4,7 @@ import { FaFacebook, FaInstagram, FaTelegram, FaYoutube } from "react-icons/fa";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { address, contacts } from "@/config/contacts";
-import Container from "../Container";
+import Container from "../../Container";
 
 const socials = [
   { name: "Instagram", href: "https://instagram.com/", icon: FaInstagram },
