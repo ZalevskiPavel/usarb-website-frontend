@@ -30,5 +30,51 @@
   },
   "Partners": {
     "title": "Our partners"
+  },
+  "Galery": {
+    "title": "Galery"
+  },
+  "Breadcrumbs": {
+    "home": "Home",
+    "faculty": "Faculties",
+    "literature": "Literature",
+    "news": "News",
+    "about": "About"
+  },
+  "About": {
+    "title": "About us",
+    "subtitle": "A few words about who we are and what we do.",
+    "vision": {
+      "title": "Our Vision",
+      "text": "...",
+      "alt": "..."
+    },
+    "creators": {
+      "title": "Our Creators",
+      "text": "...",
+      "alt": "..."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "text": "...",
+      "alt": "..."
+    }
+  },
+  "Stats": {
+    "students": {
+      "value": "10K+",
+      "label": "Students",
+      "text": "..."
+    },
+    "years": {
+      "value": "80+",
+      "label": "Years of history",
+      "text": "..."
+    },
+    "programs": {
+      "value": "50+",
+      "label": "Study programs",
+      "text": "..."
+    }
   }
 }

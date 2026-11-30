@@ -23,6 +23,7 @@ const montserrat = Montserrat({
   style: ["normal", "italic"],
   variable: "--font-montserrat",
   display: "swap",
+  preload: false,
 });
 
 export const metadata: Metadata = {

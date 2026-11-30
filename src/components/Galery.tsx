@@ -1,3 +1,5 @@
+import { useTranslations } from "next-intl"
+import SectionTitle from "./SectionTitle"
 import { BlurFade } from "./ui/blur-fade"
 
 const images = Array.from({ length: 20 }, (_, i) => {
@@ -8,13 +10,17 @@ const images = Array.from({ length: 20 }, (_, i) => {
 })
 
 export default function Galery() {
+  const t = useTranslations("Galery");
+
   return (
-    <section id="photos">
-      <div className="columns-4 gap-4 sm:columns-4">
+    <section id="photos" className="flex flex-col gap-8 px-4 py-8">
+      <SectionTitle>{t("title")}</SectionTitle>
+
+      <div className="columns-2 gap-4 sm:columns-3 lg:columns-4">
         {images.map((imageUrl, idx) => (
           <BlurFade key={imageUrl} delay={0.25 + idx * 0.05} inView>
             <img
-              className="mb-4 size-full rounded-lg object-contain"
+              className="mb-4 w-full rounded-lg object-cover"
               src={imageUrl}
               alt={`Random stock image ${idx + 1}`}
             />
@@ -24,4 +30,3 @@ export default function Galery() {
     </section>
   )
 }
-
