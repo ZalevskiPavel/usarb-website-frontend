@@ -1,8 +1,8 @@
-/* --- Верхняя панель --- */
+
 .topBar {
   max-width: 1400px;
   margin: 0 auto;
-  padding: 0 32px 0 0;
+  padding: 0 0 0 0;
   height: var(--header-height, 84px);
   display: flex;
   align-items: center;
@@ -10,7 +10,6 @@
 }
 
 .topBarMobile {
-  
   padding: 0;
 }
 
@@ -20,8 +19,27 @@
   will-change: transform;
 }
 
+.topActions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  height: 100%;
+}
+
+.localeSlot {
+  display: flex;
+  align-items: center;
+}
+
+.topBarMobile .topActions {
+  gap: 8px;
+}
+
 .topBarOpen .topNav {
-  transform: translateX(calc(-1 * (50vw - var(--shift-pct, 100%))));
+  transform: translateX(
+    calc(-1 * (50vw - var(--shift-pct, 100%)) + var(--locale-offset, 0px))
+  );
 }
 
 .logo {
@@ -38,7 +56,7 @@
   top: 5px;
   left: -50px;
   height: 84px;
-  width: 300px;
+  width: 250px;
   overflow: hidden;
 }
 

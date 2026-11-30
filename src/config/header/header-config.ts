@@ -2,8 +2,8 @@ import { navigationData, NavItem } from './nav-bar-config';
 
 export const HEADER_CONFIG = {
   /* Ниже меню бургер */
-  mobileBreakpoint: 992,
-
+  mobileBreakpoint: 1260,
+  miniMobileBreakpoint:410,
   /* Сколько колонок показывать */
   columns: [
     { minWidth: 992, columns: 3 },
