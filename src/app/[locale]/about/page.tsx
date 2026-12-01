@@ -1,5 +1,6 @@
 import Breadcrumbs from "@/components/Breadcrumbs";
 import Container from "@/components/Container";
+import DocLayout from "@/components/DocLayout";
 import FeatureCards from "@/components/FeatureCards";
 import Partners from "@/components/Partners";
 import SectionHeader from "@/components/SectionHeader";
@@ -9,6 +10,7 @@ import { useTranslations } from "next-intl";
 export default function About() {
   const t = useTranslations("About");
   const st = useTranslations("Stats");
+  const dt = useTranslations("Doc");
 
   const items = (["vision", "creators", "mission"] as const).map((key) => ({
     // image: `/images/about/${key}.jpg`,
@@ -31,6 +33,29 @@ export default function About() {
       <FeatureCards items={items} />
       <Partners />
       <Stats items={statsItems} />
+      <DocLayout
+        eyebrow={dt("date")}
+        title={dt("title")}
+        subtitle={dt("subtitle")}
+        tocTitle={dt("toc")}
+        sections={[
+          {
+            id: "history",
+            title: dt("history.title"),
+            content: (
+              <>
+                <p>{dt("history.p1")}</p>
+                <p>{dt("history.p2")}</p>
+              </>
+            ),
+          },
+          {
+            id: "mission",
+            title: dt("mission.title"),
+            content: <p>{dt("mission.p1")}</p>,
+          },
+        ]}
+      />
     </Container>
   )
 }
