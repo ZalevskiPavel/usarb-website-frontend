@@ -76,5 +76,20 @@
       "label": "Programe de studii",
       "text": "..."
     }
+  },
+  "Doc": {
+    "date": "18 martie 2026",
+    "title": "Despre universitate",
+    "subtitle": "O scurtă prezentare a istoriei, misiunii și valorilor noastre.",
+    "toc": "Pe această pagină",
+    "history": {
+      "title": "Istoria noastră",
+      "p1": "Universitatea a fost fondată în 1945 și a devenit unul dintre principalele centre educaționale ale regiunii.",
+      "p2": "Astăzi aici studiază mii de studenți la zeci de programe."
+    },
+    "mission": {
+      "title": "Misiunea noastră",
+      "p1": "Pregătim specialiști gata să lucreze într-o lume în schimbare."
+    }
   }
 }

@@ -76,5 +76,20 @@
       "label": "Study programs",
       "text": "..."
     }
+  },
+  "Doc": {
+    "date": "March 18, 2026",
+    "title": "About the university",
+    "subtitle": "A short overview of our history, mission and values.",
+    "toc": "On this page",
+    "history": {
+      "title": "Our history",
+      "p1": "The university was founded in 1945 and has grown into one of the leading educational centers of the region.",
+      "p2": "Today thousands of students study here across dozens of programs."
+    },
+    "mission": {
+      "title": "Our mission",
+      "p1": "We prepare specialists who are ready to work in a changing world."
+    }
   }
 }
