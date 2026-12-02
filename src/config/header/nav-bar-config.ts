@@ -13,6 +13,11 @@ export const navigationData: NavItem[] = [
         href: '/about',
     },
     {
+        id: 'news',
+        label: 'Noutăți',
+        href: '/news',
+    },
+    {
         id: 'facultati',
         label: 'Facultăți',
         href: '/faculties',
