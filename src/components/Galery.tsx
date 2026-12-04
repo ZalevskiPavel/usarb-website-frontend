@@ -13,8 +13,13 @@ export default function Galery() {
   const t = useTranslations("Galery");
 
   return (
-    <section id="photos" className="flex flex-col gap-8 px-4 py-8">
-      <SectionTitle>{t("title")}</SectionTitle>
+    <section id="photos" className="flex flex-col gap-8 py-8">
+      <SectionTitle
+        index={1}
+        description={t("description")}
+        actionHref="/events"
+        actionLabel={t("viewAll")}
+      >{t("title")}</SectionTitle>
 
       <div className="columns-2 gap-4 sm:columns-3 lg:columns-4">
         {images.map((imageUrl, idx) => (
