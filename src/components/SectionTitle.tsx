@@ -28,18 +28,10 @@ export default function SectionTitle({
     <div
       style={vars}
       className={cn(
-        " py-6 sm:py-8 px-4 ",
+        "py-6 sm:py-8 md:px-4",
         className,
       )}
     >
-      <span
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-14 -top-14 size-44 rounded-full border border-[color-mix(in_srgb,var(--sec)_16%,transparent)] sm:-right-20 sm:-top-20 sm:size-64"
-      />
-      <span
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-6 -top-6 size-24 rounded-full border border-[color-mix(in_srgb,var(--sec)_12%,transparent)] sm:-right-10 sm:-top-10 sm:size-36"
-      />
 
       <div className="relative flex items-center justify-between gap-4 sm:gap-8">
         <div className="flex min-w-0 gap-4 sm:gap-5">
