@@ -144,5 +144,9 @@
   "News": {
     "title": "News",
     "subtitle": "All the information published by the university"
+  },
+  "Faculties": {
+    "title": "Faculties",
+    "subtitle": "Explore our diverse faculties and the programs they offer."
   }
 }
