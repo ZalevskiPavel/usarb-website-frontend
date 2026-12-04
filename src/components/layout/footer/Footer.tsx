@@ -3,7 +3,7 @@ import { ExternalLink, Mail, MapPin, Phone } from "lucide-react";
 import { FaFacebook, FaInstagram, FaTelegram, FaYoutube } from "react-icons/fa";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { address, contacts } from "@/config/contacts";
+import { address, contacts, dataProtection } from "@/config/contacts";
 import Container from "../../Container";
 
 const socials = [
@@ -13,7 +13,7 @@ const socials = [
   { name: "Telegram", href: "https://t.me/", icon: FaTelegram, gradient: "grad-telegram" },
 ];
 
-const antiCorruptionUrl = "https://example.md";
+const antiCorruptionUrl = "https://cna.md";
 
 function SocialGradients() {
   return (
@@ -96,57 +96,95 @@ export default function Footer() {
               </ul>
             </div>
 
-            {columns.map(({ contact, showAddress }) => (
-              <div key={contact.id}>
-                <h3 className="mb-4 text-sm font-semibold tracking-tight">
-                  {tc(`items.${contact.id}.name`)}
-                </h3>
-                <ul className="space-y-3 text-sm text-muted-foreground">
-                  {showAddress && (
-                    <li className="flex gap-2">
-                      <MapPin className="mt-0.5 size-4 shrink-0" aria-hidden />
-                      <span>{address}</span>
-                    </li>
-                  )}
-                  {contact.phones.map((p) => (
-                    <li key={p} className="flex gap-2">
-                      <Phone className="mt-0.5 size-4 shrink-0" aria-hidden />
-                      <a
-                        href={`tel:${p.replace(/\s/g, "")}`}
-                        className="hover:text-foreground"
-                      >
-                        {p}
-                      </a>
-                    </li>
-                  ))}
-                  {contact.emails.map((e) => (
-                    <li key={e} className="flex gap-2">
-                      <Mail className="mt-0.5 size-4 shrink-0" aria-hidden />
-                      <a href={`mailto:${e}`} className="break-all hover:text-foreground">
-                        {e}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+            <div>
+              <h3 className="mb-4 text-sm font-semibold tracking-tight">
+                {tc(`items.${first.id}.footerName`)}
+              </h3>
+              <ul className="space-y-3 text-sm text-muted-foreground">
+                {(
+                  <li className="flex gap-2">
+                    <MapPin className="mt-0.5 size-4 shrink-0" aria-hidden />
+                    <span>{address}</span>
+                  </li>
+                )}
+                {first.phones.map((p) => (
+                  <li key={p} className="flex gap-2">
+                    <Phone className="mt-0.5 size-4 shrink-0" aria-hidden />
+                    <a
+                      href={`tel:${p.replace(/\s/g, "")}`}
+                      className="hover:text-foreground"
+                    >
+                      {p}
+                    </a>
+                  </li>
+                ))}
+                {first.emails.map((e) => (
+                  <li key={e} className="flex gap-2">
+                    <Mail className="mt-0.5 size-4 shrink-0" aria-hidden />
+                    <a href={`mailto:${e}`} className="break-all hover:text-foreground">
+                      {e}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="mb-4 text-sm font-semibold tracking-tight">
+                {t("antiHarassment.title")}
+              </h3>
+              <ul className="space-y-3 text-sm">
+                <li key={dataProtection[0].id} className="flex gap-2 text-muted-foreground">
+                    <Mail className="mt-0.5 size-4 shrink-0" aria-hidden />
+                    <a href={`mailto:${dataProtection[0].email}`} className="break-all hover:text-foreground">
+                      {dataProtection[0].email}
+                    </a>
+                </li>
+                <li className="text-sm font-semibold mb-4">
+                  {t("antiHarassment.description")}
+                </li>
+                <li key={dataProtection[1].id} className="flex gap-2 text-muted-foreground">
+                    <Mail className="mt-0.5 size-4 shrink-0" aria-hidden />
+                    <a href={`mailto:${dataProtection[1].email}`} className="break-all hover:text-foreground">
+                      {dataProtection[1].email}
+                    </a>
+                </li>
+              </ul>
+            </div>
 
             <div>
               <h3 className="mb-4 text-sm font-semibold tracking-tight">
                 {t("antiCorruption.title")}
               </h3>
-              <p className="text-sm text-muted-foreground">
-                {t("antiCorruption.description")}
-              </p>
-              <a
-                href={antiCorruptionUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-medium hover:underline"
-              >
-                {t("antiCorruption.link")}
-                <ExternalLink className="size-4" aria-hidden />
-              </a>
+              <ul className="space-y-3">
+                <p className="text-sm text-muted-foreground">
+                  {t("antiCorruption.description")}
+                </p>
+                <a
+                  href={antiCorruptionUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex gap-1"
+                  >
+                  <Image
+                    src="/images/cna-logo.webp"
+                    alt="Visit Example.com"
+                    width={50}
+                    height={59}
+                    className="rounded-md opacity-90 hover:opacity-100 transition"
+                  />
+                </a>
+                <a
+                  href="https://example.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-2 flex min-h-11 items-center gap-1.5 text-sm font-medium hover:underline"
+                >
+                  {t("antiCorruption.link")}
+                  <ExternalLink className="size-4" aria-hidden />
+                </a>
+              </ul>
+              
             </div>
           </div>
         </div>
