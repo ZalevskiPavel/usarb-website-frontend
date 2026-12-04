@@ -95,5 +95,9 @@
       "title": "Our mission",
       "p1": "We prepare specialists who are ready to work in a changing world."
     }
+  },
+  "News": {
+    "title": "News",
+    "subtitle": "All the information published by the university"
   }
 }

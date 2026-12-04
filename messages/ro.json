@@ -95,5 +95,9 @@
       "title": "Misiunea noastră",
       "p1": "Pregătim specialiști gata să lucreze într-o lume în schimbare."
     }
+  },
+  "News": {
+    "title": "Noutăți",
+    "subtitle": "Toate informațiile publicate de către universitate"
   }
 }

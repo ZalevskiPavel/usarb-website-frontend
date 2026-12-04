@@ -5,6 +5,9 @@ import { BlogCard } from "@/components/BlogCard";
 import { TagFilter } from "@/components/TagFilter";
 import {source} from "@/lib/source";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import SectionHeader from "@/components/SectionHeader";
+import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 
 interface BlogData {
   title: string;
@@ -73,6 +76,8 @@ export default async function News({
     return acc;
   }, {} as Record<string, number>);
 
+  const t = await getTranslations("News");
+
   return (
     <div className="min-h-screen bg-background relative">
       <div className="absolute top-0 left-0 z-0 w-full h-[200px] [mask-image:linear-gradient(to_top,transparent_25%,black_95%)]"></div>
@@ -80,12 +85,13 @@ export default async function News({
         <div className="max-w-7xl mx-auto w-full">
           <div className="flex flex-col gap-2">
             <Breadcrumbs />
-            <h1 className="font-medium text-4xl md:text-5xl tracking-tighter">
+            <SectionHeader title={t("title")} subtitle={t("subtitle")} />
+            {/* <h1 className="font-medium text-4xl md:text-5xl tracking-tighter">
               Noutăți
             </h1>
             <p className="text-muted-foreground text-sm md:text-base lg:text-lg">
               Toate informațiile publicate de către universitate
-            </p>
+            </p> */}
           </div>
         </div>
         {allTags.length > 0 && (
