@@ -14,7 +14,7 @@ export default function SectionHeader({
   className = "",
 }: SectionHeaderProps) {
   return (
-    <header className={`flex flex-col gap-4 py-12 md:py-16 ${className}`}>
+    <header className={`flex flex-col gap-4 pb-12 md:pb-16 ${className}`}>
       <Tag className="max-w-3xl text-3xl font-semibold tracking-tight text-neutral-900 md:text-5xl">
         {title}
       </Tag>
