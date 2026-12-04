@@ -12,10 +12,10 @@ export default function Faculties() {
 
 
   const items = [
-    { image: 'https://picsum.photos/id/1015/900/1200', label: 'Canyon', link: '#' },
-  { image: 'https://picsum.photos/id/1018/900/1200', label: 'Ridgeline', link: '#' },
-  { image: 'https://picsum.photos/id/1039/900/1200', label: 'Falls', link: '#' },
-  { image: 'https://picsum.photos/id/1043/900/1200', label: 'Harbour', link: '#' },
+    { image: 'https://picsum.photos/id/1015/900/1200', label: 'Canyon', link: '/about' },
+  { image: 'https://picsum.photos/id/1018/900/1200', label: 'Ridgeline', link: '/about' },
+  { image: 'https://picsum.photos/id/1039/900/1200', label: 'Falls', link: '/about' },
+  { image: 'https://picsum.photos/id/1043/900/1200', label: 'Harbour', link: '/about' },
   ];
 
 
