@@ -34,6 +34,16 @@ export default function TableOfContents({ items, title }: TableOfContentsProps) 
     return () => observer.disconnect();
   }, [items]);
 
+  const handleClick = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+
+    e.preventDefault();
+    el.scrollIntoView({ behavior: "smooth", block: "start" });
+    history.replaceState(null, "", `#${id}`);
+    setActiveId(id);
+  };
+
   return (
     <nav aria-label={title}>
       {title && (
@@ -49,6 +59,7 @@ export default function TableOfContents({ items, title }: TableOfContentsProps) 
             <li key={item.id}>
               <a
                 href={`#${item.id}`}
+                onClick={(e) => handleClick(e, item.id)}
                 aria-current={isActive ? "location" : undefined}
                 className={`-ml-px block border-l-2 py-1.5 pl-4 text-sm transition-colors ${isActive
                   ? "border-neutral-900 font-medium text-neutral-900"
