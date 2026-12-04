@@ -42,7 +42,7 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) notFound();
 
   return (
-    <html lang={locale} className={`${googleSans.variable} ${montserrat.variable}`}>
+    <html lang={locale} className={`${googleSans.variable} ${montserrat.variable} scroll-smooth`}>
       <body className="flex min-h-screen flex-col">
         <NextIntlClientProvider>
           <Header />
