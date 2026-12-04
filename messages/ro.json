@@ -50,17 +50,17 @@
     "subtitle": "Câteva cuvinte despre cine suntem și ce facem.",
     "vision": {
       "title": "Viziunea noastră",
-      "text": "...",
+      "text": "O universitate modernă și deschisă spre Europa, care unește tradiția academică din Bălți cu cercetarea aplicată, inovația și pregătirea specialiștilor gata pentru provocările reale ale societății.",
       "alt": "..."
     },
     "creators": {
       "title": "Echipa noastră",
-      "text": "...",
+      "text": "Începută în 1945 și purtând numele iluministului Alecu Russo, universitatea s-a clădit prin munca generațiilor de profesori, cercetători, absolvenți și lideri academici care au modelat cultura și știința regiunii",
       "alt": "..."
     },
     "mission": {
       "title": "Misiunea noastră",
-      "text": "...",
+      "text": "Formăm profesioniști competenți și gânditori critici, susținem cercetarea științifică și dezvoltăm un campus viu unde educația, cultura și cooperarea internațională merg mână în mână.",
       "alt": "..."
     }
   },
@@ -68,17 +68,17 @@
     "students": {
       "value": "10K+",
       "label": "Studenți",
-      "text": "..."
+      "text": "Comunitate activă de studenți din nordul Moldovei și din străinătate"
     },
     "years": {
       "value": "80+",
       "label": "Ani de istorie",
-      "text": "..."
+      "text": "Tradiție academică fondată în 1945 și dedicată educației și culturii"
     },
     "programs": {
       "value": "50+",
       "label": "Programe de studii",
-      "text": "..."
+      "text": "Licență, masterat și doctorat în domenii cheie actuale"
     }
   },
   "Doc": {
@@ -86,6 +86,10 @@
     "title": "Despre universitate",
     "subtitle": "O scurtă prezentare a istoriei, misiunii și valorilor noastre.",
     "toc": "Pe această pagină",
+    "about": {
+      "title": "Despre Universitate",
+      "p1": "Universitatea de Stat „Alecu Russo” din Bălți (USARB) este o instituție de învățământ superior din Republica Moldova, acreditată la nivel instituțional de către Agenția Română de Asigurare a Calității în Învățământul Superior (membră ENQA, înregistrată în EQAR)."
+    },
     "history": {
       "title": "Istoria noastră",
       "p1": "Universitatea a fost fondată în 1945 și a devenit unul dintre principalele centre educaționale ale regiunii.",
@@ -94,6 +98,47 @@
     "mission": {
       "title": "Misiunea noastră",
       "p1": "Pregătim specialiști gata să lucreze într-o lume în schimbare."
+    },
+    "message": {
+      "title": "Mesajul Rectoarei",
+      "h1": "Dragi prieteni,",
+      "p1": "Universitatea de Stat „Alecu Russo” din Bălți (USARB), fondată în anul 1945, se mândrește cu istoria sa bogată, tradițiile statornice și angajamentul ferm față de excelența academică și inovația în educație.",
+      "p2": "Universitatea noastră pregătește specialiști înalt calificați, capabili să se integreze rapid pe piața muncii și să rămână competitivi într-un mediu profesional în continuă schimbare. Suntem mândri de absolvenții noștri de succes, activi în domenii diverse precum Educația, Filologia, Dreptul, Științele Economice, Ingineria, IT, Administrația Publică, Psihologia, Jurnalismul și Artele. Prin contribuțiile lor remarcabile, aceștia joacă un rol esențial în dezvoltarea și progresul societății.",
+      "p3": "Universitatea de Stat „Alecu Russo” din Bălți trece printr-un amplu proces de digitalizare și modernizare. Dotăm spațiile didactice și de cercetare cu tehnologii actuale și aliniem programele de studii la cerințele pieței muncii. Parteneriatele de lungă durată stabilite cu instituții și organizații prestigioase sunt esențiale pentru modelarea viitorului. Aceste colaborări le oferă studenților noștri oportunități valoroase de a-și valorifica pe deplin potențialul și de a interacționa cu cercetători consacrați încă din primele etape ale formării lor profesionale. Inovația este parte integrantă a tuturor programelor noastre academice, asigurându-le absolvenților un viitor de succes și contribuind la progresul societății.",
+      "p4": "Campusul nostru modern și elegant, situat în inima municipiului Bălți, cuprinde blocuri de studii, Biblioteca Științifică, cantina studențească, săli de sport, spații pentru activități culturale, precum și cămine confortabile.",
+      "p5": "Comunitatea academică a Universității – studenți, cadre didactice și științifice, cercetători, personal administrativ și auxiliar, absolvenți și parteneri – contribuie la crearea unui mediu progresiv și stabil, deschis colaborării naționale și internaționale, un spațiu în care fiecare student și angajat își poate dezvolta ideile creative și își poate atinge potențialul personal și profesional.",
+      "p6": "Vă urăm bun venit la Universitatea de Stat „Alecu Russo” din Bălți și vă încurajăm să deveniți membri ai familiei academice USARB.",
+      "function": "Rectoare,",
+      "name": "Natalia Gașițoi"
+    },
+    "cisd": {
+      "title": "Consiliul pentru Dezvoltare Strategică Instituțională",
+      "overview": "Consiliul pentru Dezvoltare Strategică Instituțională (CDSI) este organul de conducere al USARB. Acesta se întrunește cel puțin o dată pe trimestru sau ori de câte ori este necesar, la inițiativa președintelui sau a cel puțin 1/3 dintre membrii săi.",
+      "p1": "Competențe și atribuții",
+      "p2": "Coordonarea elaborării Planului de Dezvoltare Strategică Instituțională, care include viziunea, misiunea, strategiile de dezvoltare și principalele acțiuni ale Universității pentru o perioadă de cel puțin cinci ani și se prezintă Senatului spre aprobare.",
+      "p3": "Monitorizarea și evaluarea utilizării eficiente a resurselor financiare și prezentarea proiectului bugetului universitar Senatului spre aprobare.",
+      "p4": "Aprobarea contractului-cadru de studii și a cuantumului taxelor de studii.",
+      "p5": "Asigurarea managementului instituțional privind drepturile de proprietate intelectuală și transferul tehnologic.",
+      "p6": "Adoptarea deciziilor, cu avizul favorabil al Senatului, privind dezvoltarea și consolidarea patrimoniului instituției, cu cel puțin 2/3 din voturile membrilor.",
+      "p7": "Adoptarea deciziilor, cu avizul favorabil al Senatului, privind inițierea și sistarea programelor de studii, cu cel puțin 2/3 din voturile membrilor.",
+      "p8": "Adoptarea deciziilor, cu avizul favorabil al Senatului, privind metodologia de salarizare și stimulare a personalului.",
+      "p9": "Adoptarea deciziilor, cu avizul favorabil al Senatului, privind activitățile antreprenoriale, parteneriatele public-private și cooperarea cu mediul de afaceri.",
+      "p10": "Adoptarea deciziilor, cu avizul favorabil al Senatului, privind participarea la consorții și fuzionarea cu alte instituții de învățământ superior.",
+      "p11": "Organizarea și desfășurarea alegerilor pentru funcția de rector în conformitate cu Regulamentul privind organizarea și desfășurarea alegerilor rectorului USARB.",
+      "p12": "Componență și mandat",
+      "p13": "Consiliul este format din nouă membri: trei membri desemnați de Ministerul Educației (doi membri) și de Ministerul Finanțelor (un membru), persoanele desemnate neputând fi angajate în cadrul ministerelor respective.",
+      "p14": "Doi membri din rândul cadrelor didactice titulare ale USARB care nu dețin funcții administrative și nu sunt membri ai Senatului, aleși prin vot secret de adunarea generală a membrilor consiliilor facultăților și a reprezentanților studenților din Senat și consiliile facultăților (adunarea generală a electorilor).",
+      "p15": "Doi membri delegați de Senat, care sunt experți externi și nu au statut de angajați ai USARB.",
+      "p16": "Rectorul și prorectorul responsabil de probleme financiare.",
+      "p17": "În componența Consiliului trebuie să se regăsească economiști și juriști, persoana desemnată de Ministerul Finanțelor trebuie să dețină competențe specifice în monitorizare și audit financiar, iar la constituire trebuie respectat principiul echilibrului de gen.",
+      "p18": "Membrii CDSI sunt numiți pe un termen de cinci ani.",
+      "p19": "Conducere, indemnizații, responsabilitate și alegeri",
+      "p20": "Președintele CDSI este ales de membrii acestuia; angajații USARB nu pot fi aleși în funcția de președinte.",
+      "p21": "Membrii CDSI desemnați de USARB primesc o indemnizație lunară, cu excepția rectorului și a prorectorului, achitată din bugetul USARB pentru membrii desemnați de universitate și din bugetul fondatorului pentru membrii desemnați de fondator și de Ministerul Finanțelor (un salariu mediu pe economie pentru membri și două salarii medii pe economie pentru președinte).",
+      "p22": "Membrii CDSI poartă răspundere personală pentru deciziile adoptate, conform legislației în vigoare.",
+      "p23": "Senatul întreprinde măsurile necesare și inițiază procedura de numire a noilor membri ai CDSI cu cel puțin 30 de zile înainte de expirarea mandatului membrilor actuali.",
+      "p24": "Alegerea membrilor din rândul cadrelor didactice titulare ale USARB este organizată de Comisia Electorală a Universității conform regulamentului de funcționare a CDSI aprobat de Senat; candidatul este declarat ales dacă obține cel puțin jumătate plus unu din voturile celor care au participat, cu condiția participării a cel puțin 2/3 din membrii eligibili ai comunității academice.",
+      "p25": "Alegerea membrilor experți externi delegați de Senat are loc în cadrul ședinței Senatului, prin vot universal, direct, secret și liber exprimat; candidatul este declarat ales dacă obține cel puțin jumătate plus unu din voturile membrilor Senatului participanți la vot, cu condiția participării a cel puțin 2/3 din membrii Senatului."
     }
   },
   "News": {

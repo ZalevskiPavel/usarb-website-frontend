@@ -50,17 +50,17 @@
     "subtitle": "A few words about who we are and what we do.",
     "vision": {
       "title": "Our Vision",
-      "text": "...",
+      "text": "A forward-looking university connected to the European academic space, blending Bălți’s scholarly heritage with practical research, digital growth, and education tailored to modern careers.",
       "alt": "..."
     },
     "creators": {
       "title": "Our Creators",
-      "text": "...",
+      "text": "Rooted in 1945 and named after writer and thinker Alecu Russo, the university was shaped by generations of educators, researchers, alumni, and academic leaders who built its intellectual identity.",
       "alt": "..."
     },
     "mission": {
       "title": "Our Mission",
-      "text": "...",
+      "text": "We educate capable specialists and independent thinkers, advance meaningful research, and foster an active academic community grounded in science, culture, and international exchange",
       "alt": "..."
     }
   },
@@ -68,17 +68,17 @@
     "students": {
       "value": "10K+",
       "label": "Students",
-      "text": "..."
+      "text": "An active student community from northern Moldova and abroad."
     },
     "years": {
       "value": "80+",
       "label": "Years of history",
-      "text": "..."
+      "text": "Academic tradition rooted in 1945, built on science and culture"
     },
     "programs": {
       "value": "50+",
       "label": "Study programs",
-      "text": "..."
+      "text": "Bachelor’s, master’s, and doctoral tracks across core fields"
     }
   },
   "Doc": {
@@ -86,6 +86,10 @@
     "title": "About the university",
     "subtitle": "A short overview of our history, mission and values.",
     "toc": "On this page",
+    "about": {
+      "title": "About the university",
+      "p1": "Alecu Russo State University of Bălți (USARB) is a higher education institution in the Republic of Moldova, institutionally accredited by the Romanian Agency for Quality Assurance in Higher Education (an ENQA member registered in EQAR)."
+    },
     "history": {
       "title": "Our history",
       "p1": "The university was founded in 1945 and has grown into one of the leading educational centers of the region.",
@@ -94,6 +98,47 @@
     "mission": {
       "title": "Our mission",
       "p1": "We prepare specialists who are ready to work in a changing world."
+    },
+    "message": {
+      "title": "Message from the Rector",
+      "h1": "Dear friends,",
+      "p1": "Alecu Russo Balti State University (USARB), founded in 1945, takes pride in its rich history, longstanding traditions and its unwavering commitment to academic excellence and innovation in education.",
+      "p2": "Our University prepares highly qualified specialists who can integrate quickly into the labor market and remain competitive in an ever-evolving professional environment. We are proud of our successful alumni who are active in various fields such as Education, Philology, Law, Economics, Engineering, IT, Public Administration, Psychology, Journalism, and Arts. Through their remarkable contributions, they play a vital role in the development and advancement of society.",
+      "p3": "Alecu Russo Balti State University is undergoing a comprehensive process of digitalization and modernization. We are equipping our educational and research spaces with up-to-date technology and aligning our study programs with current labor market requirements. The long-standing partnerships we have established with prestigious institutions and organizations are essential in shaping the future. These collaborations allow us to offer our students valuable opportunities to fully explore their potential and to engage with distinguished researchers from the early stages of their professional formation. Innovation is an integral part of all our academic programs, ensuring our graduates a successful future and contributing to societal progress.",
+      "p4": "Our modern and elegant campus, located in the heart of Bălți, consists of academic buildings, the Scientific Library, the student cafeteria, sports halls, spaces for cultural activities as well as comfortable dormitories.",
+      "p5": "The University’s academic community – students, academic staff, researchers, administrative and support personnel, alumni, and our partners, all contribute to the creation of a progressive and stable environment, open to national and international collaboration, a space where every student and staff member can develop their creative ideas and achieve their personal and professional potential.",
+      "p6": "We warmly welcome you to Alecu Russo Balti State University and encourage you to become members of the USARB academic family.",
+      "function": "Rector,",
+      "name": "Natalia Gașițoi"
+    },
+    "cisd": {
+      "title": "Council for Institutional Strategic Development",
+      "overview": "The Council for Institutional Strategic Development (CISD) is the governing body of USARB. It convenes at least once per quarter or whenever necessary, at the initiative of the chair or at least 1/3 of its members.",
+      "p1": "Competences and Responsibilities",
+      "p2": "Coordinating the drafting of the Institutional Strategic Development Plan, which includes the University’s vision, mission, development strategies, and main actions for a period of at least five years, and which is submitted to the Senate for approval.",
+      "p3":  "Monitoring and evaluating the efficient use of financial resources and submitting the draft university budget to the Senate for approval.",
+      "p4":  "Approving the standard study contract and the amount of tuition fees.",
+      "p5":  "Ensuring institutional management regarding intellectual property rights and technology transfer.",
+      "p6":  "Making decisions, with the Senate’s favourable opinion, concerning the development and consolidation of the institution’s assets, with at least 2/3 of the members’ votes.",
+      "p7":  "Making decisions, with the Senate’s favourable opinion, concerning the initiation and termination of study programmes, with at least 2/3 of the members’ votes.",
+      "p8":  "Making decisions, with the Senate’s favourable opinion, concerning the methodology for staff remuneration and incentives.",
+      "p9":  "Making decisions, with the Senate’s favourable opinion, concerning entrepreneurial activities, public-private partnerships, and cooperation with the business environment.",
+      "p10":  "Making decisions, with the Senate’s favourable opinion, concerning participation in consortia and mergers with other higher education institutions.",
+      "p11":  "Organizing and conducting the elections for the position of rector in accordance with the Regulation on the organization and conduct of the USARB rector elections.",
+      "p12": "Composition and Term",
+      "p13": "The Council consists of nine members: three members designated by the Ministry of Education (two members) and the Ministry of Finance (one member), who may not be employed within the respective ministries.",
+      "p14": "Two members from among full-time USARB teaching staff who do not hold administrative positions and are not members of the Senate, elected by secret ballot by the general assembly of faculty council members and student representatives from the Senate and faculty councils (general assembly of electors).",
+      "p15": "Two members delegated by the Senate, who are external experts and do not have the status of USARB employees.",
+      "p16": "The rector and the vice-rector responsible for financial matters.",
+      "p17": "The composition must include economists and legal experts, the designee of the Ministry of Finance must have specific competences in financial monitoring and auditing, and the principle of gender balance must be observed.",
+      "p18": "CISD members are appointed for a five-year term.",
+      "p19":"Leadership, Remuneration, Responsibility, and Elections",
+      "p20": "The CISD chair is elected by its members; USARB employees cannot be elected as chair.",
+      "p21": "CISD members designated by USARB receive a monthly allowance, except for the rector and vice-rector, paid from the USARB budget for university-designated members and from the founder’s budget for members designated by the founder and the Ministry of Finance (one average national salary for members and two average national salaries for the chair).",
+      "p22":  "CISD members bear personal responsibility for the decisions adopted, in accordance with current legislation.",
+      "p23": "The Senate initiates the procedure for appointing new CISD members at least 30 days before the expiration of the current members’ mandate.",
+      "p24": "Elections of full-time teaching staff members are organized by the University Electoral Commission under the CISD functioning regulation approved by the Senate; a candidate is elected with at least half plus one of the votes cast, provided at least 2/3 of eligible academic community members participate.",
+      "p25": "Elections of external expert members delegated by the Senate take place during a Senate meeting by universal, direct, secret, and freely expressed vote; a candidate is elected with at least half plus one of the votes of participating Senate members, provided at least 2/3 of Senate members participate."
     }
   },
   "News": {
