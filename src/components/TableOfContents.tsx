@@ -8,8 +8,8 @@ export interface TocItem {
 }
 
 interface TableOfContentsProps {
-  items: TocItem[];
-  title: string;
+  items: { id: string; title: string }[];
+  title?: string;
 }
 
 export default function TableOfContents({ items, title }: TableOfContentsProps) {
@@ -36,9 +36,12 @@ export default function TableOfContents({ items, title }: TableOfContentsProps) 
 
   return (
     <nav aria-label={title}>
-      <p className="mb-4 text-sm font-semibold uppercase tracking-wide text-neutral-900">
-        {title}
-      </p>
+      {title && (
+        <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-neutral-900">
+          {title}
+        </p>
+      )}
+
       <ul className="flex flex-col border-l border-neutral-200">
         {items.map((item) => {
           const isActive = activeId === item.id;
@@ -48,8 +51,8 @@ export default function TableOfContents({ items, title }: TableOfContentsProps) 
                 href={`#${item.id}`}
                 aria-current={isActive ? "location" : undefined}
                 className={`-ml-px block border-l-2 py-1.5 pl-4 text-sm transition-colors ${isActive
-                    ? "border-neutral-900 font-medium text-neutral-900"
-                    : "border-transparent text-neutral-500 hover:text-neutral-900"
+                  ? "border-neutral-900 font-medium text-neutral-900"
+                  : "border-transparent text-neutral-500 hover:text-neutral-900"
                   }`}
               >
                 {item.title}

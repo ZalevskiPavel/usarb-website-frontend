@@ -6,16 +6,20 @@ import Hero from "@/components/Hero";
 
 export default function Home() {
   return (
-    <Container className="px-0 md:px-6">
+    <section>
       <Hero
         src="https://placehold.co/1920x1080.png"
         alt={"alt"}
         title={"title"}
         subtitle={"subtitle"}
+        height={80}
       />
-      <Links />
-      <Galery />
-      <Partners />
-    </Container>
+
+      <Container className="px-0 md:px-6">
+        <Links />
+        <Galery />
+        <Partners />
+      </Container>
+    </section>
   );
 }

@@ -49,7 +49,7 @@ export default function DocLayout({
               {tocTitle}
             </summary>
             <div className="mt-4">
-              <TableOfContents items={toc} title={tocTitle} />
+              <TableOfContents items={toc} />
             </div>
           </details>
         </aside>
