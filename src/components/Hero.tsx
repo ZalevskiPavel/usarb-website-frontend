@@ -1,14 +1,13 @@
 import Image from "next/image";
 import type { CSSProperties } from "react";
+import Container from "./Container";
 
 interface HeroProps {
   src: string;
   alt: string;
   title?: string;
   subtitle?: string;
-  /** Высота на десктопе (md и выше), % от видимой области под хедером. По умолчанию 70. */
   height?: number;
-  /** Высота на мобильных, % от видимой области под хедером. По умолчанию 60. */
   mobileHeight?: number;
   className?: string;
 }
@@ -41,23 +40,22 @@ export default function Hero({
         className="object-cover"
       />
 
-      <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-black/10 md:bg-gradient-to-r md:from-black/70 md:via-black/40 md:to-transparent" />
-
       {(title || subtitle) && (
-        <div className="relative mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 md:py-12">
-          <div className="flex max-w-xl flex-col gap-3 border-l-2 border-white pl-4 text-white sm:gap-4 sm:pl-6">
+        <Container>
+          <div className="bg-white relative flex max-w-2xl flex-col gap-3 border-l-4 border-green-900 py-10 pl-4 pr-4 text-green-900 sm:gap-4 sm:pl-6 md:py-12">
             {title && (
-              <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl md:text-6xl">
+              <h1 className="text-3xl font-semibold tracking-tight text-green-900 sm:text-4xl md:text-6xl">
                 {title}
               </h1>
             )}
             {subtitle && (
-              <p className="text-base leading-7 text-white/90 sm:text-lg md:text-xl">
+              <p className="text-base leading-7 text-green-900 sm:text-lg md:text-xl">
                 {subtitle}
               </p>
             )}
           </div>
-        </div>
+        </Container>
+
       )}
     </section>
   );

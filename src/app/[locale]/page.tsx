@@ -3,15 +3,18 @@ import Partners from "@/components/Partners";
 import Container from "@/components/Container";
 import Links from "@/components/LinksLine";
 import Hero from "@/components/Hero";
+import { useTranslations } from "next-intl";
 
 export default function Home() {
+  const t = useTranslations("Home")
+
   return (
     <section>
       <Hero
-        src="https://placehold.co/1920x1080.png"
+        src="/images/hero2.webp"
         alt={"alt"}
-        title={"title"}
-        subtitle={"subtitle"}
+        title={t("title")}
+        subtitle={t("subtitle")}
         height={80}
       />
 
