@@ -5,10 +5,22 @@
   "Footer": {
     "home": "Acasă",
     "description": "Universitatea de Stat „Alecu Russo” din Bălți.",
+    "antiHarassment": {
+      "title": "Pentru raportarea cazurilor de hărțuire",
+      "description": "Dumitru Dumitrașcu - responsabil cu protecția datelor cu caracter personal",
+      "items": {
+        "harassment": {
+          "name": "Hărțuire"
+        },
+        "dataProtection": {
+          "name": "Protecția datelor cu caracter personal"
+        }
+      }
+    },
     "antiCorruption": {
       "title": "Anticorupție",
       "description": "Raportați cazuri de corupție sau aflați mai multe pe site-ul oficial.",
-      "link": "Accesați site-ul"
+      "link": "Sugestii și reclamații"
     },
     "copyright": "Copyright © 2004-{year} Universitatea de Stat „Alecu Russo” din Bălți. Toate drepturile rezervate.",
     "terms": "Termeni și condiții",
@@ -21,7 +33,8 @@
     "mapTitle": "Harta cu locația universității",
     "items": {
       "rectorate": {
-        "name": "Rectorat"
+        "name": "Rectorat",
+        "footerName": "Adresa universității"
       },
       "admissions": {
         "name": "Comisia de admitere"

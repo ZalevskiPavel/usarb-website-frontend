@@ -5,10 +5,22 @@
   "Footer": {
     "home": "Home",
     "description": "Alecu Russo Balti State University.",
+    "antiHarassment": {
+      "title": "Report the cases of harassment",
+      "description": "Dumitru Dumitrashcu - responsible for protection of personal data",
+      "items": {
+        "harassment": {
+          "name": "Harassment"
+        },
+        "dataProtection": {
+          "name": "Data protection"
+        }
+      }
+    },
     "antiCorruption": {
       "title": "Anti-corruption",
       "description": "Report corruption or find out more on the official website.",
-      "link": "Visit the website"
+      "link": "Suggestions & reclamations"
     },
     "copyright": "Copyright © 2004-{year} Alecu Russo Balti State University. All rights reserved.",
     "terms": "Terms and Conditions",
@@ -21,7 +33,8 @@
     "mapTitle": "Map showing the university location",
     "items": {
       "rectorate": {
-        "name": "Rectorate"
+        "name": "Rectorate",
+        "footerName": "University address"
       },
       "admissions": {
         "name": "Admissions office"
