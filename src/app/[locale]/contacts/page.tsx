@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { address, contacts, mapSrc } from "@/config/contacts";
 import Container from "@/components/Container";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import SectionHeader from "@/components/SectionHeader";
 
 const cardClass =
   "rounded-none border-neutral-200 border-l-2 border-l-neutral-900 shadow-none";
@@ -17,10 +18,7 @@ export default function Contacts() {
 
       <div className="grid gap-6 lg:grid-cols-5">
         <div className="flex flex-col lg:col-span-2 lg:h-[640px]">
-          <header className="mb-8">
-            <h1 className="text-3xl font-bold tracking-tight">{t("title")}</h1>
-            <p className="mt-2 max-w-2xl text-muted-foreground">{t("subtitle")}</p>
-          </header>
+          <SectionHeader title={t("title")} subtitle={t("subtitle")} />
 
           <ul className="max-h-[480px] min-h-0 flex-1 space-y-4 overflow-y-auto pr-2 lg:max-h-none">
             <li>

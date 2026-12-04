@@ -30,7 +30,7 @@ export default function DocLayout({
     <article className={`w-full py-12 md:py-16 ${className}`}>
       <header className="flex max-w-3xl flex-col gap-4">
         {eyebrow && <p className="text-sm text-neutral-500">{eyebrow}</p>}
-        <h1 className="text-4xl font-semibold leading-tight tracking-tight text-neutral-900 md:text-6xl">
+        <h1 className="text-4xl font-semibold leading-tight tracking-tight text-green-800 md:text-6xl">
           {title}
         </h1>
         {subtitle && (
@@ -49,7 +49,7 @@ export default function DocLayout({
               {tocTitle}
             </summary>
             <div className="mt-4">
-              <TableOfContents items={toc} />
+              <TableOfContents items={toc} title={tocTitle} />
             </div>
           </details>
         </aside>

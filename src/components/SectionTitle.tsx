@@ -28,7 +28,7 @@ export default function SectionTitle({
     <div
       style={vars}
       className={cn(
-        "py-6 sm:py-8 md:px-4",
+        "py-6 sm:py-8 px-4 lg:px-0",
         className,
       )}
     >
@@ -61,7 +61,7 @@ export default function SectionTitle({
             </Tag>
 
             {description && (
-              <p className="mt-2 max-w-xl text-sm text-[color-mix(in_srgb,var(--sec)_55%,#444)] sm:mt-3 sm:text-base">
+              <p className="mt-2 max-w-xl text-sm text-neutral-500 sm:mt-3 sm:text-base">
                 {description}
               </p>
             )}

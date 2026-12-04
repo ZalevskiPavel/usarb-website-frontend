@@ -46,7 +46,7 @@ export default function Breadcrumbs({ className = "" }: { className?: string }) 
             <Fragment key={crumb.href}>
               <li className="flex items-center">
                 {isLast ? (
-                  <span aria-current="page" className="font-medium text-neutral-900">
+                  <span aria-current="page" className="font-medium text-green-700">
                     {crumb.label}
                   </span>
                 ) : (
