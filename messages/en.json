@@ -29,10 +29,14 @@
     }
   },
   "Partners": {
-    "title": "Our partners"
+    "title": "Our partners",
+    "description": "We are proud to collaborate with these esteemed institutions and organizations.",
+    "viewAll": "View All"
   },
   "Galery": {
-    "title": "Galery"
+    "title": "Galery",
+    "description": "A glimpse into our vibrant campus life and academic environment.",
+    "viewAll": "View All"
   },
   "Breadcrumbs": {
     "home": "Home",

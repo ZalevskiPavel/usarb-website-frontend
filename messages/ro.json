@@ -29,10 +29,14 @@
     }
   },
   "Partners": {
-    "title": "Partenerii noștri"
+    "title": "Partenerii noștri",
+    "description": "Suntem mândri să colaborăm cu aceste instituții și organizații de prestigiu.",
+    "viewAll": "Vezi tot"
   },
   "Galery": {
-    "title": "Galerie"
+    "title": "Galerie",
+    "description": "O privire asupra vieții vibrante de pe campusul nostru și a mediului academic.",
+    "viewAll": "Vezi tot"
   },
   "Breadcrumbs": {
     "home": "Acasă",

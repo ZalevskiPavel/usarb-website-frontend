@@ -16,6 +16,10 @@ interface LogoSectionProps {
   logoHeight?: number;
   gap?: number;
   className?: string;
+  index?: number;
+  description?: string;
+  actionHref?: string;
+  actionLabel?: string;
 }
 
 const toLogos = (list: LogoSectionItem[]) =>
@@ -35,6 +39,10 @@ export default function LogoSection({
   logoHeight = 56,
   gap = 32,
   className = "",
+  index,
+  description,
+  actionHref,
+  actionLabel,
 }: LogoSectionProps) {
   const label = ariaLabel ?? title ?? "";
 
@@ -46,7 +54,14 @@ export default function LogoSection({
     <section
       className={`flex w-full flex-col gap-6 overflow-hidden py-8 ${className}`}
     >
-      {title && <SectionTitle>{title}</SectionTitle>}
+      {title && <SectionTitle 
+        index={index}
+        description={description}
+        actionHref={actionHref}
+        actionLabel={actionLabel}
+      >
+        {title}
+      </SectionTitle>}
 
       <div className="flex w-full flex-col gap-2">
         {lines.map((line, i) => (
