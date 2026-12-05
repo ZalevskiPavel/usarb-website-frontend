@@ -34,13 +34,15 @@ export default function DocLayout({
           {title}
         </h1>
         {subtitle && (
-          <p className="text-lg leading-8 text-neutral-500 md:text-xl">{subtitle}</p>
+          <p className="text-lg leading-8 text-neutral-500 md:text-xl">
+            {subtitle}
+          </p>
         )}
       </header>
 
       <div className="mt-12 grid gap-10 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-16">
-        <aside>
-          <div className="hidden lg:sticky lg:top-[calc(var(--header-height,80px)+1.5rem)] lg:block">
+        <aside className="lg:sticky lg:top-[calc(var(--header-height,80px)+1.5rem)] lg:self-start">
+          <div className="hidden lg:block">
             <TableOfContents items={toc} title={tocTitle} />
           </div>
 

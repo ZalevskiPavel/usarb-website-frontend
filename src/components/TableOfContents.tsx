@@ -8,9 +8,11 @@ export interface TocItem {
 }
 
 interface TableOfContentsProps {
-  items: { id: string; title: string }[];
+  items: TocItem[];
   title?: string;
 }
+
+const OFFSET = 120; // высота хедера + небольшой запас
 
 export default function TableOfContents({ items, title }: TableOfContentsProps) {
   const [activeId, setActiveId] = useState(items[0]?.id);
@@ -20,21 +22,37 @@ export default function TableOfContents({ items, title }: TableOfContentsProps) 
       .map((i) => document.getElementById(i.id))
       .filter((el): el is HTMLElement => el !== null);
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-        if (visible[0]) setActiveId(visible[0].target.id);
-      },
-      { rootMargin: "-96px 0px -60% 0px" }
-    );
+    if (headings.length === 0) return;
 
-    headings.forEach((h) => observer.observe(h));
-    return () => observer.disconnect();
+    const onScroll = () => {
+      const atBottom =
+        window.innerHeight + window.scrollY >= document.body.scrollHeight - 2;
+
+      if (atBottom) {
+        setActiveId(headings[headings.length - 1].id);
+        return;
+      }
+
+      let current = headings[0].id;
+      for (const h of headings) {
+        if (h.getBoundingClientRect().top - OFFSET <= 0) current = h.id;
+      }
+      setActiveId(current);
+    };
+
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
   }, [items]);
 
-  const handleClick = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
+  const handleClick = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    id: string
+  ) => {
     const el = document.getElementById(id);
     if (!el) return;
 
@@ -62,8 +80,8 @@ export default function TableOfContents({ items, title }: TableOfContentsProps) 
                 onClick={(e) => handleClick(e, item.id)}
                 aria-current={isActive ? "location" : undefined}
                 className={`-ml-px block border-l-2 py-1.5 pl-4 text-sm transition-colors ${isActive
-                  ? "border-neutral-900 font-medium text-neutral-900"
-                  : "border-transparent text-neutral-500 hover:text-neutral-900"
+                    ? "border-neutral-900 font-medium text-neutral-900"
+                    : "border-transparent text-neutral-500 hover:text-neutral-900"
                   }`}
               >
                 {item.title}
