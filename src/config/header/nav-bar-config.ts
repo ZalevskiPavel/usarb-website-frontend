@@ -1,158 +1,65 @@
 export interface NavItem {
     id: string;
-    label: string;
     href?: string;
-    description?: string;
+    i18nKey: string;
     children?: NavItem[];
 }
 
-export const navigationData: NavItem[] = [
+type RawNavItem = Omit<NavItem, 'i18nKey' | 'children'> & { children?: RawNavItem[] };
+
+const rawNavigation: RawNavItem[] = [
+    { id: 'about', href: '/about' },
+    { id: 'news', href: '/news' },
     {
-        id: 'despre',
-        label: 'Despre',
-        href: '/about',
-    },
-    {
-        id: 'news',
-        label: 'Noutăți',
-        href: '/news',
-    },
-    {
-        id: 'facultati',
-        label: 'Facultăți',
+        id: 'faculties',
         href: '/faculties',
-        description: 'Descoperă programele noastre de studii și cercetare.',
         children: [
             {
                 id: 'litere',
-                label: 'Facultatea de Litere',
-                href: '/facultati/litere',
-                description: 'Filologie, limbi moderne și comunicare.',
+                href: '/faculties/litere',
                 children: [
-                    {
-                        id: 'licenta-litere',
-                        label: 'Programe de Licență',
-                        href: '/facultati/litere/licenta',
-                        children: [
-                            {
-                                id: 'drept',
-                                label: 'Facultatea de Drept',
-                                href: '/facultati/drept',
-                            },
-                            {
-                                id: 'drept',
-                                label: 'Facultatea de Drept',
-                                href: '/facultati/drept',
-                            }, {
-                                id: 'drept',
-                                label: 'Facultatea de Drept',
-                                href: '/facultati/drept',
-                            },
-                            {
-                                id: 'drept',
-                                label: 'Facultatea de Drept',
-                                href: '/facultati/drept',
-                            }, {
-                                id: 'drept',
-                                label: 'Facultatea de Drept',
-                                href: '/facultati/drept',
-                            },
-                            {
-                                id: 'ro-en', label: 'Limba și literatura română - engleză', href: '/facultati/litere/licenta/ro-en',
-                                children: [
-                                    {
-                                        id: 'licenta-litere',
-                                        label: 'Programe de Licență',
-                                        href: '/facultati/litere/licenta',
-                                        children: [
-                                            { id: 'ro-en', label: 'Limba și literatura română - engleză', href: '/facultati/litere/licenta/ro-en', },
-                                            { id: 'traducere', label: 'Traducere și interpretare', href: '/facultati/litere/licenta/traducere' },
-                                        ],
-                                    },
-                                    {
-                                        id: 'master-litere',
-                                        label: 'Programe de Master',
-                                        href: '/facultati/litere/master',
-                                    },
-                                ],
-                            },
-                            { id: 'traducere', label: 'Traducere și interpretare', href: '/facultati/litere/licenta/traducere' },
-                        ],
-                    },
-                    {
-                        id: 'master-litere',
-                        label: 'Programe de Master',
-                        href: '/facultati/litere/master',
-                    },
+                    { id: 'licenta-litere', href: '/faculties/litere/licenta' },
+                    { id: 'master-litere', href: '/faculties/litere/master' },
                 ],
             },
             {
                 id: 'reale',
-                label: 'Facultatea de Științe Reale',
-                href: '/facultati/reale',
-                description: 'Matematică, informatică și inginerie.',
+                href: '/faculties/reale',
                 children: [
-                    {
-                        id: 'informatica',
-                        label: 'Informatică',
-                        href: '/facultati/reale/informatica',
-                    },
-                    {
-                        id: 'matematica',
-                        label: 'Matematică Aplicată',
-                        href: '/facultati/reale/matematica',
-                    },
+                    { id: 'licenta-reale', href: '/faculties/reale/licenta' },
+                    { id: 'master-reale', href: '/faculties/reale/master' },
                 ],
             },
             {
                 id: 'drept',
-                label: 'Facultatea de Drept',
-                href: '/facultati/drept',
+                href: '/faculties/drept',
+                children: [
+                    { id: 'licenta-drept', href: '/faculties/drept/licenta' },
+                    { id: 'master-drept', href: '/faculties/drept/master' },
+                ],
             },
             {
-                id: 'drept',
-                label: 'Facultatea de Drept',
-                href: '/facultati/drept',
-            },
-            {
-                id: 'drept',
-                label: 'Facultatea de Drept',
-                href: '/facultati/drept',
-            },
-            {
-                id: 'drept',
-                label: 'Facultatea de Drept',
-                href: '/facultati/drept',
-            },
-            {
-                id: 'drept',
-                label: 'Facultatea de Drept',
-                href: '/facultati/drept',
-            },
-            {
-                id: 'drept',
-                label: 'Facultatea de Drept',
-                href: '/facultati/drept',
-            },
-            {
-                id: 'drept',
-                label: 'Facultatea de Drept',
-                href: '/facultati/drept',
+                id: 'arte',
+                href: '/faculties/arte',
+                children: [
+                    { id: 'licenta-arte', href: '/faculties/arte/licenta' },
+                    { id: 'master-arte', href: '/faculties/arte/master' },
+                ],
             },
         ],
     },
-    {
-        id: 'admitere',
-        label: 'Admitere',
-        href: '/admitere',
-        children: [
-            { id: 'acte', label: 'Acte necesare', href: '/admitere/acte' },
-            { id: 'taxe', label: 'Taxe de studii', href: '/admitere/taxe' },
-        ],
-    },
-    {
-        id: 'contacte1',
-        label: 'Contacte',
-        href: '/contacts',
-    },  
+    { id: 'contacts', href: '/contacts' },
 ];
+
+function withI18nKeys(items: RawNavItem[], parentKey?: string): NavItem[] {
+    return items.map(({ children, ...item }) => {
+        const i18nKey = parentKey ? `${parentKey}.children.${item.id}` : item.id;
+        return {
+            ...item,
+            i18nKey,
+            ...(children && { children: withI18nKeys(children, i18nKey) }),
+        };
+    });
+}
+
+export const navigationData: NavItem[] = withI18nKeys(rawNavigation);

@@ -3,6 +3,74 @@
     "title": "Universitate de Stat \"Alecu Russo\" din Balti",
     "subtitle": "Spatiul valorilor si al identitatii comune"
   },
+  "NavBar": {
+    "menu": {
+      "title": "Meniu"
+    },
+    "about": {
+      "title": "Despre"
+    },
+    "news": {
+      "title": "Noutăți"
+    },
+    "faculties": {
+      "title": "Facultăți",
+      "description": "Descoperă programele noastre de studii și cercetare.",
+      "children": {
+        "litere": {
+          "title": "Facultatea de Litere",
+          "description": "Filologie, limbi moderne și comunicare.",
+          "children": {
+            "licenta-litere": {
+              "title": "Programe de Licență"
+            },
+            "master-litere": {
+              "title": "Programe de Master"
+            }
+          }
+        },
+        "reale": {
+          "title": "Facultatea de Științe Reale, Economice și ale Mediului",
+          "description": "Matematică, fizică, informatică și inginerie.",
+          "children": {
+            "licenta-reale": {
+              "title": "Programe de Licență"
+            },
+            "master-reale": {
+              "title": "Programe de Master"
+            }
+          }
+        },
+        "drept": {
+          "title": "Facultatea de Drept și Științe Sociale",
+          "description": "Drept, administrație publică și științe sociale.",
+          "children": {
+            "licenta-drept": {
+              "title": "Programe de Licență"
+            },
+            "master-drept": {
+              "title": "Programe de Master"
+            }
+          }
+        },
+        "arte": {
+          "title": "Facultatea de Științe ale Educației, Psihologie și Arte",
+          "description": "Științe ale educației, psihologie și arte.",
+          "children": {
+            "licenta-arte": {
+              "title": "Programe de Licență"
+            },
+            "master-arte": {
+              "title": "Programe de Master"
+            }
+          }
+        }
+      }
+    },
+    "contacts": {
+      "title": "Contacte"
+    }
+  },
   "Footer": {
     "home": "Acasă",
     "description": "Universitatea de Stat „Alecu Russo” din Bălți.",
@@ -47,7 +115,7 @@
     "description": "Suntem mândri să colaborăm cu aceste instituții și organizații de prestigiu.",
     "viewAll": "Vezi tot"
   },
-  "Galery": {
+  "Gallery": {
     "title": "Galerie",
     "description": "O privire asupra vieții vibrante de pe campusul nostru și a mediului academic.",
     "viewAll": "Vezi tot"

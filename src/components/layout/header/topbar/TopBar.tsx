@@ -8,6 +8,7 @@ import { ChevronDown } from 'lucide-react';
 import { BurgerButton } from '../headerburgerbutton/BurgerButton';
 import { LocaleSwitcher } from './localeswitcher/LocaleSwitcher';
 import React, { useLayoutEffect, useRef } from 'react';
+import { useTranslations } from 'next-intl';
 
 interface TopBarProps {
   topNavRef: React.RefObject<HTMLElement | null>;
@@ -36,6 +37,7 @@ export function TopBar({
 }: TopBarProps) {
   const actionsRef = useRef<HTMLDivElement>(null);
   const localeRef = useRef<HTMLDivElement>(null);
+  const t = useTranslations("NavBar");
 
   useLayoutEffect(() => {
     const actions = actionsRef.current;
@@ -85,7 +87,7 @@ export function TopBar({
                     className={`${styles.topLink} ${isActive ? styles.topLinkActive : ''}`}
                     onClick={(e) => onSelectItem(item, 0, e)}
                   >
-                    {item.label}
+                    {t(`${item.i18nKey}.title`)}
                     {hasChildren && <span className={styles.chevronDown}>
                       <ChevronDown size={18} strokeWidth={2} aria-hidden="true" />
                     </span>}

@@ -3,8 +3,8 @@ import SectionTitle from "./SectionTitle"
 import { BlurFade } from "./ui/blur-fade"
 import { images } from "@/config/galery";
 
-export default function Galery() {
-  const t = useTranslations("Galery");
+export default function Gallery() {
+  const t = useTranslations("Gallery");
 
   return (
     <section id="photos" className="flex flex-col gap-8 py-8">
