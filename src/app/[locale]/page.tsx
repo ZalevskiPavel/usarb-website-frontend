@@ -1,4 +1,4 @@
-import Gallery from "@/components/Gallery";
+import Gallery from "@/components/Galery";
 import Partners from "@/components/Partners";
 import Container from "@/components/Container";
 import Links from "@/components/LinksLine";
