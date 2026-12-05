@@ -226,5 +226,36 @@
   "News": {
     "title": "Noutăți",
     "subtitle": "Toate informațiile publicate de către universitate"
+  },
+  "Faculties": {
+    "title": "Facultăți",
+    "subtitle": "Explorează facultățile noastre diverse și programele de studii pe care le oferă.",
+    "open": "Deschide pagina facultății",
+    "items": {
+      "litere": {
+        "heading": "Facultatea de Litere",
+        "subheading": "Unde limba, cultura și comunicarea se întâlnesc.",
+        "p1": "Fiind unul dintre pilonii fondatori ai universității, Facultatea de Litere îmbină tradițiile filologice îndelungate cu studiile moderne de comunicare. Studenții își dezvoltă competențe lingvistice avansate, gândire critică și fluență interculturală în limbile română, engleză, franceză, germană și slave.",
+        "p2": "Programele noastre de licență și masterat pregătesc absolvenții pentru cariere în traduceri, jurnalism, relații publice, activitate editorială și educație, fiind susținute de mobilități academice internaționale și centre lingvistice multimedia moderne."
+      },
+      "reale": {
+        "heading": "Științe Reale, Economice și ale Mediului",
+        "subheading": "Matematică, fizică, informatică și inginerie.",
+        "p1": "Axată pe rigoare analitică și inovație tehnologică, această facultate oferă studenților o bază solidă în matematică aplicată, ingineria software-ului, fizică, economie și științele mediului.",
+        "p2": "Prin activități practice în laboratoare IT specializate, ateliere de robotică și stagii în industrie, absolvenții își construiesc cariere competitive în dezvoltare software, analiză de date, inginerie și management financiar."
+      },
+      "drept": {
+        "heading": "Drept și Științe Sociale",
+        "subheading": "Drept, administrație publică și științe sociale.",
+        "p1": "Facultatea de Drept și Științe Sociale formează specialiști dedicați justiției, guvernării democratice și responsabilității civice, îmbinând teoria juridică solidă cu studiile sociale și administrative.",
+        "p2": "Studenții dobândesc experiență practică prin săli de judecată simulate, clinici juridice și stagii în instituții publice, deschizându-și drumul spre cariere în jurisprudență, administrație publică, asistență socială și diplomație."
+      },
+      "arte": {
+        "heading": "Științe ale Educației, Psihologie și Arte",
+        "subheading": "Științe ale educației, psihologie și arte.",
+        "p1": "Dedicată dezvoltării umane și expresiei creative, facultatea reunește pedagogia, consilierea psihologică, muzica și artele vizuale sub același acoperiș academic.",
+        "p2": "Planurile de învățământ orientate spre practică, stagiile pedagogice și atelierele de creație pregătesc viitorii educatori, psihologi școlari și clinicieni, precum și artiști interpretați să inspire și să sprijine comunitatea."
+      }
+    }
   }
 }

@@ -229,6 +229,33 @@
   },
   "Faculties": {
     "title": "Faculties",
-    "subtitle": "Explore our diverse faculties and the programs they offer."
+    "subtitle": "Explore our diverse faculties and the programs they offer.",
+    "open": "Open faculty page",
+    "items": {
+      "litere": {
+        "heading": "Faculty of Letters",
+        "subheading": "Where language, culture and communication meet.",
+        "p1": "As one of the founding pillars of the university, the Faculty of Letters blends long-standing philological traditions with modern communication studies. Students develop advanced linguistic proficiency, critical thinking, and cross-cultural fluency in Romanian, English, French, German, and Slavic languages.",
+        "p2": "Our Bachelor's and Master's programs prepare graduates for careers in translation, journalism, public relations, publishing, and education, supported by international academic mobility and modern multimedia language centers."
+      },
+      "reale": {
+        "heading": "Exact Sciences and Engineering",
+        "subheading": "Mathematics, physics, computer science and engineering.",
+        "p1": "Focused on analytical rigor and technological innovation, this faculty equips students with strong foundations in applied mathematics, software engineering, physics, economics, and environmental sciences.",
+        "p2": "Through hands-on work in specialized IT laboratories, robotics workshops, and industry internships, graduates build competitive careers in software development, data analysis, engineering, and financial management."
+      },
+      "drept": {
+        "heading": "Law and Social Sciences",
+        "subheading": "Law, public administration and social sciences.",
+        "p1": "The Faculty of Law and Social Sciences trains specialists committed to justice, democratic governance, and civic responsibility, combining solid legal theory with social and administrative studies.",
+        "p2": "Students gain practical experience through simulated courtrooms, legal clinics, and internships in public institutions, opening doors to careers in jurisprudence, public administration, social work, and diplomacy."
+      },
+      "arte": {
+        "heading": "Education Sciences, Psychology and Arts",
+        "subheading": "Education, psychology and arts.",
+        "p1": "Dedicated to human development and creative expression, the faculty unites pedagogy, psychological counseling, music, and visual arts under one academic roof.",
+        "p2": "Practice-oriented curricula, teaching internships, and creative studios prepare future educators, school and clinical psychologists, and performing artists to inspire and support communities."
+      }
+    }
   }
 }
