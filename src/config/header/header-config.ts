@@ -19,6 +19,6 @@ export function resolveColumns(width: number | null): number {
 
 export const MOBILE_ROOT: NavItem = {
   id: '__mobile-root',
-  label: 'Meniu',
+  i18nKey: 'menu',
   children: navigationData,
 };

@@ -3,6 +3,74 @@
     "title": "Alecu Russo State University of Bălți",
     "subtitle": "A space of shared values and identity"
   },
+  "NavBar": {
+    "menu": {
+      "title": "Meniu"
+    },
+    "about": {
+      "title": "About"
+    },
+    "news": {
+      "title": "News"
+    },
+    "faculties": {
+      "title": "Faculties",
+      "description": "Discover our study and research programs.",
+      "children": {
+        "litere": {
+          "title": "Faculty of Letters",
+          "description": "Philology, modern languages, and communication.",
+          "children": {
+            "licenta-litere": {
+              "title": "Bachelor's Programs"
+            },
+            "master-litere": {
+              "title": "Master's Programs"
+            }
+          }
+        },
+        "reale": {
+          "title": "Faculty of Exact Sciences and Engineering",
+          "description": "Mathematics, physics, computer science, and engineering.",
+          "children": {
+            "licenta-reale": {
+              "title": "Bachelor's Programs"
+            },
+            "master-reale": {
+              "title": "Master's Programs"
+            }
+          }
+        },
+        "drept": {
+          "title": "Faculty of Law and Social Sciences",
+          "description": "Law, public administration, and social sciences.",
+          "children": {
+            "licenta-drept": {
+              "title": "Bachelor's Programs"
+            },
+            "master-drept": {
+              "title": "Master's Programs"
+            }
+          }
+        },
+        "arte": {
+          "title": "Faculty of Education Sciences, Psychology and Arts",
+          "description": "Education, psychology, and arts.",
+          "children": {
+            "licenta-arte": {
+              "title": "Bachelor's Programs"
+            },
+            "master-arte": {
+              "title": "Master's Programs"
+            }
+          }
+        }
+      }
+    },
+    "contacts": {
+      "title": "Contacts"
+    }
+  },
   "Footer": {
     "home": "Home",
     "description": "Alecu Russo Balti State University.",
@@ -47,8 +115,8 @@
     "description": "We are proud to collaborate with these esteemed institutions and organizations.",
     "viewAll": "View All"
   },
-  "Galery": {
-    "title": "Galery",
+  "Gallery": {
+    "title": "Gallery",
     "description": "A glimpse into our vibrant campus life and academic environment.",
     "viewAll": "View All"
   },

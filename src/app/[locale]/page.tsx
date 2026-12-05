@@ -1,4 +1,4 @@
-import Galery from "@/components/Galery";
+import Gallery from "@/components/Gallery";
 import Partners from "@/components/Partners";
 import Container from "@/components/Container";
 import Links from "@/components/LinksLine";
@@ -20,7 +20,7 @@ export default function Home() {
 
       <Container className="px-0 md:px-6">
         <Links />
-        <Galery />
+        <Gallery />
         <Partners />
       </Container>
     </section>

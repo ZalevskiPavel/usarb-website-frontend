@@ -5,6 +5,7 @@ import styles from './dropdown-panel.module.css';
 import { Undo2, ChevronRight } from 'lucide-react';
 import { RenderColumn } from '../../../../hooks/header/use-dropdown-state-hook';
 import Container from '@/components/Container';
+import { useTranslations } from 'next-intl';
 
 interface DropdownPanelProps {
   activePath: NavItem[];
@@ -29,7 +30,11 @@ export function DropdownPanel({
   onSelectItem,
   isMobile,
 }: DropdownPanelProps) {
+  const t = useTranslations('NavBar');
   if (activePath.length === 0) return null;
+  const title = (item: NavItem) => t(`${item.i18nKey}.title`);
+  const description = (item: NavItem) =>
+    t.has(`${item.i18nKey}.description`) ? t(`${item.i18nKey}.description`) : null;
 
   return (
     <div className={`${styles.dropdownPanel}
@@ -70,7 +75,8 @@ export function DropdownPanel({
                         className={styles.parentTitleLink}
                         onClick={onCloseMenu}
                       >
-                        {parentNode.label}
+                        {title(parentNode)}
+                        
                         <ChevronRight
                           size={26}
                           strokeWidth={3}
@@ -79,11 +85,11 @@ export function DropdownPanel({
                         />
                       </Link>
                     ) : (
-                      <span className={styles.parentTitle}>{parentNode.label}</span>
+                      <span className={styles.parentTitle}>{title(parentNode)}</span>
                     )}
 
-                    {parentNode.description && (
-                      <p className={styles.parentDescription}>{parentNode.description}</p>
+                    {description(parentNode) && (
+                      <p className={styles.parentDescription}>{description(parentNode)}</p>
                     )}
                   </div>
 
@@ -102,7 +108,7 @@ export function DropdownPanel({
                               }`}
                             onClick={(e) => onSelectItem(child, nextLevelDepth, e)}
                           >
-                            <span>{child.label}</span>
+                            <span>{title(child)}</span>
                             {hasSubChildren && <span className={styles.chevronRight}>›</span>}
                           </Link>
                         </li>
