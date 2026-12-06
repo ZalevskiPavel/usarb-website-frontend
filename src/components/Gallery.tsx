@@ -1,16 +1,10 @@
 import { useTranslations } from "next-intl"
 import SectionTitle from "./SectionTitle"
 import { BlurFade } from "./ui/blur-fade"
+import { images } from "@/config/galery";
 
-const images = Array.from({ length: 20 }, (_, i) => {
-  const isLandscape = i % 2 === 0
-  const width = isLandscape ? 800 : 600
-  const height = isLandscape ? 600 : 800
-  return `https://picsum.photos/seed/${i + 1}/${width}/${height}`
-})
-
-export default function Galery() {
-  const t = useTranslations("Galery");
+export default function Gallery() {
+  const t = useTranslations("Gallery");
 
   return (
     <section id="photos" className="flex flex-col gap-8 py-8">

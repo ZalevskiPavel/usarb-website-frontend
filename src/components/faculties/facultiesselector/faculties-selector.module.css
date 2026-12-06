@@ -1,0 +1,30 @@
+.swap {
+  grid-column: 1;
+  grid-row: 1;
+  transition-property: opacity, transform, visibility;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1), cubic-bezier(0.4, 0, 0.2, 1), linear;
+}
+
+.off {
+  visibility: hidden;
+  opacity: 0;
+  transform: translateX(16px);
+  transition-duration: 200ms, 200ms, 0s;
+  transition-delay: 0s, 0s, 200ms;
+}
+
+.on {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(0);
+  transition-duration: 320ms, 320ms, 0s;
+  transition-delay: 200ms, 200ms, 0s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1), linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .swap {
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
+}
