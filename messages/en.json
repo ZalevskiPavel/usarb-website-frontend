@@ -11,7 +11,18 @@
       "title": "About"
     },
     "news": {
-      "title": "News"
+      "title": "News",
+      "children": {
+        "vacant-jobs": {
+          "title": "Vacant positions"
+        },
+        "international": {
+          "title": "International news"
+        },
+        "research": {
+          "title": "Research news"
+        }
+      }
     },
     "faculties": {
       "title": "Faculties",

@@ -33,7 +33,7 @@ export default async function CategoryPage({ params }: Props) {
   if (!cat) notFound();
 
   return (
-    <Container className="mx-auto max-w-7xl px-6 py-16">
+    <Container>
       <Breadcrumbs />
       <BlogHeader title={cat.title} description={cat.description} categories={categories} />
       <PostGrid posts={posts.filter((p) => p.categoryId === cat.id)} locale={locale} />

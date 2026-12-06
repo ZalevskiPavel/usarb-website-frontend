@@ -40,7 +40,7 @@ export default async function PostPage({ params }: Props) {
     .slice(0, 4);
 
   return (
-    <Container className="mx-auto max-w-7xl px-6 py-16">
+    <Container>
       <Breadcrumbs />
       <article className="mx-auto max-w-3xl">
         <h1 className="mt-6 text-balance text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">

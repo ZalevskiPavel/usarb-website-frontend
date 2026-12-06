@@ -11,7 +11,18 @@
       "title": "Despre"
     },
     "news": {
-      "title": "Noutăți"
+      "title": "Noutăți",
+      "children": {
+        "vacant-jobs": {
+          "title": "Funcții vacante"
+        },
+        "international": {
+          "title": "Noutăți internaționale"
+        },
+        "research": {
+          "title": "Cercetare"
+        }
+      }
     },
     "faculties": {
       "title": "Facultăți",

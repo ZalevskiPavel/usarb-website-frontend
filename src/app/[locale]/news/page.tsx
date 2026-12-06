@@ -17,7 +17,7 @@ export default async function News({ params }: Props) {
   const { title, subtitle, categories, posts } = await getBlog(locale);
 
   return (
-    <Container className="mx-auto max-w-7xl px-6 py-16">
+    <Container>
       <Breadcrumbs />
       <BlogHeader title={title} description={subtitle} categories={categories} />
       <PostGrid posts={posts} locale={locale} />
