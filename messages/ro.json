@@ -225,184 +225,427 @@
   },
   "News": {
     "title": "Noutăți",
-    "subtitle": "Toate informațiile publicate de către universitate"
-  },
-  "Faculties": {
-    "title": "Facultăți",
-    "subtitle": "Explorează facultățile noastre diverse și programele de studii pe care le oferă.",
-    "open": "Deschide pagina facultății",
-    "items": {
-      "litere": {
-        "heading": "Facultatea de Litere",
-        "subheading": "Unde limba, cultura și comunicarea se întâlnesc.",
-        "p1": "Fiind unul dintre pilonii fondatori ai universității, Facultatea de Litere îmbină tradițiile filologice îndelungate cu studiile moderne de comunicare. Studenții își dezvoltă competențe lingvistice avansate, gândire critică și fluență interculturală în limbile română, engleză, franceză, germană și slave.",
-        "p2": "Programele noastre de licență și masterat pregătesc absolvenții pentru cariere în traduceri, jurnalism, relații publice, activitate editorială și educație, fiind susținute de mobilități academice internaționale și centre lingvistice multimedia moderne."
+    "subtitle": "Toate informațiile publicate de universitate",
+    "categories": [
+      {
+        "id": "vacant-jobs",
+        "title": "Funcții vacante",
+        "description": "Aici vor fi noutățile despre funcții vacante",
+        "posts": [
+          {
+            "slug": "vacant-jobs-1",
+            "title": "Concursului pentru ocuparea funcției de director al Colegiului Pedagogic „Ion Creangă” din cadrul USARB",
+            "description": "Sunt cunoscute rezultatele concursului",
+            "date": "2026-11-06",
+            "readTime": "citit 10 minute in urma",
+            "author": "Comisia de concurs",
+            "image": "/images/logo_usarb.png",
+            "content": [
+              "În conformitate cu prevederile Regulamentului cu privire la organizarea și desfășurarea concursului pentru ocuparea funcției de conducere în instituțiile de învățământ profesional tehnic, aprobat prin Ordinul ministrului educației nr. 673 din 9 iulie 2015, cu modificările ulterioare, Universitatea de Stat „Alecu Russo” din Bălți anunță rezultatele concursului pentru ocuparea funcției de director al Colegiului Pedagogic „Ion Creangă” din cadrul USARB.",
+              "Potrivit deciziei Comisiei de concurs din 3 noiembrie 2026, consemnate în procesul-verbal nr. 2, candidata Răciula Ludmila a obținut un punctaj final de 13,3 puncte, fiind declarată învingătoare a concursului."
+            ]
+          },
+          {
+            "slug": "vacant-jobs-2",
+            "title": "Concursul de repartizare a absolvenților în câmpul muncii pe funcții didactice și științifice vacante în cadrul instituțiilor de învățământ superior, anul de studii 2026 – 2027.",
+            "description": "Ministerul Educației și Cercetării anunță înscrierea pentru concurs",
+            "date": "2026-09-28",
+            "readTime": "citit 34 minute in urma",
+            "author": "Comisia de concurs",
+            "image": "/images/logo_usarb.png",
+            "content": [
+              {
+                "type": "h3",
+                "text": "În conformitate cu Regulamentul cu privire la repartizarea absolvenților în funcții didactice sau științifice vacante în instituțiile publice de învățământ superior, aprobat prin Hotărârea Guvernului nr.465/2026 (anexa nr. 2), dreptul la repartizare în funcții didactice, științifico-didactice sau științifice vacante în instituțiile publice de învățământ superior se acordă persoanelor debutante în activitatea didactică sau științifică, cu vârsta de până la 35 de ani inclusiv, după cum urmează:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "pentru funcțiile didactice de asistent universitar, maestru de concert, maistru de instruire, antrenor în învățământul superior de licență/integrate – persoanelor deținătoare ale diplomei de studii superioare de master sau echivalente în domeniul de formare profesională relevant funcției;",
+                  "pentru funcția ştiinţifico-didactică de lector universitar în învățământul superior de licență și de master – persoanelor deținătoare ale diplomei de doctor în științe în domeniul relevant funcției;"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Funcții didactice vacante (6):"
+              },
+              {
+                "type": "h3",
+                "text": "Facultatea de Științe ale Educației, Psihologie și Arte"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "catedra Științe ale educației – 1 asistent/lector universitar;",
+                  "catedra Psihologie – 1 asistent/lector universitar;",
+                  "catedra Arte și educație artistică – 1 asistent/lector universitar;"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Facultatea de Litere"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "catedra Literatură română și universală – 1 asistent/lector universitar;",
+                  "catedra Filologie engleză și germană – 1 asistent/lector universitar"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Facultatea de Științe Reale, Economice și ale Mediului"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "catedra Științe ale naturii și agroecologie – 1 asistent/lector universitar"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Condiții de participare la concurs"
+              },
+              "Pentru participarea la concursul de repartizare în instituțiile de învățământ superior, tinerii depun dosarul de participare la concurs la concelaria Universitatea de Stat ”Alecu Russo” din Bălți.",
+              "Dosarul de participare la concurs al candidatului conține următoarele acte:",
+              {
+                "type": "list",
+                "items": [
+                  "cererea de participare la concurs, conform anexei nr. 2 la Regulamentul sus-numit;",
+                  "copia cărții de identitate;",
+                  "copia actului de studii, însoțită de copia suplimentului la diplomă;",
+                  "curriculum vitae EuroPass, care va cuprinde în mod obligatoriu informații privind activitățile de studii, de muncă, de cercetare, de voluntariat, competențele etc.;",
+                  "declarația de confirmare a statutului de debutant în activitatea didactică sau științifică, conform anexei nr. 3 la Regulamentul sus-numit;",
+                  "copiile documentelor justificative ce atestă participarea la conferințe și seminare științifice, concursuri, proiecte de cercetare și inovare, lista publicațiilor științifice cu datele bibliografice;",
+                  "după caz, certificatul de recunoaștere și echivalare a actelor de studii și calificărilor, eliberat de către autoritatea competentă, pentru absolvenții programelor de studii de peste hotare;",
+                  "declarația pe propria răspundere privind lipsa interdicțiilor legale de exercitare a activității didactice sau științifice;",
+                  "alte materiale relevante."
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Candidatul la concurs poate opta pentru una sau mai multe funcții didactice sau științifice."
+              },
+              "Debutanții în cariera didactică, repartizați în câmpul muncii pe funcții didactice sau științifice vor beneficia de indemnizației unice de 200 000 de lei pentru absolvenții programelor de studii superioare de licență, de master sau de doctorat, angajați prin repartizare de către Ministerul Educației și Cercetării în instituțiile publice de învățământ superior.",
+              "Indemnizațiile unice se achită de către autoritățile publice centrale care exercită calitatea de fondator al instituțiilor publice de învățământ superior, după cum urmează: 50 % din sumă – la expirarea perioadei de șase luni efectiv lucrate în funcție didactică sau științifică; 50 % din sumă – la expirarea perioadei de 18 luni efectiv lucrate în funcție didactică sau științifică.",
+              "Perioada depunerii dosarelor la instituția de învățământ superior: 29.09.2026 – 09.10.2026",
+              {
+                "type": "h3",
+                "text": "Dosarul de concurs se depune fie personal: cancelaria@usarb.md"
+              },
+              "Informații suplimentare: tel.: +373 231 52 411"
+            ]
+          },
+          {
+            "slug": "vacant-jobs-3",
+            "title": "Concurs pentru suplinirea posturilor și funcțiilor didactice și științifico-didactice vacante",
+            "description": "Este anunțat un nou concurs de către universitate",
+            "date": "2026-07-22",
+            "readTime": "citit 58 minute in urma",
+            "author": "Comisia de concurs",
+            "image": "/images/logo_usarb.png",
+            "content": [
+              {
+                "type": "h3",
+                "text": "Universitatea de Stat „Alecu Russo” din Bălți anunță concurs pentru suplinirea următoarelor posturi și funcții didactice și științifico-didactice vacante"
+              },
+              {
+                "type": "h3",
+                "text": "Șef de catedră:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Catedra de filologie engleză și germană – 0,7 unitate;",
+                  "Catedra de arte și educație artistică – 0,4 unitate;",
+                  "Catedra de limba română și filologie romanică – 0,4 unitate;",
+                  "Catedra de matematică și informatică – 0,55 unitate;",
+                  "Catedra de psihologie – 0,25 unitate;",
+                  "Catedra de drept – 0,75 unitate;",
+                  "Catedra de științe socioumane și asistență socială – 0,4 unitate;",
+                  "Director al Școlii Doctorale Filologie – 0,25 unitate."
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Dosarele vor fi depuse la adresa: municipiul Bălți, str. Pușkin 38, corpul administrativ, Cancelaria USARB."
+              },
+              {
+                "type": "h3",
+                "text": "Data limită de depunere a dosarelor: 21 august 2026"
+              },
+              {
+                "type": "h3",
+                "text": " "
+              },
+              {
+                "type": "h3",
+                "text": "Funcții didactice și științifico-didactice:"
+              },
+              {
+                "type": "h3",
+                "text": "Profesor universitar:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Catedra de psihologie – 1 funcție (psihologie);"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Conferențiar universitar:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Catedra de științe ale educației – 2  funcții (pedagogia generală și aplicată);",
+                  "Catedra de filologie engleză și germană – 1 funcție (limba germană);",
+                  "Catedra de științe economice – 1 funcție (business și administrare);",
+                  "Catedra de arte și educație artistică – 1 funcție;",
+                  "Catedra de drept – 3 funcții (2 funcții drept privat, 1 funcție drept public)"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Lector universitar:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Catedra de științe socioumane și asistență socială – 1 funcție (istoria);",
+                  "Catedra de slavistică – 1 funcție (limba rusă contemporană)"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Asistent universitar:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Catedra de limba română și filologie romanică – 1 funcție (limba franceză);",
+                  "Catedra de literatură română și universală – 1 funcție (literatura română);",
+                  "Catedra de filologie engleză și germană – 8 funcții (limba engleză);",
+                  "Catedra de arte și educație artistică – 1 funcție;",
+                  "Catedra de matematică și informatică – 3 funcții (informatică);",
+                  "Catedra de științe ale educație – 2  funcții (pedagogia generală și aplicată);",
+                  "Catedra de psihologie – 1 funcție (psihologie);",
+                  "Catedra de științe economice – 1 funcție (contabilitate);",
+                  "Catedra de științe socioumane și asistență socială – 1 funcție (asistență socială), 1 funcție (filosofie);",
+                  "Catedra de drept – 2 funcții (drept)."
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "CALENDARUL CONCURSULUI:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "22 iulie-21 august (inclusiv) 2026: depunerea dosarelor;",
+                  "24 august 2026: examinarea dosarelor;",
+                  "25 august 2026, începând cu ora 09.00: organizarea prezentării publice a candidaților în sala 224, corpul II USARB."
+                ]
+              }
+            ]
+          }
+        ]
       },
-      "reale": {
-        "heading": "Științe Reale, Economice și ale Mediului",
-        "subheading": "Matematică, fizică, informatică și inginerie.",
-        "p1": "Axată pe rigoare analitică și inovație tehnologică, această facultate oferă studenților o bază solidă în matematică aplicată, ingineria software-ului, fizică, economie și științele mediului.",
-        "p2": "Prin activități practice în laboratoare IT specializate, ateliere de robotică și stagii în industrie, absolvenții își construiesc cariere competitive în dezvoltare software, analiză de date, inginerie și management financiar."
+      {
+        "id": "international",
+        "title": "Noutăți internaționale",
+        "description": "Aici vor fi noutățile internaționale",
+        "posts": [
+          {
+            "slug": "international-1",
+            "title": "Ediția a XIII-a a Conferinței științifice internaționale „Probleme de filologie: aspecte teoretice și practice” la USARB",
+            "description": "Conferința științifică pentru filologi",
+            "date": "2026-12-04",
+            "readTime": "citit 5 minute in urma",
+            "author": "USARB",
+            "image": "/images/news/philology-conference.jpg",
+            "content": [
+              "Pe 3 decembrie 2026, Catedra de filologie engleză și germană a Facultății de Litere a organizat la Universitatea de Stat „Alecu Russo” din Bălți ediția a XIII-a a Conferinței științifice internaționale „Probleme de filologie: aspecte teoretice și practice”. Devenită tradiție, conferința a reunit în acest an, în format hibrid, peste 50 de cercetători, cadre didactice și doctoranzi din Republica Moldova, România, Ucraina, Armenia, Franța, Germania și Senegal.",
+              "Ședința în plen a fost moderată de conf. univ., dr. Oxana Chira, șefa Catedrei de filologie engleză și germană.",
+              "În alocuțiunea sa de salut, conf. univ., dr. Valentina Prițcan, prorector pentru activitatea științifică și relații internaționale, a apreciat tradiția și continuitatea pe care Catedra de filologie engleză și germană le asigură prin organizarea anuală a acestei conferințe.",
+              "Conf. univ., dr. Lilia Trinca, decana Facultății de Litere, a salutat efortul depus pentru organizarea conferinței și parteneriatul cu dna conf. univ., dr. Gina Aurora Necula, de la Institutul Limbii Române din București.",
+              "Din partea colegilor din Senegal, conf. univ., dr. Louis Ndong, șeful Departamentului de limba germană al Universității Cheikh Anta Diop din Dakar, a transmis salutul germaniștilor din Dakar. Domnia sa participă pentru al treilea an consecutiv la conferința noastră.",
+              "În plen au fost prezentate două comunicări:",
+              {
+                "type": "list",
+                "items": [
+                  "conf. univ., dr. Gina Aurora Necula (Institutul Limbii Române, București), Când numele devine argument: glotonime, etnonime și construcția frontierelor lingvistice în Republica Moldova;",
+                  "conf. univ., dr. Oxana Chira (USARB), Zwischen Sânziene und Martinstag: Kalendarische Bezugspunkte in rumänischen und deutschen Zeitausdrücken / Între Sânziene și Sfântul Martin: repere calendaristice în expresiile temporale românești și germane."
+                ]
+              },
+              "Lucrările au continuat în șase secțiuni tematice:",
+              {
+                "type": "list",
+                "items": [
+                  "Lingvistica, literatura, traductologia și didactica limbii germane;",
+                  "Lingvistica și didactica limbii engleze;",
+                  "Perspective clasice și moderne în studiul limbii;",
+                  "Perspective clasice și moderne în studiul literaturii;",
+                  "Integrarea prin traducere a literaturilor (semi)periferice – România și Republica Moldova – în cultura europeană, atelier realizat în cadrul proiectului bilateral EUROTRAD;",
+                  "Didactica și interculturalitatea limbii române ca limbă străină (RLS)."
+                ]
+              },
+              "Comunicările au abordat teme actuale de lingvistică, terminologie, traductologie, literatură și didactica limbilor străine. Discuțiile au confirmat încă o dată că această conferință este un spațiu valoros de dialog științific și de colaborare internațională.",
+              "Mulțumim tuturor participanților pentru contribuțiile științifice, moderatorilor și membrilor comitetelor științific și de organizare, administrației Universității de Stat „Alecu Russo” din Bălți pentru sprijin, precum și partenerilor noștri din țară și de peste hotare."
+            ]
+          },
+          {
+            "slug": "international-2",
+            "title": "USARB a găzduit o delegație din orașul Płock, Republica Polonă",
+            "description": "A avut loc o întrevedere între USARB și delegația polonă",
+            "date": "2026-12-03",
+            "readTime": "citit 34 minute in urma",
+            "author": "USARB",
+            "image": "/images/news/plock-delegation.jpg",
+            "content": [
+              "La 2 decembrie 2026, Universitatea de Stat „Alecu Russo” din Bălți a găzduit o delegație din orașul Płock, Republica Polonă. Din delegație au făcut parte Albert Dyna, secretar al orașului Płock și vicepreședinte al Fundației „Przystanek Rodzina”, precum și Maria Banaszewska și Marta Grześkowiak, reprezentante ale Universității Mazoviene din Płock.",
+              "Din partea USARB, întrevederea a fost susținută de Valentina Prițcan, prorector pentru activitatea științifică și relații internaționale, Ianina Cazac, prodecană a Facultății de Științe Reale, Economice și ale Mediului, și Cătălina Ciorici, metodistă în cadrul Secției Știință.",
+              "Întrevederea a oferit un cadru favorabil pentru prezentarea instituțiilor și discutarea unor perspective de colaborare. Participanții au abordat posibilitatea inițierii unor proiecte comune de cercetare, promovarea mobilităților academice pentru studenți și cadre didactice, precum și organizarea în comun a unor evenimente științifice și academice.",
+              "Dialogul a permis identificarea unor direcții de cooperare de interes comun și a evidențiat potențialul consolidării relațiilor dintre USARB, partenerii instituționali din Płock și mediul comunitar. Dezvoltarea acestor contacte poate crea noi oportunități de schimb de experiență și de implicare în inițiative educaționale și științifice.",
+              "Universitatea de Stat „Alecu Russo” din Bălți mulțumește delegației pentru vizită și pentru dialogul constructiv și își exprimă deschiderea pentru continuarea discuțiilor în vederea dezvoltării unor forme concrete de cooperare."
+            ]
+          },
+          {
+            "slug": "international-3",
+            "title": "Întrevederea Ambasadorului Burkhalter cu administrația USARB",
+            "description": "A avut loc o întrevedere între USARB și ambasadorul SUA",
+            "date": "2026-12-02",
+            "readTime": "citit 58 minute in urma",
+            "author": "USARB",
+            "image": "/images/news/ambasador-burkhalter.jpg",
+            "content": [
+              "Excelența Sa, Joseph Mark Burkhalter, Ambasadorul Statelor Unite ale Americii în Republica Moldova, a avut astăzi o întrevedere cu administrația Universității de Stat „Alecu Russo” din Bălți.",
+              "Întâlnirea a avut loc cu prilejul inaugurării oficiale a noului sediu extins al America House Bălți, amplasat în campusul USARB, și în contextul parteneriatului de durată dintre USARB și Ambasada SUA la Chișinău.",
+              "Întrevederea a prilejuit un dialog cordial și a reconfirmat deschiderea USARB pentru dezvoltarea inițiativelor care contribuie la formarea, informarea și implicarea tinerilor, la extinderea colaborării cu instituții și organizații din Statele Unite, precum și la valorificarea oportunităților de finanțare a proiectelor dedicate educației, cercetării și formării continue.",
+              "Prezența America House în campusul universitar apropie de comunitatea academică un spațiu dedicat învățării, dialogului intercultural și implicării civice.",
+              "Noul sediu va oferi studenților și tinerilor din regiune mai multe oportunități de participare la activități educaționale și culturale."
+            ]
+          }
+        ]
       },
-      "drept": {
-        "heading": "Drept și Științe Sociale",
-        "subheading": "Drept, administrație publică și științe sociale.",
-        "p1": "Facultatea de Drept și Științe Sociale formează specialiști dedicați justiției, guvernării democratice și responsabilității civice, îmbinând teoria juridică solidă cu studiile sociale și administrative.",
-        "p2": "Studenții dobândesc experiență practică prin săli de judecată simulate, clinici juridice și stagii în instituții publice, deschizându-și drumul spre cariere în jurisprudență, administrație publică, asistență socială și diplomație."
-      },
-      "arte": {
-        "heading": "Științe ale Educației, Psihologie și Arte",
-        "subheading": "Științe ale educației, psihologie și arte.",
-        "p1": "Dedicată dezvoltării umane și expresiei creative, facultatea reunește pedagogia, consilierea psihologică, muzica și artele vizuale sub același acoperiș academic.",
-        "p2": "Planurile de învățământ orientate spre practică, stagiile pedagogice și atelierele de creație pregătesc viitorii educatori, psihologi școlari și clinicieni, precum și artiști interpretați să inspire și să sprijine comunitatea."
+      {
+        "id": "research",
+        "title": "Cercetare",
+        "description": "Aici vor fi noutatile despre cercetare",
+        "posts": [
+          {
+            "slug": "research-1",
+            "title": "Ediția a XIII-a a Conferinței științifice internaționale „Probleme de filologie: aspecte teoretice și practice” la USARB",
+            "description": "Conferința științifică pentru filologi",
+            "date": "2026-12-04",
+            "readTime": "citit 5 minute in urma",
+            "author": "USARB",
+            "image": "/images/news/philology-conference.jpg",
+            "content": [
+              "Pe 3 decembrie 2026, Catedra de filologie engleză și germană a Facultății de Litere a organizat la Universitatea de Stat „Alecu Russo” din Bălți ediția a XIII-a a Conferinței științifice internaționale „Probleme de filologie: aspecte teoretice și practice”. Devenită tradiție, conferința a reunit în acest an, în format hibrid, peste 50 de cercetători, cadre didactice și doctoranzi din Republica Moldova, România, Ucraina, Armenia, Franța, Germania și Senegal.",
+              "Ședința în plen a fost moderată de conf. univ., dr. Oxana Chira, șefa Catedrei de filologie engleză și germană.",
+              "În alocuțiunea sa de salut, conf. univ., dr. Valentina Prițcan, prorector pentru activitatea științifică și relații internaționale, a apreciat tradiția și continuitatea pe care Catedra de filologie engleză și germană le asigură prin organizarea anuală a acestei conferințe.",
+              "Conf. univ., dr. Lilia Trinca, decana Facultății de Litere, a salutat efortul depus pentru organizarea conferinței și parteneriatul cu dna conf. univ., dr. Gina Aurora Necula, de la Institutul Limbii Române din București.",
+              "Din partea colegilor din Senegal, conf. univ., dr. Louis Ndong, șeful Departamentului de limba germană al Universității Cheikh Anta Diop din Dakar, a transmis salutul germaniștilor din Dakar. Domnia sa participă pentru al treilea an consecutiv la conferința noastră.",
+              "În plen au fost prezentate două comunicări:",
+              {
+                "type": "list",
+                "items": [
+                  "conf. univ., dr. Gina Aurora Necula (Institutul Limbii Române, București), Când numele devine argument: glotonime, etnonime și construcția frontierelor lingvistice în Republica Moldova;",
+                  "conf. univ., dr. Oxana Chira (USARB), Zwischen Sânziene und Martinstag: Kalendarische Bezugspunkte in rumänischen und deutschen Zeitausdrücken / Între Sânziene și Sfântul Martin: repere calendaristice în expresiile temporale românești și germane."
+                ]
+              },
+              "Lucrările au continuat în șase secțiuni tematice:",
+              {
+                "type": "list",
+                "items": [
+                  "Lingvistica, literatura, traductologia și didactica limbii germane;",
+                  "Lingvistica și didactica limbii engleze;",
+                  "Perspective clasice și moderne în studiul limbii;",
+                  "Perspective clasice și moderne în studiul literaturii;",
+                  "Integrarea prin traducere a literaturilor (semi)periferice – România și Republica Moldova – în cultura europeană, atelier realizat în cadrul proiectului bilateral EUROTRAD;",
+                  "Didactica și interculturalitatea limbii române ca limbă străină (RLS)."
+                ]
+              },
+              "Comunicările au abordat teme actuale de lingvistică, terminologie, traductologie, literatură și didactica limbilor străine. Discuțiile au confirmat încă o dată că această conferință este un spațiu valoros de dialog științific și de colaborare internațională.",
+              "Mulțumim tuturor participanților pentru contribuțiile științifice, moderatorilor și membrilor comitetelor științific și de organizare, administrației Universității de Stat „Alecu Russo” din Bălți pentru sprijin, precum și partenerilor noștri din țară și de peste hotare."
+            ]
+          },
+          {
+            "slug": "research-2",
+            "title": "În cadrul Senatului USARB au fost audiate rapoartele anuale ale proiectelor de cercetare și inovare",
+            "description": "Au fost audiate rapoartele anuale privind rezultatele științifice ale proiectelor implementate în 2026",
+            "date": "2026-11-02",
+            "readTime": "citit 26 minute in urma",
+            "author": "USARB",
+            "image": "/images/news/research-projects.jpg",
+            "content": [
+              "La 1 decembrie 2026, în cadrul ședinței Senatului Universității de Stat „Alecu Russo” din Bălți, au fost audiate rapoartele anuale privind rezultatele științifice ale proiectelor din Sfera Științei și Inovării, implementate în anul 2026.",
+              "Nota informativă fost prezentată de Valentina Prițcan, prorector pentru activitatea științifică și relații internaționale, care a scos în evidență faptul că în anul 2026, Universitatea de Stat „Alecu Russo” din Bălți a implementat 11 proiecte din Sfera Științei şi Inovării, finanțate prin programul instituțional, concursuri naționale, colaborări bilaterale și internaționale.",
+              "Portofoliul cuprinde 11 inițiative: un subprogram instituțional, șase proiecte obținute prin concursuri naționale, trei proiecte bilaterale și un proiect internațional de parteneriat. Predomină temele din domeniile educației, limbii, literaturii și culturii, iar proiectul internațional din domeniul biodiversității adaugă o direcție distinctă de cercetare.",
+              "Tematicile abordate reflectă profilul interdisciplinar al cercetării universitare. Acestea vizează traducerea și circulația literaturii, limbile și culturile, educația și dezvoltarea profesională, sprijinirea copiilor cu cerințe educaționale speciale, precum și biodiversitatea și tranziția energetică. Se remarcă atât valorificarea cercetării în domeniul umanist și educațional, cât și extinderea colaborării către teme de mediu și dezvoltare durabilă.",
+              "Ulterior, conducătorii proiectelor de cercetare au prezentat, spre audiere și aprobare, rapoartele elaborate, după cum urmează:",
+              {
+                "type": "list",
+                "items": [
+                  "Subprogramul „Cercetarea receptării prin traducere a beletristicii basarabene şi româneşti în spaţiul european” Codul subprogramului: 050101, Coordonatorul subprogramului de cercetare: dr., conf. univ. Anjela Coşciug;",
+                  "Proiectul „Eficientizarea activității de mentorat prin reflecție pedagogică”, Cifrul proiectului: 25.80012.0807.35SE, Conducător de proiect: , conf. univ. Tatiana Șova;",
+                  "Proiectul „Cercetarea interdependenței limbă-gândire și elaborarea unor instrumente de potențare a gândirii prin limbă”, Cifrul proiectului: 80012.0807.41SE, Conducător de proiect: dr. hab., prof. univ. Gheorghe Popa;",
+                  "Proiectul „Coaching pentru carieră prin programul „Cultură generală prin arte” pentru studenți și profesioniști din domenii nonartistice” Cifrul proiectului: 25.80012.0807.43SE, Conducător de proiect:, conf. univ. Viorica Crișciuc;",
+                  "Proiectul „Consolidarea Resurselor Educaționale pentru Sprijinirea Copiilor speciali în contextul integrării europene”, Cifrul proiectului: 80012.0807.44SE, Conducător de proiect: dr., conf. univ. Tatiana Bularga;",
+                  "Proiectul „Dimensiuni socio-culturale și semiotice ale expresiei timpului în limbile română, germană și franceză” Cifrul proiectului: 80012.0807.51SE, Conducător de proiect: dr., conf. univ.  Lilia Trinca;",
+                  "Proiectul „Studierea factorilor determinanți ai evaluării formative la debutul carierei didactice”, Cifrul proiectului: 25.80012.0807.19TC, Conducător de proiect:, lect. univ. Dorina Putină;",
+                  "Proiectul „Cartografierea formulelor de salut în Moldova istorică”, Cifrul proiectului 25.80013.0807.42ROMD, Conducător de proiect:, conf. univ. Viorica Popa;",
+                  "Proiectul „Integrarea prin traducere a literaturilor (semi)periferice – România și Republica Moldova – în cultura europeana (1991-2024)” Cifrul proiectului: 80013.0807.48ROMD, Conducător de proiect: dr., conf. univ. Oxana Chira;",
+                  "Proiectul „Creativitate şi multimodalitate în cărţile traduse pentru copii în Romania şi Republica Moldova după anii 1990” Cifrul proiectului: 25.80013.0807.49ROMD, Conducător de proiect: conf. univ. Anjela Coșciug;",
+                  "Proiectul „Evidence-Based Strategies for a Biodiversity-positive Renewable Energy Transition” Cifrul proiectului: 80013.5007.01BIO, Conducător de proiect: dr. hab., prof. cercet. Boris Boincean;"
+                ]
+              },
+              "Audierea rapoartelor a oferit Senatului o imagine de ansamblu asupra proiectelor de cercetare și inovare implementate de USARB în anul 2026 și asupra tematicilor științifice abordate de echipele universitare. Prezentarea rapoartelor anuale contribuie la monitorizarea activităților de cercetare și la informarea comunității universitare cu privire la proiectele desfășurate în cadrul instituției."
+            ]
+          },
+          {
+            "slug": "research-3",
+            "title": "CONFERINȚA ŞTIINŢIFICĂ INTERNAȚIONALĂ A STUDENȚILOR INTERUNIVERSITARIA, EDIŢIA A XXIII-a",
+            "description": "Se organizează o conferință pentru studenții pasionați de științe exacte",
+            "date": "2026-10-30",
+            "readTime": "citit 47 minute in urma",
+            "author": "Comitetul organizatoric",
+            "image": "/images/news/interuniversitaria.jpg",
+            "content": [
+              "La data de 15 aprilie 2027, Secția Știință a Universității de Stat „Alecu Russo” din Bălți (USARB) organizează, în colaborare cu subdiviziunile USARB, Conferința științifică internațională a studenților INTERUNIVERSITARIA, ediția a XXIII-a.",
+              "Materialele conferinței care corespund cerințelor vor fi publicate. Articolele pot fi redactate în limbile română, franceză, engleză, germană, rusă, ucraineană și spaniolă. Programul conferinței va fi stabilit după înregistrarea temelor propuse de participanți.",
+              "Pentru a fi incluși în program, vă rugăm să completați FIȘA DE ÎNREGISTRARE.",
+              "Participanții vor prezenta la Secția Știință a USARB variantă electronică a articolelor (conferinte.usarb@gmail.com) și formatul scriptic, cu semnătura coordonatorului științific.",
+              {
+                "type": "h3",
+                "text": "Termen-limită pentru înregistrare: 1 aprilie 2027"
+              },
+              {
+                "type": "h3",
+                "text": "Termen-limită pentru expedierea articolelor: 5 aprilie 2027"
+              },
+              {
+                "type": "h3",
+                "text": "Normele de redactare a materialelor pot fi accesate AICI."
+              },
+              "Conferința se va desfășura în format mixt:",
+              {
+                "type": "list",
+                "items": [
+                  "09.30 – 09.45 – Înregistrarea participanților aula „Domnița Ileana”",
+                  "09.45 – 11.00 – Deschiderea solemnă a lucrărilor Conferinței, Ședință plenară",
+                  "11.00 – 11.30 – Pauză",
+                  "11.30 – 15.00– Comunicări în secțiuni",
+                  "15.00 – 16.00 – Închiderea solemnă a lucrărilor Conferinței"
+                ]
+              },
+              "Tel: 023152491"
+            ]
+          }
+        ]
       }
-    },
-    "drept": {
-      "toc": "Pe această pagină",
-      "title": "Facultatea de Drept și Științe Sociale",
-      "subheading": "Drept, administrație publică și științe sociale.",
-      "about": {
-        "title": "Despre facultate",
-        "p1": "Pornind de la exigențele realității sociale cu privire la cadre, mai ales pentru nordul republicii, ținând cont de doleanțele opiniei publice, de tradițiile și potențialul de care dispunea Universitatea, în anul 1995, în cadrul Universității de Stat „Alecu Russo” din Bălți a fost înființată Facultatea Economie și Drept. Problema a fost discutată inițial la Colegiul Ministerului Învățământului al Republicii Moldova la 22.06.1995 (Decizia nr. 12.3.2 din 22.06.1995).\n\nÎn data de 14.07.1995, în baza deciziei Colegiului a apărut Ordinul nr. 251 al Ministerului Învățământului al Republicii Moldova „Cu privire la deschiderea Facultății Economie și Drept în cadrul Universității de Stat „Alecu Russo” din Bălți”.\n\nAdministrația Universității a desfășurat o activitate intensă în vederea asigurării formării profesionale a studenților noii Facultăți, selectând cadrele necesare și asigurând constituirea noilor subdiviziuni capabile să rezolve calitativ noile sarcini.\n\nÎn rezultatul consolidării instituționale, a creșterii numărului și calității cadrelor didactice, sporirii numărului de studenți la secția Drept din cadrul Facultății Economie și Drept și în vederea optimizării activității de formare profesională și de cercetare, în rezultatul examinării propunerii Universității de Stat „Alecu Russo” din Bălți referitor la structura și potențialul didactic științific al Facultății nominalizate, Consiliul Ministerului Educației și Științei al Republicii Moldova a adoptat, la 24.08.1998, Decizia cu privire la constituirea Facultății de Drept, ca structură de sine stătătoare în cadrul Universității. În baza Deciziei Consiliului Ministerului de resort, Senatul Universității a concretizat structura instituțională a Facultății de Drept, funcțiile catedrelor, componența acestora etc.\n\nPe parcursul anilor 1998–2013, administrația Universității a contribuit la consolidarea instituțională a noii facultăți, restructurând, în funcție de premisele create, subdiviziunile facultății, creând Catedra de Drept Privat, Catedra de Drept Public și Catedra de Discipline Socio-umanistice. Divizarea Catedrei de Drept în Catedra de Drept Privat și Catedra de Drept Public a fost prevăzută în Hotărârea Colegiului Ministerului Educației al Republicii Moldova cu privire la rezultatele controlului efectuat la Universitatea de Stat „Alecu Russo” din Bălți din 27.05.2004.\n\nÎn temeiul Hotărârii Senatului Universității de Stat „Alecu Russo” din Bălți din 26.08.2013, proces-verbal nr. 1, a fost reorganizată structura Facultății de Drept cu denumirea Facultatea de Drept și Științe Sociale. În cadrul facultății au trecut toate specialitățile de la ciclul I, licență (Drept și Administrație publică), și programele de la ciclul II, masterat (Științe penale și Criminologie, Dreptul afacerilor, Politici europene și administrație publică, Relații de muncă și managementul resurselor umane), de la Facultatea de Drept, precum și specialitățile din cadrul Facultății de Psihologie și Asistență socială (Asistența socială, Istoria și Educația civică), împreună cu personalul didactic și cel auxiliar, fiind constituite Catedra de Drept și Catedra de Științe socio-umane și Asistență socială.\n\nÎn anul 2016, în baza ordinului nr. 02-58 din 03.05.2016, emis în temeiul deciziilor Senatului USARB, proces-verbal nr. 10 din 12.03.2016, și ale Catedrei de Drept, proces-verbal nr. 10 din 03.05.2016, Catedra de Drept a fost divizată în Catedra de Drept Privat și Catedra de Drept Public.\n\nÎn anul 2018, în baza ordinului nr. 05-487 din 30.08.2018, emis în temeiul deciziei Senatului USARB, proces-verbal nr. 1, are loc fuzionarea Catedrei de Drept Privat și a Catedrei de Drept Public în Catedra de Drept, în componența căreia intră două secțiuni: Drept public și Drept privat. La moment, în cadrul Facultății de Drept și Științe Sociale activează două catedre: Catedra de Drept și Catedra de Științe socio-umane și Asistență socială.\n\nÎn prezent, conducerea Facultății – conf. univ., dr. Corneliu Vrabie, decan; Ion Dănoi, prodecan; lect. univ., dr. Aliona Corcenco, șefa interimară a Catedrei de Drept; asist. univ. Cristina Crudu, șefă interimară a Catedrei de Științe socio-umane și Asistență socială – ghidează corpul profesoral-didactic spre instituționalizarea Ciclului III – studii de doctorat – și anticiparea cererii pieței forței de muncă, în vederea racordării structurii și conținutului ofertei educaționale cu previziunile indicatorilor pieței muncii."
-      },
-      "consil": {
-        "title": "Consiliul facultății",
-        "p1": "Regulamentul Comisiei pentru imagine a Consiliului Facultății de Drept și Științe Sociale",
-        "p2": "Lista membrilor Consiliului Facultății de Drept și Științe Sociale pentru anul universitar 2026-2027",
-        "li1": "Corneliu VRABIE, dr., conf. univ., decan – președinte al Consiliului, corneliu.vrabie@usarb.md",
-        "li2": "Ion DĂNOI, lector univ., dr., prodecan – vicepreședinte al Consiliului, ion.danoi@usarb.md",
-        "li3": "Aliona CORCENCO, dr., lector univ., șefa Catedrei de Drept, aliona.corcenco@usarb.md",
-        "li4": "Cristina CRUDU, asist. univ., șefa Catedrei de Științe socio-umane și Asistență socială, cristina.crudu@usarb.md",
-        "li5": "Eduard BOIȘTEANU, dr. hab., prof. univ., eduard.boisteanu@usarb.md",
-        "li6": "Vitalie RUSU, dr., prof. univ., vitalie.russu@usarb.md",
-        "li7": "Anatolie FAIGHER, dr., conf. univ., anatolie.faigher@usarb.md",
-        "li8": "Victoria TARĂLUNGĂ, dr., conf. univ., victoria.taralungu.@usarb.md",
-        "li9": "Valentin CAZACU, dr., lector univ., valentin.cazacu@usarb.md",
-        "li10": "Dumitru DUMITRAȘCU, dr., conf. univ., dmitrii.dumitrascu@usarb.md",
-        "li11": "Vitalie COLODROVSCHI, dr., lector univ., vitalie.colodrovschi@usarb.md",
-        "li12": "Elena BOTNARI, dr., conf. univ., elena.botnari@usarb.md",
-        "li13": "Lidia PĂDUREAC, dr., conf. univ., padureac.lidia@usarb.md",
-        "li14": "Gheorghe NEAGU, dr., conf. univ., gheorghe.neagu@usarb.md",
-        "li15": "Valentina PRIȚCAN, dr., conf. univ., pritcan.valentina@usarb.md",
-        "li16": "Dumitru LISNIC, dr., conf. univ., dumitru.lisnic@usarb.md",
-        "li17": "Ghenadie CABAC, dr., lector univ., cabac.ghenadie@usarb.md",
-        "li18": "Victoria AVRAM, studentă FDȘS, grupa DR12Z",
-        "li19": "Anastasia MEREUȚĂ, studentă FDȘS, grupa DR22Z",
-        "li20": "Laura BOROVET, studentă FDȘS, grupa DR22Z",
-        "li21": "Bianca BUZULEAC, studentă FDȘS, grupa AP11Z",
-        "li22": "Valeria VATAMAN, studentă FDȘS, grupa DR22Z",
-        "li23": "Ion SMETANCA, student, grupa DR32Z, decanul studenților Facultății DȘS"
-      }
-    },
-    "arte": {
-      "toc": "Pe această pagină",
-      "title": "Facultatea de Științe ale Educației, Psihologie și Arte",
-      "subheading": "Formăm cadre didactice, psihologi și manageri pentru educația de mâine.",
-      "about": {
-        "title": "Despre facultate",
-        "p1": "Facultatea de Științe ale Educației, Psihologie și Arte constituie o subdiviziune didactico-științifică și administrativă a Universității de Stat „Alecu Russo” din Bălți, care își desfășoară activitatea în conformitate cu prevederile legislației Republicii Moldova în vigoare, ale Statutului și ale regulamentelor USARB. Misiunea Facultății: Facultatea are misiune didactică, de cercetare științifică și de consiliere psihologică, fiind concepută și implementată pentru a răspunde cerințelor sistemului educațional și societății. Principala preocupare a facultății o reprezintă formarea inițială și continuă a cadrelor didactice, a psihologilor și a cadrelor manageriale, capabile să se adapteze și să se integreze socioprofesional și să fie deschise spre competiție, schimbare și inovare.\n\nViziunea Facultății\n\nObținerea recunoașterii naționale și internaționale a programelor de formare profesională inițială și continuă prin dezvoltarea unei culturi organizaționale orientate spre calitate, prin (re)acreditarea programelor de studii universitare, prin diseminarea și valorificarea experiențelor de succes, prin crearea de parteneriate cu instituțiile din țară și de peste hotare, prin participarea la proiecte naționale și internaționale, prin implicarea tuturor membrilor facultății în realizarea obiectivelor strategice și în luarea deciziilor.\n\nFacultatea se angajează ca, în orice circumstanțe, în întreaga sa activitate, să se ghideze de următoarele valori fundamentale, corelate direct cu valorile fundamentale ale Universității de Stat „Alecu Russo” din Bălți: integritate, responsabilitate, colaborare, siguranță, libertatea de gândire și exprimare, transparență, inovare, excelență, prezentare.\n\nAdministrație\n\nDecană – Tatiana ȘOVA, conferențiară universitară, doctor în științe pedagogice\nTelefon: 023152358\nE-mail: tatiana.sova@usarb.md"
-      },
-      "consil": {
-        "title": "Consiliul facultății",
-        "p1": "Ordin nr. 05-478 din 17.09.2026 – Aprobarea componenței Consiliului Facultății ȘEPA",
-        "p2": "Se aprobă componența Consiliului Facultății de Științe ale Educației, Psihologie și Arte pentru anul de studii 2026-2027 în următoarea componență:",
-        "li1": "Șova Tatiana, președinte, decană, conf. univ., dr.",
-        "li2": "Rusov Veronica, vicepreședinte, prodecană, lect. univ., dr.",
-        "li3": "Bețivu Aurelia, membru, șefă de catedră, conf. univ., dr.",
-        "li4": "Briceag Silvia, membru, șefă de catedră, prof. univ., dr.",
-        "li5": "Bularga Tatiana, membru, șefă de catedră, conf. univ., dr.",
-        "li6": "Corcevoi Maria, membru, lect. univ., dr., președinte al Biroului Sindical al Facultății ȘEPA",
-        "li7": "Gînju Tatiana, secretar științific, conf. univ., dr.",
-        "li8": "Gagim Ion, membru, prof. univ., dr. hab.",
-        "li9": "Ciobanu Lora, membru, conf. univ., dr.",
-        "li10": "Bejan Angela, membru, conf. univ., dr.",
-        "li11": "Panco Tatiana, membru, conf. univ., dr.",
-        "li12": "Secrieru Luminița, membru, conf. univ., dr.",
-        "li13": "Morari Marina, membru, conf. univ., dr.",
-        "li14": "Granețkaia Lilia, membru, conf. univ., dr.",
-        "li15": "Crișciuc Viorica, membru, conf. univ., dr.",
-        "li16": "Tetelea Margarita, membru, conf. univ., dr.",
-        "li17": "Putină Dorina, membru, lect. univ., dr.",
-        "li18": "Toporeț Anghelina, membru, studentă, grupa PE31Z",
-        "li19": "Lisnic Laura, membru, studentă, grupa PE11Z",
-        "li20": "Josan Ana, membru, studentă, grupa PP11Z",
-        "li21": "Cononova Anastasia, membru, studentă, grupa PS21Z",
-        "li22": "Gangan Vladislava, membru, studentă, grupa PS22Z",
-        "li23": "Hajdeu Lilian, membru, studentă, grupa MZ21Z"
-      }
-    },
-    "litere": {
-      "toc": "Pe această pagină",
-      "title": "Facultatea de Litere",
-      "subheading": "Unde limba, cultura și comunicarea se întâlnesc.",
-      "about": {
-        "title": "Despre facultate",
-        "p1": "Istoria Facultății de Litere începe pe 12 iunie 1945, când la Bălți s-a deschis Institutul Învățătoresc. Primele două facultăți ale acestei instituții de învățământ sunt cele de Istorie și Filologie și Științe ale Naturii și Geografie. Deși instituția este supusă mai multor reorganizări – în Institut Pedagogic, în 1953 și 1954, iar ulterior în Universitate de Stat (1992) – ea va păstra mereu în structura sa Facultatea de Litere."
-      },
-      "consil": {
-        "title": "Consiliul facultății",
-        "p1": "Consiliul Facultății de Litere reprezintă organismul decizional și deliberativ al facultății din cadrul USARB și funcționează în baza următoarelor acte normative:",
-        "p2": "1. Regulamentul-cadru privind organizarea și funcționarea organelor de conducere ale instituțiilor de învățământ superior din Republica Moldova (art. 35-45)",
-        "p3": "2. Carta USARB (art. 39)",
-        "p4": "3. Regulamentul de organizare și funcționare a Facultății de Litere",
-        "p5": "4. Planul de activitate al Consiliului Facultății de Litere în anul universitar 2022-2023",
-        "p6": "5. Organul de conducere al facultății în instituția de învățământ superior este Consiliul facultății, care se alege pe un termen de cinci ani. Membrii Consiliului facultății sunt, de regulă, persoane cu titlu științific și științifico-didactic. Alegerile au loc în termen de 10 zile după anunțarea lor. Studenții sunt reprezentați în Consiliul facultății în proporție de 1/4 din numărul total al membrilor.",
-        "p7": "6. Numărul total al membrilor Consiliului facultății, inclusiv membrii de drept ai acestuia, nu poate depăși 31 de persoane.",
-        "p8": "7. Pentru buna sa funcționare, Consiliul facultății își poate constitui comisii de specialitate.",
-        "p9": "8. Conducerea operativă a facultății și realizarea deciziilor Consiliului facultății se realizează de către decan și de Biroul facultății.",
-        "p10": "9. Consiliul facultății este prezidat de decan. Vicepreședinte al Consiliului este unul dintre prodecani. Activitățile de secretariat, precum și cele organizatorice privind ședințele Consiliului facultății se atribuie secretarului Consiliului, ales prin vot deschis dintre membrii acestuia.",
-        "p11": "10. Consiliul facultății aplică următoarele competențe:",
-        "li1": "a) determină strategia dezvoltării Facultății de Litere;",
-        "li2": "b) propune pentru aprobare Senatului Universității structura Facultății;",
-        "li3": "c) examinează și prezintă Senatului pentru aprobare planurile de învățământ pe specialități (pentru studiile superioare de licență) și pe specializări (pentru studiile superioare de masterat);",
-        "li4": "e) alege și aprobă componența comisiilor Consiliului facultății și planurile de activitate ale acestora;",
-        "li5": "f) analizează rezultatele pregătirii studenților (rezultatele sesiunilor și stagiilor de practică etc.), examinează problemele cu privire la mișcarea contingentului de studenți (promovarea, restabilirea de la o formă de studii la alta, studierea în paralel la a doua specialitate etc.);",
-        "li6": "g) aprobă curriculele disciplinare și programele analitice ale cursurilor;",
-        "li7": "h) avizează propunerile de conducători de doctorat și de specializări la doctorat și aprobă planurile de pregătire a doctoranzilor;",
-        "li8": "j) examinează și propune spre aprobare Rectorului regulamentul Facultății și al subdiviziunilor ei, proiectele planurilor de cercetare și de studii, contractele de colaborare cu alte instituții sau subdiviziuni de același nivel din țară și de peste hotare;",
-        "li9": "k) evaluează rezultatele examenului de licență și ale susținerii tezelor de master și le propune Senatului pentru aprobare;",
-        "li10": "o) analizează și confirmă deciziile decanului privitor la repartizarea burselor, a căminului și a altor privilegii, precum și sancțiunile aplicate pe parcursul semestrelor;",
-        "li11": "q) anual, aprobă și propune pentru confirmare Senatului raportul decanului cu privire la activitatea didactico-științifică și educativă a facultății;",
-        "li12": "r) propune Rectorului Universității pentru aprobare, prin ordin, componența comisiilor pentru examenul de licență;",
-        "li13": "s) stabilește, cu aprobarea Biroului Senatului, acorduri de colaborare cu unități din țară sau din străinătate;",
-        "li14": "v) realizează alte atribuții prevăzute de legislația în vigoare."
-      }
-    },
-    "reale": {
-      "toc": "Pe această pagină",
-      "title": "Facultatea de Științe Reale, Economice și ale Mediului",
-      "subheading": "Matematică, fizică, informatică, economie și științele mediului.",
-      "about": {
-        "title": "Scurt istoric",
-        "p1": "Facultatea își are originea în secția Fizică și Matematică, fondată în 1947 și transformată în 1954 în facultate cu două secții. De-a lungul timpului a fost redenumită de mai multe ori: Discipline Tehnice Generale (1980), Tehnică și Fizică (1991), Tehnică, Fizică și Matematică (1992), apoi Tehnică, Fizică, Matematică și Informatică (2003) și Științe Reale (2011). În paralel, în 1995 a fost înființată Facultatea Economie și Drept, divizată în 1998 în Facultatea Economie și Facultatea Drept, iar în 2003 a fost fondată Facultatea Științe ale Naturii și Agroecologie. În 2013, Facultatea Științe Reale, Facultatea Economie și Facultatea Științe ale Naturii și Agroecologie au fost comasate, formând Facultatea Științe Reale, Economice și ale Mediului."
-      },
-      "consil": {
-        "title": "Consiliul facultății",
-        "p1": "Consiliul Facultății de Științe Reale, Economice și ale Mediului reprezintă organismul decizional și deliberativ al facultății din cadrul USARB și funcționează în baza următoarelor acte normative:",
-        "p2": "1. Regulamentul-cadru privind organizarea și funcționarea organelor de conducere ale instituțiilor de învățământ superior din Republica Moldova (art. 35-45)",
-        "p3": "2. Carta USARB (art. 39)",
-        "p4": "3. Regulamentul de organizare și funcționare a Facultății de Științe Reale, Economice și ale Mediului (art. 8.1-8.7)",
-        "p5": "4. Organul de conducere al facultății în instituția de învățământ superior este Consiliul facultății, care se alege pe un termen de cinci ani. Membrii Consiliului facultății sunt, de regulă, persoane cu titlu științific și științifico-didactic. Alegerile au loc în termen de 10 zile după anunțarea lor. Studenții sunt reprezentați în Consiliul facultății în proporție de 1/4 din numărul total al membrilor.",
-        "p6": "5. Numărul total al membrilor Consiliului facultății, inclusiv membrii de drept ai acestuia, nu poate depăși 31 de persoane.",
-        "p7": "6. Pentru buna sa funcționare, Consiliul facultății își poate constitui comisii de specialitate.",
-        "p8": "7. Conducerea operativă a facultății și realizarea deciziilor Consiliului facultății se realizează de decan și de Biroul facultății.",
-        "p9": "8. Consiliul facultății este prezidat de decan. Vicepreședinte al Consiliului este unul dintre prodecani. Activitățile de secretariat, precum și cele organizatorice privind ședințele Consiliului facultății se atribuie secretarului Consiliului, ales prin vot deschis dintre membrii acestuia.",
-        "p10": "9. Consiliul facultății aplică următoarele competențe:",
-        "li1": "a) determină strategia dezvoltării Facultății de Științe Reale, Economice și ale Mediului;",
-        "li2": "b) propune pentru aprobare Senatului Universității structura Facultății;",
-        "li3": "c) examinează și prezintă Senatului pentru aprobare planurile de învățământ pe specialități (pentru studiile superioare de licență) și pe specializări (pentru studiile superioare de masterat);",
-        "li4": "e) alege și aprobă componența comisiilor Consiliului facultății și planurile de activitate ale acestora;",
-        "li5": "f) analizează rezultatele pregătirii studenților (rezultatele sesiunilor și stagiilor de practică etc.), examinează problemele cu privire la mișcarea contingentului de studenți (promovarea, restabilirea de la o formă de studii la alta, studierea în paralel la a doua specialitate etc.);",
-        "li6": "g) aprobă curriculele disciplinare și programele analitice ale cursurilor;",
-        "li7": "h) avizează propunerile de conducători de doctorat și de specializări la doctorat și aprobă planurile de pregătire a doctoranzilor;",
-        "li8": "j) examinează și propune spre aprobare Rectorului regulamentul Facultății și al subdiviziunilor ei, proiectele planurilor de cercetare și de studii, contractele de colaborare cu alte instituții sau subdiviziuni de același nivel din țară și de peste hotare;",
-        "li9": "k) evaluează rezultatele examenului de licență și ale susținerii tezelor de master și le propune Senatului pentru aprobare;",
-        "li10": "o) analizează și confirmă deciziile decanului privitor la repartizarea burselor, a căminului și a altor privilegii, precum și sancțiunile aplicate pe parcursul semestrelor;",
-        "li11": "q) anual, aprobă și propune pentru confirmare Senatului raportul decanului cu privire la activitatea didactico-științifică și educativă a facultății;",
-        "li12": "r) propune Rectorului Universității pentru aprobare, prin ordin, componența comisiilor pentru examenul de licență;",
-        "li13": "s) stabilește, cu aprobarea Biroului Senatului, acorduri de colaborare cu unități din țară sau din străinătate;",
-        "li14": "v) realizează alte atribuții prevăzute de legislația în vigoare."
-      }
-    }
+    ]
   }
 }

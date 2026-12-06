@@ -9,7 +9,29 @@ type RawNavItem = Omit<NavItem, 'i18nKey' | 'children'> & { children?: RawNavIte
 
 const rawNavigation: RawNavItem[] = [
   { id: 'about', href: '/about' },
-  { id: 'news', href: '/news' },
+  {
+        id: 'news',
+
+        href: '/news',
+     
+        children: [
+            {
+                id: 'vacant-jobs',
+     
+                href: 'news/vacant-jobs'
+            },
+            {
+                id: 'international',
+           
+                href: 'news/international'
+            },
+            {
+                id: 'research',
+         
+                href: 'news/research'
+            }
+        ]
+    },
   {
     id: 'faculties',
     href: '/faculties',

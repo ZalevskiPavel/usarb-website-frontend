@@ -225,184 +225,428 @@
   },
   "News": {
     "title": "News",
-    "subtitle": "All the information published by the university"
-  },
-  "Faculties": {
-    "title": "Faculties",
-    "subtitle": "Explore our diverse faculties and the programs they offer.",
-    "open": "Open faculty page",
-    "items": {
-      "litere": {
-        "heading": "Faculty of Letters",
-        "subheading": "Where language, culture and communication meet.",
-        "p1": "As one of the founding pillars of the university, the Faculty of Letters blends long-standing philological traditions with modern communication studies. Students develop advanced linguistic proficiency, critical thinking, and cross-cultural fluency in Romanian, English, French, German, and Slavic languages.",
-        "p2": "Our Bachelor's and Master's programs prepare graduates for careers in translation, journalism, public relations, publishing, and education, supported by international academic mobility and modern multimedia language centers."
+    "subtitle": "All the information published by the university",
+    "all": "All",
+    "categories": [
+      {
+        "id": "vacant-jobs",
+        "title": "Vacant positions",
+        "description": "News about vacant positions will appear here",
+        "posts": [
+          {
+            "slug": "vacant-jobs-1",
+            "title": "Competition for the position of director of the “Ion Creangă” Pedagogical College of USARB",
+            "description": "The results of the competition are now known",
+            "date": "2026-11-06",
+            "readTime": "read 10 minutes ago",
+            "author": "Competition Commission",
+            "image": "/images/logo_usarb.png",
+            "content": [
+              "In accordance with the provisions of the Regulation on the organization and conduct of the competition for filling leadership positions in technical vocational education institutions, approved by Order of the Minister of Education no. 673 of 9 July 2015, as subsequently amended, Alecu Russo State University of Bălți announces the results of the competition for the position of director of the “Ion Creangă” Pedagogical College of USARB.",
+              "According to the decision of the Competition Commission of 3 November 2026, recorded in minutes no. 2, candidate Răciula Ludmila obtained a final score of 13.3 points and was declared the winner of the competition."
+            ]
+          },
+          {
+            "slug": "vacant-jobs-2",
+            "title": "Competition for the placement of graduates into vacant teaching and research positions at higher education institutions, academic year 2026 – 2027.",
+            "description": "The Ministry of Education and Research announces registration for the competition",
+            "date": "2026-09-28",
+            "readTime": "read 34 minutes ago",
+            "author": "Competition Commission",
+            "image": "/images/logo_usarb.png",
+            "content": [
+              {
+                "type": "h3",
+                "text": "In accordance with the Regulation on the placement of graduates in vacant teaching or research positions in public higher education institutions, approved by Government Decision no. 465/2026 (annex no. 2), the right to placement in vacant teaching, research-teaching or research positions in public higher education institutions is granted to persons who are beginners in teaching or research, aged up to 35 inclusive, as follows:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "for the teaching positions of university assistant, concert master, training master and coach in bachelor's/integrated higher education – persons holding a master's degree diploma or equivalent in the professional field relevant to the position;",
+                  "for the research-teaching position of university lecturer in bachelor's and master's higher education – persons holding a doctoral degree in sciences in the field relevant to the position;"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Vacant teaching positions (6):"
+              },
+              {
+                "type": "h3",
+                "text": "Faculty of Education Sciences, Psychology and Arts"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Education Sciences department – 1 university assistant/lecturer;",
+                  "Psychology department – 1 university assistant/lecturer;",
+                  "Arts and Art Education department – 1 university assistant/lecturer;"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Faculty of Letters"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Romanian and Universal Literature department – 1 university assistant/lecturer;",
+                  "English and German Philology department – 1 university assistant/lecturer"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Faculty of Real, Economic and Environmental Sciences"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Natural Sciences and Agroecology department – 1 university assistant/lecturer"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Conditions for participating in the competition"
+              },
+              "To participate in the placement competition at higher education institutions, young people submit their application file to the chancellery of Alecu Russo State University of Bălți.",
+              "The candidate's competition application file contains the following documents:",
+              {
+                "type": "list",
+                "items": [
+                  "the application to participate in the competition, according to annex no. 2 to the above-mentioned Regulation;",
+                  "a copy of the identity card;",
+                  "a copy of the study diploma, accompanied by a copy of the diploma supplement;",
+                  "a EuroPass curriculum vitae, which must include information on study, work, research and volunteering activities, competences, etc.;",
+                  "the declaration confirming the status of beginner in teaching or research, according to annex no. 3 to the above-mentioned Regulation;",
+                  "copies of supporting documents attesting participation in scientific conferences and seminars, competitions, research and innovation projects, and a list of scientific publications with bibliographic data;",
+                  "where applicable, the certificate of recognition and equivalence of study documents and qualifications, issued by the competent authority, for graduates of study programmes abroad;",
+                  "a declaration on one's own responsibility regarding the absence of legal prohibitions on practising teaching or research activity;",
+                  "other relevant materials."
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "The candidate may opt for one or more teaching or research positions."
+              },
+              "Beginners in a teaching career who are placed in teaching or research positions will receive a one-time allowance of 200,000 lei, for graduates of bachelor's, master's or doctoral higher education programmes who are employed through placement by the Ministry of Education and Research in public higher education institutions.",
+              "The one-time allowances are paid by the central public authorities that act as founders of the public higher education institutions, as follows: 50% of the amount – upon expiry of six months actually worked in a teaching or research position; 50% of the amount – upon expiry of 18 months actually worked in a teaching or research position.",
+              "Period for submitting files to the higher education institution: 29.09.2026 – 09.10.2026",
+              {
+                "type": "h3",
+                "text": "The competition file is submitted either in person or at: cancelaria@usarb.md"
+              },
+              "Additional information: tel.: +373 231 52 411"
+            ]
+          },
+          {
+            "slug": "vacant-jobs-3",
+            "title": "Competition for filling vacant teaching and research-teaching posts and positions",
+            "description": "A new competition is announced by the university",
+            "date": "2026-07-22",
+            "readTime": "read 58 minutes ago",
+            "author": "Competition Commission",
+            "image": "/images/logo_usarb.png",
+            "content": [
+              {
+                "type": "h3",
+                "text": "Alecu Russo State University of Bălți announces a competition to fill the following vacant teaching and research-teaching posts and positions"
+              },
+              {
+                "type": "h3",
+                "text": "Head of department:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "English and German Philology department – 0.7 unit;",
+                  "Arts and Art Education department – 0.4 unit;",
+                  "Romanian Language and Romance Philology department – 0.4 unit;",
+                  "Mathematics and Computer Science department – 0.55 unit;",
+                  "Psychology department – 0.25 unit;",
+                  "Law department – 0.75 unit;",
+                  "Socio-Human Sciences and Social Work department – 0.4 unit;",
+                  "Director of the Doctoral School of Philology – 0.25 unit."
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Files are to be submitted at: Bălți municipality, 38 Pușkin St., administrative building, USARB Chancellery."
+              },
+              {
+                "type": "h3",
+                "text": "Deadline for submitting files: 21 August 2026"
+              },
+              {
+                "type": "h3",
+                "text": " "
+              },
+              {
+                "type": "h3",
+                "text": "Teaching and research-teaching positions:"
+              },
+              {
+                "type": "h3",
+                "text": "University professor:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Psychology department – 1 position (psychology);"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "Associate professor:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Education Sciences department – 2 positions (general and applied pedagogy);",
+                  "English and German Philology department – 1 position (German language);",
+                  "Economic Sciences department – 1 position (business and administration);",
+                  "Arts and Art Education department – 1 position;",
+                  "Law department – 3 positions (2 private law positions, 1 public law position)"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "University lecturer:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Socio-Human Sciences and Social Work department – 1 position (history);",
+                  "Slavic Studies department – 1 position (contemporary Russian language)"
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "University assistant:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Romanian Language and Romance Philology department – 1 position (French language);",
+                  "Romanian and Universal Literature department – 1 position (Romanian literature);",
+                  "English and German Philology department – 8 positions (English language);",
+                  "Arts and Art Education department – 1 position;",
+                  "Mathematics and Computer Science department – 3 positions (computer science);",
+                  "Education Sciences department – 2 positions (general and applied pedagogy);",
+                  "Psychology department – 1 position (psychology);",
+                  "Economic Sciences department – 1 position (accounting);",
+                  "Socio-Human Sciences and Social Work department – 1 position (social work), 1 position (philosophy);",
+                  "Law department – 2 positions (law)."
+                ]
+              },
+              {
+                "type": "h3",
+                "text": "COMPETITION CALENDAR:"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "22 July – 21 August (inclusive) 2026: submission of files;",
+                  "24 August 2026: examination of files;",
+                  "25 August 2026, starting at 09:00: public presentation of the candidates in room 224, building II of USARB."
+                ]
+              }
+            ]
+          }
+        ]
       },
-      "reale": {
-        "heading": "Exact Sciences and Engineering",
-        "subheading": "Mathematics, physics, computer science and engineering.",
-        "p1": "Focused on analytical rigor and technological innovation, this faculty equips students with strong foundations in applied mathematics, software engineering, physics, economics, and environmental sciences.",
-        "p2": "Through hands-on work in specialized IT laboratories, robotics workshops, and industry internships, graduates build competitive careers in software development, data analysis, engineering, and financial management."
+      {
+        "id": "international",
+        "title": "International news",
+        "description": "International news will appear here",
+        "posts": [
+          {
+            "slug": "international-1",
+            "title": "13th edition of the International Scientific Conference “Problems of Philology: Theoretical and Practical Aspects” at USARB",
+            "description": "A scientific conference for philologists",
+            "date": "2026-12-04",
+            "readTime": "read 5 minutes ago",
+            "author": "USARB",
+            "image": "/images/news/philology-conference.jpg",
+            "content": [
+              "On 3 December 2026, the Department of English and German Philology of the Faculty of Letters organized, at Alecu Russo State University of Bălți, the 13th edition of the International Scientific Conference “Problems of Philology: Theoretical and Practical Aspects”. Having become a tradition, this year the conference brought together, in a hybrid format, more than 50 researchers, teaching staff and doctoral students from the Republic of Moldova, Romania, Ukraine, Armenia, France, Germany and Senegal.",
+              "The plenary session was moderated by Assoc. Prof. Dr. Oxana Chira, head of the Department of English and German Philology.",
+              "In her welcome address, Assoc. Prof. Dr. Valentina Prițcan, Vice-Rector for scientific activity and international relations, praised the tradition and continuity that the Department of English and German Philology ensures through the annual organization of this conference.",
+              "Assoc. Prof. Dr. Lilia Trinca, Dean of the Faculty of Letters, welcomed the effort put into organizing the conference and the partnership with Assoc. Prof. Dr. Gina Aurora Necula of the Romanian Language Institute in Bucharest.",
+              "On behalf of the colleagues from Senegal, Assoc. Prof. Dr. Louis Ndong, head of the German Language Department at Cheikh Anta Diop University in Dakar, conveyed the greetings of the Germanists of Dakar. He has taken part in our conference for the third year in a row.",
+              "Two papers were presented in the plenary session:",
+              {
+                "type": "list",
+                "items": [
+                  "Assoc. Prof. Dr. Gina Aurora Necula (Romanian Language Institute, Bucharest), When the Name Becomes an Argument: Glottonyms, Ethnonyms and the Construction of Linguistic Borders in the Republic of Moldova;",
+                  "Assoc. Prof. Dr. Oxana Chira (USARB), Zwischen Sânziene und Martinstag: Kalendarische Bezugspunkte in rumänischen und deutschen Zeitausdrücken / Between Sânziene and Saint Martin: calendar landmarks in Romanian and German temporal expressions."
+                ]
+              },
+              "The proceedings continued in six thematic sections:",
+              {
+                "type": "list",
+                "items": [
+                  "Linguistics, literature, translation studies and didactics of the German language;",
+                  "Linguistics and didactics of the English language;",
+                  "Classical and modern perspectives in the study of language;",
+                  "Classical and modern perspectives in the study of literature;",
+                  "Integration through translation of (semi)peripheral literatures – Romania and the Republic of Moldova – into European culture, a workshop held within the bilateral EUROTRAD project;",
+                  "Didactics and interculturality of the Romanian language as a foreign language (RFL)."
+                ]
+              },
+              "The papers addressed current topics in linguistics, terminology, translation studies, literature and the didactics of foreign languages. The discussions confirmed once again that this conference is a valuable space for scientific dialogue and international collaboration.",
+              "We thank all the participants for their scientific contributions, the moderators and the members of the scientific and organizing committees, the administration of Alecu Russo State University of Bălți for its support, and our partners at home and abroad."
+            ]
+          },
+          {
+            "slug": "international-2",
+            "title": "USARB hosted a delegation from the city of Płock, Republic of Poland",
+            "description": "A meeting took place between USARB and the Polish delegation",
+            "date": "2026-12-03",
+            "readTime": "read 34 minutes ago",
+            "author": "USARB",
+            "image": "/images/news/plock-delegation.jpg",
+            "content": [
+              "On 2 December 2026, Alecu Russo State University of Bălți hosted a delegation from the city of Płock, Republic of Poland. The delegation included Albert Dyna, secretary of the city of Płock and vice-president of the “Przystanek Rodzina” Foundation, as well as Maria Banaszewska and Marta Grześkowiak, representatives of the Mazovian University in Płock.",
+              "On behalf of USARB, the meeting was attended by Valentina Prițcan, Vice-Rector for scientific activity and international relations, Ianina Cazac, Vice-Dean of the Faculty of Real, Economic and Environmental Sciences, and Cătălina Ciorici, methodologist in the Science Department.",
+              "The meeting provided a favourable setting for presenting the institutions and discussing prospects for collaboration. The participants addressed the possibility of starting joint research projects, promoting academic mobility for students and teaching staff, and jointly organizing scientific and academic events.",
+              "The dialogue made it possible to identify areas of cooperation of common interest and highlighted the potential for strengthening relations between USARB, the institutional partners in Płock and the community. Developing these contacts can create new opportunities for exchanging experience and for getting involved in educational and scientific initiatives.",
+              "Alecu Russo State University of Bălți thanks the delegation for the visit and for the constructive dialogue, and expresses its openness to continuing the discussions with a view to developing concrete forms of cooperation."
+            ]
+          },
+          {
+            "slug": "international-3",
+            "title": "Ambassador Burkhalter's meeting with the USARB administration",
+            "description": "A meeting took place between USARB and the US Ambassador",
+            "date": "2026-12-02",
+            "readTime": "read 58 minutes ago",
+            "author": "USARB",
+            "image": "/images/news/ambasador-burkhalter.jpg",
+            "content": [
+              "His Excellency Joseph Mark Burkhalter, Ambassador of the United States of America to the Republic of Moldova, met today with the administration of Alecu Russo State University of Bălți.",
+              "The meeting took place on the occasion of the official opening of the new, expanded premises of America House Bălți, located on the USARB campus, and in the context of the long-standing partnership between USARB and the US Embassy in Chișinău.",
+              "The meeting led to a cordial dialogue and reconfirmed USARB's openness to developing initiatives that contribute to the education, information and involvement of young people, to expanding collaboration with institutions and organizations in the United States, and to making use of funding opportunities for projects dedicated to education, research and continuing education.",
+              "The presence of America House on the university campus brings the academic community closer to a space dedicated to learning, intercultural dialogue and civic engagement.",
+              "The new premises will offer students and young people in the region more opportunities to take part in educational and cultural activities."
+            ]
+          }
+        ]
       },
-      "drept": {
-        "heading": "Law and Social Sciences",
-        "subheading": "Law, public administration and social sciences.",
-        "p1": "The Faculty of Law and Social Sciences trains specialists committed to justice, democratic governance, and civic responsibility, combining solid legal theory with social and administrative studies.",
-        "p2": "Students gain practical experience through simulated courtrooms, legal clinics, and internships in public institutions, opening doors to careers in jurisprudence, public administration, social work, and diplomacy."
-      },
-      "arte": {
-        "heading": "Education Sciences, Psychology and Arts",
-        "subheading": "Education, psychology and arts.",
-        "p1": "Dedicated to human development and creative expression, the faculty unites pedagogy, psychological counseling, music, and visual arts under one academic roof.",
-        "p2": "Practice-oriented curricula, teaching internships, and creative studios prepare future educators, school and clinical psychologists, and performing artists to inspire and support communities."
+      {
+        "id": "research",
+        "title": "Research",
+        "description": "Research news will appear here",
+        "posts": [
+          {
+            "slug": "research-1",
+            "title": "13th edition of the International Scientific Conference “Problems of Philology: Theoretical and Practical Aspects” at USARB",
+            "description": "A scientific conference for philologists",
+            "date": "2026-12-04",
+            "readTime": "read 5 minutes ago",
+            "author": "USARB",
+            "image": "/images/news/philology-conference.jpg",
+            "content": [
+              "On 3 December 2026, the Department of English and German Philology of the Faculty of Letters organized, at Alecu Russo State University of Bălți, the 13th edition of the International Scientific Conference “Problems of Philology: Theoretical and Practical Aspects”. Having become a tradition, this year the conference brought together, in a hybrid format, more than 50 researchers, teaching staff and doctoral students from the Republic of Moldova, Romania, Ukraine, Armenia, France, Germany and Senegal.",
+              "The plenary session was moderated by Assoc. Prof. Dr. Oxana Chira, head of the Department of English and German Philology.",
+              "In her welcome address, Assoc. Prof. Dr. Valentina Prițcan, Vice-Rector for scientific activity and international relations, praised the tradition and continuity that the Department of English and German Philology ensures through the annual organization of this conference.",
+              "Assoc. Prof. Dr. Lilia Trinca, Dean of the Faculty of Letters, welcomed the effort put into organizing the conference and the partnership with Assoc. Prof. Dr. Gina Aurora Necula of the Romanian Language Institute in Bucharest.",
+              "On behalf of the colleagues from Senegal, Assoc. Prof. Dr. Louis Ndong, head of the German Language Department at Cheikh Anta Diop University in Dakar, conveyed the greetings of the Germanists of Dakar. He has taken part in our conference for the third year in a row.",
+              "Two papers were presented in the plenary session:",
+              {
+                "type": "list",
+                "items": [
+                  "Assoc. Prof. Dr. Gina Aurora Necula (Romanian Language Institute, Bucharest), When the Name Becomes an Argument: Glottonyms, Ethnonyms and the Construction of Linguistic Borders in the Republic of Moldova;",
+                  "Assoc. Prof. Dr. Oxana Chira (USARB), Zwischen Sânziene und Martinstag: Kalendarische Bezugspunkte in rumänischen und deutschen Zeitausdrücken / Between Sânziene and Saint Martin: calendar landmarks in Romanian and German temporal expressions."
+                ]
+              },
+              "The proceedings continued in six thematic sections:",
+              {
+                "type": "list",
+                "items": [
+                  "Linguistics, literature, translation studies and didactics of the German language;",
+                  "Linguistics and didactics of the English language;",
+                  "Classical and modern perspectives in the study of language;",
+                  "Classical and modern perspectives in the study of literature;",
+                  "Integration through translation of (semi)peripheral literatures – Romania and the Republic of Moldova – into European culture, a workshop held within the bilateral EUROTRAD project;",
+                  "Didactics and interculturality of the Romanian language as a foreign language (RFL)."
+                ]
+              },
+              "The papers addressed current topics in linguistics, terminology, translation studies, literature and the didactics of foreign languages. The discussions confirmed once again that this conference is a valuable space for scientific dialogue and international collaboration.",
+              "We thank all the participants for their scientific contributions, the moderators and the members of the scientific and organizing committees, the administration of Alecu Russo State University of Bălți for its support, and our partners at home and abroad."
+            ]
+          },
+          {
+            "slug": "research-2",
+            "title": "The USARB Senate heard the annual reports of the research and innovation projects",
+            "description": "The annual reports on the scientific results of the projects implemented in 2026 were heard",
+            "date": "2026-11-02",
+            "readTime": "read 26 minutes ago",
+            "author": "USARB",
+            "image": "/images/news/research-projects.jpg",
+            "content": [
+              "On 1 December 2026, during the meeting of the Senate of Alecu Russo State University of Bălți, the annual reports on the scientific results of the projects from the Sphere of Science and Innovation implemented in 2026 were heard.",
+              "The information note was presented by Valentina Prițcan, Vice-Rector for scientific activity and international relations, who pointed out that in 2026 Alecu Russo State University of Bălți implemented 11 projects from the Sphere of Science and Innovation, financed through the institutional programme, national competitions, and bilateral and international collaborations.",
+              "The portfolio comprises 11 initiatives: one institutional subprogramme, six projects obtained through national competitions, three bilateral projects and one international partnership project. Topics from the fields of education, language, literature and culture predominate, while the international project in the field of biodiversity adds a distinct research direction.",
+              "The topics addressed reflect the interdisciplinary profile of university research. They concern translation and the circulation of literature, languages and cultures, education and professional development, support for children with special educational needs, as well as biodiversity and the energy transition. Both the use of research in the humanities and education and the extension of collaboration to environmental and sustainable development topics stand out.",
+              "Subsequently, the research project leaders presented the reports they had prepared for hearing and approval, as follows:",
+              {
+                "type": "list",
+                "items": [
+                  "Subprogramme “Research on the reception through translation of Bessarabian and Romanian fiction in the European space”, Subprogramme code: 050101, Research subprogramme coordinator: Dr., Assoc. Prof. Anjela Coşciug;",
+                  "Project “Making mentoring more effective through pedagogical reflection”, Project code: 25.80012.0807.35SE, Project leader: Assoc. Prof. Tatiana Șova;",
+                  "Project “Research on the interdependence of language and thought and the development of tools for enhancing thought through language”, Project code: 80012.0807.41SE, Project leader: Dr. habil., Prof. Gheorghe Popa;",
+                  "Project “Career coaching through the programme ‘General culture through the arts’ for students and professionals from non-artistic fields”, Project code: 25.80012.0807.43SE, Project leader: Assoc. Prof. Viorica Crișciuc;",
+                  "Project “Strengthening educational resources to support children with special needs in the context of European integration”, Project code: 80012.0807.44SE, Project leader: Dr., Assoc. Prof. Tatiana Bularga;",
+                  "Project “Socio-cultural and semiotic dimensions of the expression of time in Romanian, German and French”, Project code: 80012.0807.51SE, Project leader: Dr., Assoc. Prof. Lilia Trinca;",
+                  "Project “Studying the determining factors of formative assessment at the start of a teaching career”, Project code: 25.80012.0807.19TC, Project leader: Lecturer Dorina Putină;",
+                  "Project “Mapping greeting formulas in historical Moldova”, Project code: 25.80013.0807.42ROMD, Project leader: Assoc. Prof. Viorica Popa;",
+                  "Project “Integration through translation of (semi)peripheral literatures – Romania and the Republic of Moldova – into European culture (1991–2024)”, Project code: 80013.0807.48ROMD, Project leader: Dr., Assoc. Prof. Oxana Chira;",
+                  "Project “Creativity and multimodality in translated children's books in Romania and the Republic of Moldova after the 1990s”, Project code: 25.80013.0807.49ROMD, Project leader: Assoc. Prof. Anjela Coșciug;",
+                  "Project “Evidence-Based Strategies for a Biodiversity-positive Renewable Energy Transition”, Project code: 80013.5007.01BIO, Project leader: Dr. habil., Prof. Researcher Boris Boincean;"
+                ]
+              },
+              "Hearing the reports gave the Senate an overview of the research and innovation projects implemented by USARB in 2026 and of the scientific topics addressed by the university teams. Presenting the annual reports contributes to monitoring research activities and to informing the university community about the projects carried out within the institution."
+            ]
+          },
+          {
+            "slug": "research-3",
+            "title": "INTERNATIONAL STUDENT SCIENTIFIC CONFERENCE INTERUNIVERSITARIA, 23RD EDITION",
+            "description": "A conference is being organized for students passionate about the exact sciences",
+            "date": "2026-10-30",
+            "readTime": "read 47 minutes ago",
+            "author": "Organizing Committee",
+            "image": "/images/news/interuniversitaria.jpg",
+            "content": [
+              "On 15 April 2027, the Science Department of Alecu Russo State University of Bălți (USARB) is organizing, in collaboration with USARB's subdivisions, the 23rd edition of the International Student Scientific Conference INTERUNIVERSITARIA.",
+              "Materials that meet the requirements will be published. Articles may be written in Romanian, French, English, German, Russian, Ukrainian and Spanish. The conference programme will be set after the topics proposed by participants have been registered.",
+              "To be included in the programme, please fill in the REGISTRATION FORM.",
+              "Participants will submit to the USARB Science Department the electronic version of their articles (conferinte.usarb@gmail.com) and the printed version, signed by the scientific coordinator.",
+              {
+                "type": "h3",
+                "text": "Registration deadline: 1 April 2027"
+              },
+              {
+                "type": "h3",
+                "text": "Deadline for sending articles: 5 April 2027"
+              },
+              {
+                "type": "h3",
+                "text": "The guidelines for formatting materials can be accessed HERE."
+              },
+              "The conference will take place in a mixed format:",
+              {
+                "type": "list",
+                "items": [
+                  "09:30 – 09:45 – Registration of participants, “Domnița Ileana” Assembly Hall",
+                  "09:45 – 11:00 – Solemn opening of the Conference, plenary session",
+                  "11:00 – 11:30 – Break",
+                  "11:30 – 15:00 – Section presentations",
+                  "15:00 – 16:00 – Solemn closing of the Conference"
+                ]
+              },
+              "Tel: 023152491"
+            ]
+          }
+        ]
       }
-    },
-    "drept": {
-      "toc": "On this page",
-      "title": "Faculty of Law and Social Sciences",
-      "subheading": "Law, public administration and social sciences.",
-      "about": {
-        "title": "About the faculty",
-        "p1": "Responding to the social need for qualified specialists, especially in the north of the country, and taking into account public expectations and the University's traditions and potential, the Faculty of Economics and Law was established in 1995 at Alecu Russo Balti State University. The matter was first discussed at the Board of the Ministry of Education of the Republic of Moldova on 22.06.1995 (Decision No. 12.3.2 of 22.06.1995).\n\nOn 14.07.1995, on the basis of the Board's decision, the Ministry of Education issued Order No. 251 \"On the opening of the Faculty of Economics and Law at Alecu Russo Balti State University\".\n\nThe University administration worked intensively to ensure the professional training of the students of the new Faculty, selecting the necessary staff and setting up new subdivisions able to handle the new tasks effectively.\n\nAs a result of institutional consolidation, the growing number and quality of teaching staff, the increasing number of students in the Law department of the Faculty of Economics and Law, and in order to optimize professional training and research, the Council of the Ministry of Education and Science of the Republic of Moldova, after examining the University's proposal on the structure and academic potential of the Faculty, adopted on 24.08.1998 a Decision establishing the Faculty of Law as an independent structure within the University. Following the Council's Decision, the University Senate specified the institutional structure of the Faculty of Law, the functions of its departments, their composition, and so on.\n\nBetween 1998 and 2013, the University administration supported the institutional consolidation of the new faculty, restructuring its subdivisions as conditions allowed and creating the Department of Private Law, the Department of Public Law and the Department of Socio-Humanistic Disciplines. The division of the Department of Law into the Department of Private Law and the Department of Public Law was provided for in the Decision of the Board of the Ministry of Education of the Republic of Moldova on the results of the inspection carried out at Alecu Russo Balti State University on 27.05.2004.\n\nBy Decision of the Senate of Alecu Russo Balti State University of 26.08.2013 (minutes no. 1), the structure of the Faculty of Law was reorganized under the name Faculty of Law and Social Sciences. All first-cycle (bachelor's) specialties (Law and Public Administration) and second-cycle (master's) programs (Criminal Sciences and Criminology, Business Law, European Policies and Public Administration, Labor Relations and Human Resources Management) of the Faculty of Law were transferred to it, together with the specialties of the Faculty of Psychology and Social Work (Social Work, History and Civic Education), along with the teaching and support staff. The Department of Law and the Department of Socio-Human Sciences and Social Work were formed.\n\nIn 2016, under order no. 02-58 of 03.05.2016, issued on the basis of decisions of the USARB Senate (minutes no. 10 of 12.03.2016) and of the Department of Law (minutes no. 10 of 03.05.2016), the Department of Law was divided into the Department of Private Law and the Department of Public Law.\n\nIn 2018, under order no. 05-487 of 30.08.2018, issued on the basis of a decision of the USARB Senate (minutes no. 1), the Department of Private Law and the Department of Public Law were merged into the Department of Law, which comprises two sections: Public Law and Private Law. Currently, two departments operate within the Faculty of Law and Social Sciences: the Department of Law and the Department of Socio-Human Sciences and Social Work.\n\nThe Faculty is currently led by Corneliu Vrabie, PhD, Associate Professor, Dean; Ion Dănoi, Vice-Dean; Aliona Corcenco, PhD, Lecturer, Acting Head of the Department of Law; and Cristina Crudu, Assistant Lecturer, Acting Head of the Department of Socio-Human Sciences and Social Work. They guide the teaching staff towards establishing the third cycle (doctoral studies) and anticipating labor market demand, so that the structure and content of the educational offer match labor market forecasts."
-      },
-      "consil": {
-        "title": "Faculty Council",
-        "p1": "Regulations of the Image Committee of the Council of the Faculty of Law and Social Sciences",
-        "p2": "List of members of the Council of the Faculty of Law and Social Sciences for the 2026-2027 academic year",
-        "li1": "Corneliu VRABIE, PhD, Associate Professor, Dean – Council Chair, corneliu.vrabie@usarb.md",
-        "li2": "Ion DĂNOI, Lecturer, PhD, Vice-Dean – Council Vice-Chair, ion.danoi@usarb.md",
-        "li3": "Aliona CORCENCO, PhD, Lecturer, Head of the Department of Law, aliona.corcenco@usarb.md",
-        "li4": "Cristina CRUDU, Assistant Lecturer, Head of the Department of Socio-Human Sciences and Social Work, cristina.crudu@usarb.md",
-        "li5": "Eduard BOIȘTEANU, Dr. habil., Professor, eduard.boisteanu@usarb.md",
-        "li6": "Vitalie RUSU, PhD, Professor, vitalie.russu@usarb.md",
-        "li7": "Anatolie FAIGHER, PhD, Associate Professor, anatolie.faigher@usarb.md",
-        "li8": "Victoria TARĂLUNGĂ, PhD, Associate Professor, victoria.taralungu.@usarb.md",
-        "li9": "Valentin CAZACU, PhD, Lecturer, valentin.cazacu@usarb.md",
-        "li10": "Dumitru DUMITRAȘCU, PhD, Associate Professor, dmitrii.dumitrascu@usarb.md",
-        "li11": "Vitalie COLODROVSCHI, PhD, Lecturer, vitalie.colodrovschi@usarb.md",
-        "li12": "Elena BOTNARI, PhD, Associate Professor, elena.botnari@usarb.md",
-        "li13": "Lidia PĂDUREAC, PhD, Associate Professor, padureac.lidia@usarb.md",
-        "li14": "Gheorghe NEAGU, PhD, Associate Professor, gheorghe.neagu@usarb.md",
-        "li15": "Valentina PRIȚCAN, PhD, Associate Professor, pritcan.valentina@usarb.md",
-        "li16": "Dumitru LISNIC, PhD, Associate Professor, dumitru.lisnic@usarb.md",
-        "li17": "Ghenadie CABAC, PhD, Lecturer, cabac.ghenadie@usarb.md",
-        "li18": "Victoria AVRAM, student, Faculty of Law and Social Sciences, group DR12Z",
-        "li19": "Anastasia MEREUȚĂ, student, Faculty of Law and Social Sciences, group DR22Z",
-        "li20": "Laura BOROVET, student, Faculty of Law and Social Sciences, group DR22Z",
-        "li21": "Bianca BUZULEAC, student, Faculty of Law and Social Sciences, group AP11Z",
-        "li22": "Valeria VATAMAN, student, Faculty of Law and Social Sciences, group DR22Z",
-        "li23": "Ion SMETANCA, student, group DR32Z, Student Dean of the Faculty of Law and Social Sciences"
-      }
-    },
-    "arte": {
-      "toc": "On this page",
-      "title": "Faculty of Education Sciences, Psychology and Arts",
-      "subheading": "Preparing teachers, psychologists and education managers for tomorrow.",
-      "about": {
-        "title": "About the faculty",
-        "p1": "The Faculty of Education Sciences, Psychology and Arts is a teaching, research and administrative subdivision of Alecu Russo Balti State University. It operates in accordance with the legislation of the Republic of Moldova in force, the Statute and the regulations of USARB.\n\nMission\n\nThe Faculty has a teaching, research and psychological counseling mission, designed and implemented to meet the needs of the education system and society. Its main focus is the initial and continuing training of teachers, psychologists and managerial staff who can adapt and integrate socially and professionally, and who are open to competition, change and innovation.\n\nVision\n\nTo gain national and international recognition for its initial and continuing professional training programs by developing a quality-oriented organizational culture, by (re)accrediting university study programs, by disseminating and making use of successful experiences, by building partnerships with institutions at home and abroad, by taking part in national and international projects, and by involving all members of the faculty in achieving strategic objectives and in decision-making.\n\nIn all circumstances and throughout its activity, the Faculty is committed to being guided by the following core values, which are directly aligned with those of Alecu Russo Balti State University: integrity, responsibility, collaboration, safety, freedom of thought and expression, transparency, innovation, excellence, presentation.\n\nAdministration\n\nDean – Tatiana ȘOVA, Associate Professor, Doctor of Pedagogical Sciences\nPhone: 023152358\nE-mail: tatiana.sova@usarb.md\n\nVice-Dean – Veronica RUSOV, Assistant Lecturer\nPhone: 021352366\nE-mail: veronica.rusov@usarb.md\n\nSecretariat and methodological office\n\nSecretary – Aurelia GURCENCO\nPhone: 0231-52-369\nBuilding 6, room 624\n\nMethodologist, full-time studies – Galina GROSU\nPhone: 0231-52-382\nBuilding 6, room 637\n\nMethodologist, part-time studies – Svetlana COZLITINA\nPhone: 0231-52-397\nBuilding 6, room 644"
-      },
-      "consil": {
-        "title": "Faculty Council",
-        "p1": "Order No. 05-478 of 17.09.2026 – Approval of the composition of the SEPA Faculty Council",
-        "p2": "The composition of the Council of the Faculty of Education Sciences, Psychology and Arts for the 2026-2027 academic year is approved as follows:",
-        "li1": "Șova Tatiana, chair, Dean, Associate Professor, PhD",
-        "li2": "Rusov Veronica, vice-chair, Vice-Dean, Lecturer, PhD",
-        "li3": "Bețivu Aurelia, member, Head of Department, Associate Professor, PhD",
-        "li4": "Briceag Silvia, member, Head of Department, Professor, PhD",
-        "li5": "Bularga Tatiana, member, Head of Department, Associate Professor, PhD",
-        "li6": "Corcevoi Maria, member, Lecturer, PhD, Chair of the Trade Union Bureau of the SEPA Faculty",
-        "li7": "Gînju Tatiana, scientific secretary, Associate Professor, PhD",
-        "li8": "Gagim Ion, member, Professor, Dr. habil.",
-        "li9": "Ciobanu Lora, member, Associate Professor, PhD",
-        "li10": "Bejan Angela, member, Associate Professor, PhD",
-        "li11": "Panco Tatiana, member, Associate Professor, PhD",
-        "li12": "Secrieru Luminița, member, Associate Professor, PhD",
-        "li13": "Morari Marina, member, Associate Professor, PhD",
-        "li14": "Granețkaia Lilia, member, Associate Professor, PhD",
-        "li15": "Crișciuc Viorica, member, Associate Professor, PhD",
-        "li16": "Tetelea Margarita, member, Associate Professor, PhD",
-        "li17": "Putină Dorina, member, Lecturer, PhD",
-        "li18": "Toporeț Anghelina, member, student, group PE31Z",
-        "li19": "Lisnic Laura, member, student, group PE11Z",
-        "li20": "Josan Ana, member, student, group PP11Z",
-        "li21": "Cononova Anastasia, member, student, group PS21Z",
-        "li22": "Gangan Vladislava, member, student, group PS22Z",
-        "li23": "Hajdeu Lilian, member, student, group MZ21Z"
-      }
-    },
-    "litere": {
-      "toc": "On this page",
-      "title": "Faculty of Letters",
-      "subheading": "Where language, culture and communication meet.",
-      "about": {
-        "title": "About the faculty",
-        "p1": "The history of the Faculty of Letters began on 12 June 1945, when the Teachers' Institute opened in Bălți. The first two faculties of this institution were History and Philology, and Natural Sciences and Geography. Although the institution went through several reorganizations, becoming a Pedagogical Institute in 1953 and 1954 and later a State University in 1992, it always kept the Faculty of Letters in its structure."
-      },
-      "consil": {
-        "title": "Faculty Council",
-        "p1": "The Council of the Faculty of Letters is the decision-making and deliberative body of the faculty within USARB and operates on the basis of the following regulatory acts:",
-        "p2": "1. The framework regulation on the organization and functioning of the governing bodies of higher education institutions in the Republic of Moldova (art. 35-45)",
-        "p3": "2. The USARB Charter (art. 39)",
-        "p4": "3. The Regulation on the organization and functioning of the Faculty of Letters",
-        "p5": "4. The activity plan of the Council of the Faculty of Letters for the 2022-2023 academic year",
-        "p6": "5. The governing body of a faculty in a higher education institution is the Faculty Council, elected for a term of five years. Council members are, as a rule, persons with scientific and academic-scientific titles. Elections take place within 10 days of being announced. Students make up one quarter of the total number of members of the Faculty Council.",
-        "p7": "6. The total number of Council members, including ex officio members, may not exceed 31.",
-        "p8": "7. For its proper functioning, the Faculty Council may set up specialized committees.",
-        "p9": "8. The day-to-day management of the faculty and the implementation of the Council's decisions are carried out by the dean and the Faculty Bureau.",
-        "p10": "9. The Faculty Council is chaired by the dean. The vice-chair of the Council is one of the vice-deans. Secretarial and organizational work for Council meetings is assigned to the Council secretary, elected by open vote from among its members.",
-        "p11": "10. The Faculty Council has the following powers:",
-        "li1": "a) determines the development strategy of the Faculty of Letters;",
-        "li2": "b) proposes the structure of the Faculty to the University Senate for approval;",
-        "li3": "c) examines and submits to the Senate for approval the curricula by specialty (bachelor's studies) and by specialization (master's studies);",
-        "li4": "e) elects and approves the composition of the Faculty Council's committees and their activity plans;",
-        "li5": "f) analyzes students' academic results (results of exam sessions, internships, etc.) and examines issues related to student mobility (progression, transfer from one form of study to another, parallel study of a second specialty, etc.);",
-        "li6": "g) approves course curricula and analytical syllabi;",
-        "li7": "h) endorses proposals for doctoral supervisors and doctoral specializations and approves doctoral training plans;",
-        "li8": "j) examines and proposes to the Rector for approval the regulations of the Faculty and its subdivisions, draft research and study plans, and cooperation agreements with other institutions or subdivisions of the same level in the country and abroad;",
-        "li9": "k) evaluates the results of the bachelor's examination and the defense of master's theses and proposes them to the Senate for approval;",
-        "li10": "o) reviews and confirms the dean's decisions on the allocation of scholarships, dormitory places and other privileges, as well as sanctions applied during the semesters;",
-        "li11": "q) annually approves and submits to the Senate for confirmation the dean's report on the faculty's teaching, scientific and educational activity;",
-        "li12": "r) proposes to the University Rector, for approval by order, the composition of the bachelor's examination committees;",
-        "li13": "s) establishes, with the approval of the Senate Bureau, cooperation agreements with units in the country or abroad;",
-        "li14": "v) performs other duties provided for by the legislation in force."
-      }
-    },
-    "reale": {
-      "toc": "On this page",
-      "title": "Faculty of Natural Sciences, Economics and Environment",
-      "subheading": "Mathematics, physics, computer science, economics and environmental sciences.",
-      "about": {
-        "title": "Brief history",
-        "p1": "The faculty traces its origins to the Physics and Mathematics department, founded in 1947 and turned into a faculty with two departments in 1954. It was renamed several times: General Technical Disciplines (1980), Technical and Physics (1991), Technical, Physics and Mathematics (1992), then Technical, Physics, Mathematics and Computer Science (2003) and Natural Sciences (2011). In parallel, the Faculty of Economics and Law was established in 1995 and split in 1998 into the Faculty of Economics and the Faculty of Law, and in 2003 the Faculty of Natural Sciences and Agroecology was founded. In 2013, the Faculty of Natural Sciences, the Faculty of Economics and the Faculty of Natural Sciences and Agroecology were merged into the Faculty of Natural Sciences, Economics and Environment."
-      },
-      "consil": {
-        "title": "Faculty Council",
-        "p1": "The Council of the Faculty of Natural Sciences, Economics and Environment is the decision-making and deliberative body of the faculty within USARB and operates on the basis of the following regulatory acts:",
-        "p2": "1. The framework regulation on the organization and functioning of the governing bodies of higher education institutions in the Republic of Moldova (art. 35-45)",
-        "p3": "2. The USARB Charter (art. 39)",
-        "p4": "3. The Regulation on the organization and functioning of the Faculty of Natural Sciences, Economics and Environment (art. 8.1-8.7)",
-        "p5": "4. The governing body of a faculty in a higher education institution is the Faculty Council, elected for a term of five years. Council members are, as a rule, persons with scientific and academic-scientific titles. Elections take place within 10 days of being announced. Students make up one quarter of the total number of members of the Faculty Council.",
-        "p6": "5. The total number of Council members, including ex officio members, may not exceed 31.",
-        "p7": "6. For its proper functioning, the Faculty Council may set up specialized committees.",
-        "p8": "7. The day-to-day management of the faculty and the implementation of the Council's decisions are carried out by the dean and the Faculty Bureau.",
-        "p9": "8. The Faculty Council is chaired by the dean. The vice-chair of the Council is one of the vice-deans. Secretarial and organizational work for Council meetings is assigned to the Council secretary, elected by open vote from among its members.",
-        "p10": "9. The Faculty Council has the following powers:",
-        "li1": "a) determines the development strategy of the Faculty of Natural Sciences, Economics and Environment;",
-        "li2": "b) proposes the structure of the Faculty to the University Senate for approval;",
-        "li3": "c) examines and submits to the Senate for approval the curricula by specialty (bachelor's studies) and by specialization (master's studies);",
-        "li4": "e) elects and approves the composition of the Faculty Council's committees and their activity plans;",
-        "li5": "f) analyzes students' academic results (results of exam sessions, internships, etc.) and examines issues related to student mobility (progression, transfer from one form of study to another, parallel study of a second specialty, etc.);",
-        "li6": "g) approves course curricula and analytical syllabi;",
-        "li7": "h) endorses proposals for doctoral supervisors and doctoral specializations and approves doctoral training plans;",
-        "li8": "j) examines and proposes to the Rector for approval the regulations of the Faculty and its subdivisions, draft research and study plans, and cooperation agreements with other institutions or subdivisions of the same level in the country and abroad;",
-        "li9": "k) evaluates the results of the bachelor's examination and the defense of master's theses and proposes them to the Senate for approval;",
-        "li10": "o) reviews and confirms the dean's decisions on the allocation of scholarships, dormitory places and other privileges, as well as sanctions applied during the semesters;",
-        "li11": "q) annually approves and submits to the Senate for confirmation the dean's report on the faculty's teaching, scientific and educational activity;",
-        "li12": "r) proposes to the University Rector, for approval by order, the composition of the bachelor's examination committees;",
-        "li13": "s) establishes, with the approval of the Senate Bureau, cooperation agreements with units in the country or abroad;",
-        "li14": "v) performs other duties provided for by the legislation in force."
-      }
-    }
+    ]
   }
 }
