@@ -16,6 +16,24 @@ export const navigationData: NavItem[] = [
         id: 'news',
         label: 'Noutăți',
         href: '/news',
+        description: 'Aici sunt toate noutățile publicate',
+        children: [
+            {
+                id: 'vacant-jobs',
+                label: 'Funcții vacante',
+                href: 'news/vacant-jobs'
+            },
+            {
+                id: 'international',
+                label: 'Internațional',
+                href: 'news/international'
+            },
+            {
+                id: 'research',
+                label: 'Cercetare',
+                href: 'news/research'
+            }
+        ]
     },
     {
         id: 'facultati',

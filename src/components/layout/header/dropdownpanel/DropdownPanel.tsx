@@ -18,6 +18,27 @@ interface DropdownPanelProps {
   isMobile: boolean,
 }
 
+function validateUrl(path: string): string {
+  const segments = path.split("/").filter(Boolean);
+  const repeated = segments.filter((seg, i) => segments.indexOf(seg) !== i);
+  let new_segments = Array();
+  let answer = "/";
+  for (let i = 0; i < segments.length; i++) {
+    if (!repeated.includes(segments[i])) {
+      new_segments.push(segments[i])
+    } else if (!new_segments.includes(segments[i])) {
+      new_segments.push(segments[i])
+    }
+  }
+  for (let i = 0; i < new_segments.length; i++) {
+    answer += new_segments[i];
+    if (i < new_segments.length - 1) {
+      answer += "/";
+    }
+  }
+  return answer ?? "";
+}
+
 export function DropdownPanel({
   activePath,
   renderedColumns,
@@ -64,9 +85,9 @@ export function DropdownPanel({
                   ].join(' ')}
                 >
                   <div className={styles.columnHeader}>
-                    {parentNode.href ? (
+                    {validateUrl(parentNode.href ?? "") ? (
                       <Link
-                        href={parentNode.href}
+                        href={validateUrl(parentNode.href ?? "")}
                         className={styles.parentTitleLink}
                         onClick={onCloseMenu}
                       >
@@ -97,7 +118,7 @@ export function DropdownPanel({
                       return (
                         <li key={`${child.id}-${idx}`} className={styles.columnItem}>
                           <Link
-                            href={child.href || '#'}
+                            href={validateUrl(child.href ?? "") || '#'}
                             className={`${styles.columnLink} ${isSelected ? styles.columnLinkActive : ''
                               }`}
                             onClick={(e) => onSelectItem(child, nextLevelDepth, e)}
